@@ -87,11 +87,13 @@
       "secondaire": "Voir la collection",
       "info": "Fabriqué en France · boutique réservée aux professionnels",
       "alt": "Chevalet ORBA en acier et laiton posé sur une ardoise sombre",
-      "cote": "ORBA · type Telecaster® · R 9,5″"
+      "cote": "ORBA · type Telecaster® · R 9,5″",
+      "aide": "Promenez la lampe sur le chevalet.",
+      "aideTactile": "La lampe balaie le chevalet."
     },
     "esprit": {
       "surtitre": "L’esprit FAUVE",
-      "titre": "Nous ne cherchons pas à réinventer la guitare.",
+      "titre": "Nous ne cherchons pas à <em>réinventer</em> la guitare.",
       "texte": "L’accastillage mérite la même exigence que le reste de l’instrument. Chaque pièce répond à une fonction précise : le confort de jeu, la justesse, la tenue des réglages.",
       "phrase": "Le caractère d’un instrument se construit dans les détails.",
       "lien": "Entrer dans l’atelier",
@@ -99,8 +101,8 @@
     },
     "eclatee": {
       "surtitre": "Pièce par pièce",
-      "titre": "Un chevalet, sans rien cacher",
-      "intro": "Faites défiler : le chevalet se décompose. Chaque pièce est usinée dans la masse, puis assemblée.",
+      "titre": "Un chevalet, <em>sans rien cacher</em>",
+      "intro": "Faites défiler : le chevalet se décompose, et chaque pièce dit ce qu’elle apporte.",
       "liste": "Les pièces, de haut en bas",
       "p1": "Vis de réglage de hauteur",
       "p2": "Pontets True Radius™ appairés",
@@ -108,7 +110,12 @@
       "p4": "Plaque taillée dans la masse",
       "p5": "Vis de fixation",
       "mention": "Schéma illustratif",
-      "lien": "Les détails à l’atelier"
+      "lien": "Les détails à l’atelier",
+      "t1": "La plage de réglage reste entière",
+      "t2": "Compensés, pré-radiussés à 9,5″, appairés E/A, D/G, B/E",
+      "t3": "Intonation précise, rampes de guidage",
+      "t4": "Arêtes adoucies pour le palm mute",
+      "t5": "Repères de montage discrets"
     },
     "technos": {
       "surtitre": "Trois technologies maison",
@@ -122,20 +129,20 @@
     },
     "collection": {
       "surtitre": "La collection",
-      "titre": "Quatre familles, un même niveau d’exigence",
+      "titre": "Trois familles, <em>une</em> exigence",
       "texte": "Chevalets, boutons, mécaniques et accessoires, disponibles dans plusieurs matières et finitions qui se patinent avec le temps.",
       "lien": "Voir la collection",
       "voir": "Voir les {famille}",
       "modeles": "{n} modèles",
       "accessoires": "Dites-nous votre instrument : nous vous présentons les pièces adaptées.",
-      "railTitre": "Neuf chevalets",
+      "railTitre": "Neuf <em>chevalets</em>",
       "railTexte": "Du type Telecaster® à l’Offset, chacun a sa fiche, ses compatibilités et ses plans cotés.",
       "region": "Les chevalets FAUVE, défilement horizontal",
       "fiche": "Fiche"
     },
     "bouton": {
       "surtitre": "Boutons modulables",
-      "titre": "Le corps et le cœur se composent",
+      "titre": "Le corps et le cœur <em>se composent</em>",
       "texte": "Tous nos boutons ont la même architecture : un corps et un cœur indépendants, reliés par une vis invisible. Combinez les matières et les finitions.",
       "aide": "Attrapez le bouton et tournez-le.",
       "aideTactile": "Faites-le tourner du doigt.",
@@ -162,7 +169,8 @@
       "c3": "décennies de haute précision, et plus",
       "c4": "minimum de commande pour les pros",
       "lien": "Lire notre histoire",
-      "alt": "Fraise en action dans un bloc de laiton, copeaux en vol"
+      "alt": "Fraise en action dans un bloc de laiton, copeaux en vol",
+      "c4n": "Sans"
     },
     "luthiers": {
       "surtitre": "Synergie d’excellence",
@@ -174,16 +182,20 @@
     },
     "showroom": {
       "surtitre": "Le showroom",
-      "titre": "Bien plus que des photos",
+      "titre": "Le showroom de Gières",
       "texte": "Touchez, voyez et comparez nos finitions : une immersion pour apprécier la qualité de chaque pièce.",
       "action": "Prendre rendez-vous",
       "alt": "Tiroir du showroom rempli de chevalets dans toutes les finitions"
     },
     "fin": {
-      "titre": "Équipez votre prochain instrument",
+      "titre": "Équipez votre <em>prochain</em> instrument",
       "texte": "Une pièce ou un accastillage complet : sans minimum de commande pour les professionnels.",
       "devis": "Demander un devis",
       "catalogue": "Parcourir la collection"
+    },
+    "toucher": {
+      "surtitre": "Showroom et luthiers",
+      "titre": "Toucher <em>avant</em> de choisir"
     }
   },
   "atelier": {
@@ -199,7 +211,7 @@
       "aluminium": "Aluminium"
     },
     "criteres": {
-      "titre": "Cinq critères, une fonction",
+      "titre": "Cinq critères, <em>une</em> fonction",
       "texte": "Aucun matériau ne surpasse toujours les autres. Le choix dépend de la fonction de la pièce, de l’instrument et des besoins du musicien ou du luthier.",
       "c1": "Densité",
       "c1t": "La masse de la pièce, au cœur de la transmission des vibrations.",
@@ -214,7 +226,7 @@
       "phrase": "Le bon matériau n’est pas le plus prestigieux."
     },
     "details": {
-      "titre": "Les détails façonnent le caractère",
+      "titre": "Les détails font <em>le caractère</em>",
       "texte": "Les petits détails font les grandes différences. Visibles ou cachés, ils reçoivent la même attention.",
       "d1": "Courbes et arêtes adoucies",
       "d1t": "Pour le confort de la paume, en palm mute.",
@@ -231,7 +243,7 @@
     },
     "axe": {
       "surtitre": "True Axis Technology™",
-      "titre": "L’axe du pontet suit la corde",
+      "titre": "L’axe suit <em>la corde</em>",
       "texte": "Sur un chevalet compensé, les pontets sont inclinés pour régler l’intonation : leur axe ne suit plus tout à fait la corde. True Axis réoriente chaque pontet pour que son axe de contact suive le trajet de la corde, en gardant la compensation.",
       "avant": "Pontet incliné classique",
       "apres": "True Axis",
@@ -239,7 +251,7 @@
     },
     "radius": {
       "surtitre": "True Radius Technology™",
-      "titre": "Le radius, dès le montage",
+      "titre": "Réglez <em>le radius</em>",
       "texte": "Sur un chevalet classique, les pontets sont identiques : on retrouve le radius de la touche en montant chaque pontet à sa hauteur, ce qui change sa géométrie. Les pontets True Radius sont compensés, pré-radiussés à 9,5″ et appairés E/A, D/G, B/E : chaque paire a sa géométrie, et la plage de réglage reste entière.",
       "classique": "Pontets identiques",
       "true": "True Radius",
@@ -247,27 +259,34 @@
       "b1": "Les rampes de guidage gardent leur orientation",
       "b2": "Moins de contraintes mécaniques sur les cordes",
       "b3": "Des réglages plus reproductibles au changement de cordes",
-      "phrase": "Le réglage adapte la pièce à l’instrument, il ne corrige pas sa conception."
+      "phrase": "Le réglage adapte la pièce à l’instrument, il ne corrige pas sa conception.",
+      "jeuAria": "Jeu : caler les trois paires de pontets sous les cordes",
+      "consigne": "Pontets identiques : montez chaque paire jusqu’aux cordes (glisser, ou flèches du clavier).",
+      "mention": "Schéma illustratif",
+      "raz": "Recommencer",
+      "gagne": "Calé en {n} réglages, en montant chaque pontet à sa hauteur. Avec True Radius, le radius est là dès le montage.",
+      "calee": "{p} calée.",
+      "trueOk": "True Radius : les trois paires sont pré-radiussées, les vis gardent leur plage de réglage entière."
     },
     "chemin": {
       "surtitre": "True Load Path Technology™",
-      "titre": "Un chemin pour chaque corde",
+      "titre": "Un chemin <em>par corde</em>",
       "texte": "Sur le ROGUE en Wraparound, chaque corde a sa rampe. La position d’ancrage, la longueur du trajet et les rayons de courbure sont calculés pour que la corde s’enroule au-delà de sa partie torsadée, qui n’est jamais un point d’appui.",
       "alt": "Chevalets ROGUE dans plusieurs finitions",
       "torsade": "Partie torsadée",
       "appui": "Point d’appui"
     },
     "usinage": {
-      "titre": "Taillé dans la masse",
+      "titre": "Taillé dans <em>la masse</em>",
       "texte": "Chaque composant est intégralement usiné à partir d’un bloc de matériau soigneusement choisi : la précision dimensionnelle et la répétabilité viennent de là.",
       "alt": "Fraise en action dans un bloc de laiton, copeaux en vol",
-      "plans": "Des plans cotés pour chaque pièce",
+      "plans": "Des plans <em>cotés</em>",
       "plansTexte": "Chaque fiche a ses plans cotés, pour vérifier la compatibilité avant de commander.",
       "ouvrir": "Agrandir le plan",
       "planAlt": "Plan coté du chevalet"
     },
     "fin": {
-      "titre": "Choisissons la matière ensemble",
+      "titre": "Choisissons <em>ensemble</em>",
       "texte": "Envoyez-nous votre instrument et votre usage : nous vous conseillons la matière et la finition.",
       "devis": "Demander un devis",
       "showroom": "Comparer au showroom"
@@ -283,7 +302,7 @@
       "compteur": "Année"
     },
     "frise": {
-      "titre": "De l’usinage à la guitare",
+      "titre": "De l’usinage <em>à la guitare</em>",
       "e1a": "1956",
       "e1": "L’atelier CATTiN usinage",
       "e1t": "Un atelier d’usinage où la précision mécanique est au cœur de tout.",
@@ -306,21 +325,21 @@
       "alt5": "Tiroir du showroom rempli de chevalets"
     },
     "griffe": {
-      "titre": "Sous la griffe de FAUVE",
+      "titre": "Sous la griffe <em>de FAUVE</em>",
       "texte": "Des matériaux de qualité, une fabrication soignée, l’attention au détail. La tradition et l’innovation, un design affiné et des performances élevées : notre mission est de poser de nouveaux standards pour l’accastillage, en gardant une qualité accessible.",
       "alt": "Guitare de type Telecaster équipée FAUVE",
       "alt2": "Réglage d’un chevalet sur une guitare",
       "alt3": "Plaque de chevalet en laiton, gravure FAUVE"
     },
     "france": {
-      "titre": "Fabriquer français.",
+      "titre": "Fabriquer <em>français</em>.",
       "texte": "Nos pièces sont conçues, développées et fabriquées en France, près de Grenoble. Un héritage familial transmis sur quatre générations, une démarche éthique et durable, et le choix de soutenir l’industrie française.",
       "c1": "générations",
       "c2": "ans bientôt, de l’usinage à la guitare",
       "alt": "Vallée alpine au crépuscule"
     },
     "fin": {
-      "titre": "La suite s’écrit avec vous",
+      "titre": "La suite, <em>avec vous</em>",
       "texte": "Luthier, atelier ou distributeur : parlons de votre prochain projet.",
       "devis": "Demander un devis",
       "showroom": "Venir au showroom"
@@ -346,7 +365,7 @@
       "simule": "Création de compte simulée dans la maquette."
     },
     "filtres": {
-      "titre": "Toutes les pièces",
+      "titre": "Toutes <em>les pièces</em>",
       "famille": "Famille",
       "type": "Type",
       "techno": "Technologie",
@@ -357,7 +376,8 @@
       "resultats": "{n} pièces",
       "resultat": "1 pièce",
       "aucun": "Aucune pièce ne correspond. Essayez un autre filtre, ou écrivez-nous.",
-      "effacer": "Effacer les filtres"
+      "effacer": "Effacer les filtres",
+      "surDemande": "Sur demande"
     },
     "carte": {
       "fiche": "Voir la fiche",
@@ -375,19 +395,20 @@
       "fermer": "Fermer la fiche",
       "precedente": "Pièce précédente",
       "suivante": "Pièce suivante",
-      "lien": "Lien de la fiche"
+      "lien": "Lien de la fiche",
+      "repliOrba": "Chevalet ORBA en laiton"
     },
     "autres": {
-      "titre": "Mécaniques et accessoires",
+      "titre": "Mécaniques <em>et accessoires</em>",
       "texte": "Les mécaniques et accessoires complètent chevalets et boutons pour un accastillage entièrement FAUVE. Dites-nous votre instrument : nous vous présentons les pièces adaptées.",
       "action": "Équiper toute ma guitare",
       "alt": "Mécanique FAUVE en laiton"
     },
     "faq": {
-      "titre": "Questions des professionnels"
+      "titre": "Questions <em>des pros</em>"
     },
     "fin": {
-      "titre": "Une pièce ou un accastillage complet",
+      "titre": "Une pièce ou <em>tout l’accastillage</em>",
       "texte": "Sans minimum de commande. Ajoutez vos pièces au devis, ou décrivez-nous votre projet.",
       "devis": "Ouvrir ma demande de devis",
       "contact": "Décrire mon projet"
@@ -395,7 +416,7 @@
   },
   "devis": {
     "titre": "Ma demande de devis",
-    "vide": "Votre demande est vide. Ajoutez des pièces depuis la collection.",
+    "vide": "Ajoutez des pièces depuis la collection, ou décrivez directement votre projet.",
     "parcourir": "Parcourir la collection",
     "quantite": "Quantité",
     "moins": "Retirer une unité",
@@ -416,12 +437,13 @@
     "profilLuthier": "Luthier ou atelier",
     "profilDistributeur": "Distributeur ou magasin",
     "profilParticulier": "Guitariste",
-    "message": "Matières, finitions, instrument",
+    "message": "Votre projet : instrument, pièces, matières, finitions",
     "envoyer": "Envoyer la demande",
     "merci": "Demande simulée enregistrée sous la référence {ref}. Dans la maquette, rien n’est envoyé.",
     "fermer": "Fermer",
     "sansPrix": "Pas de prix affiché : le devis tient compte des matières, des finitions et de votre compte professionnel.",
-    "bouton": "Bouton {modele}, corps {corps}, cœur {coeur}"
+    "bouton": "Bouton {modele}, corps {corps}, cœur {coeur}",
+    "projet": "Décrire mon projet"
   },
   "showroom": {
     "ouverture": {
@@ -433,7 +455,7 @@
       "alt": "Le showroom FAUVE à Gières, meuble de finitions et guitares"
     },
     "rdv": {
-      "titre": "Choisir un créneau",
+      "titre": "Choisir <em>un créneau</em>",
       "texte": "Une immersion pour apprécier la qualité de nos pièces. Choisissez un jour et une heure : nous confirmons par e-mail.",
       "jour": "Jour",
       "heure": "Heure",
@@ -455,10 +477,11 @@
       "precedent": "Semaine précédente",
       "suivant": "Semaine suivante",
       "merci": "Demande de rendez-vous simulée : {jour} à {heure}. Dans la maquette, rien n’est envoyé.",
-      "alt": "Tiroir du showroom rempli de chevalets dans toutes les finitions"
+      "alt": "Tiroir du showroom rempli de chevalets dans toutes les finitions",
+      "agenda": "Ajouter à mon agenda"
     },
     "contact": {
-      "titre": "Nous écrire",
+      "titre": "Nous <em>écrire</em>",
       "texte": "Une question, un projet, une compatibilité à vérifier : remplissez le formulaire.",
       "prenom": "Prénom",
       "nom": "Nom",
@@ -476,7 +499,7 @@
       "donnees": "Vos données servent uniquement à vous répondre. <a href=\"#confidentialite\">Politique de confidentialité</a> : à compléter."
     },
     "acces": {
-      "titre": "Venir à Gières",
+      "titre": "Venir <em>à Gières</em>",
       "adresse": "Adresse",
       "tel": "Téléphone",
       "email": "E-mail",
@@ -486,7 +509,7 @@
       "carte": "Plan d’accès schématique : Gières, à l’est de Grenoble"
     },
     "luthier": {
-      "titre": "Guitariste ? Passez par un luthier",
+      "titre": "Guitariste ? <em>Passez par un luthier</em>",
       "texte": "La boutique est réservée aux professionnels. Nos luthiers partenaires montent nos pièces : écrivez-nous et nous vous orientons vers l’un d’eux, près de chez vous.",
       "action": "Être orienté vers un luthier",
       "alt": "Corps de guitare brut sur l’établi d’un luthier"

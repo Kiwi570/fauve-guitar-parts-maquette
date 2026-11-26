@@ -1,6 +1,6 @@
 /* Effets des pages intérieures : ouvertures (échantillons, millésime, onglets, showroom), schémas des technologies,
    visionneuse des plans, collection (filtres dans l'adresse, fiches), rendez-vous du showroom. */
-import { suivre, lacher, bloquerDefilement, debloquerDefilement } from '../socle/index.js?v=1';
+import { suivre, lacher, bloquerDefilement, debloquerDefilement } from '../socle/index.js?v=2';
 
 const gsap = window.gsap;
 const $ = (s, r = document) => r.querySelector(s);
@@ -61,25 +61,73 @@ function schemas() {
       scrollTrigger: { trigger: '#true-axis', start: 'top 75%', end: 'center 40%', scrub: .5,
         onUpdate: (s) => { const fin = s.progress > .6; avant?.classList.toggle('actif', !fin); apres?.classList.toggle('actif', fin); } } });
   }
-  const paires = $$('[data-radius-paire]');
-  if (paires.length) {
-    const vis = (i) => $$('.sch-vis', paires[i]);
-    const etat = (mode, duree) => {
-      const t = mode === 'true';
-      const o = { duration: duree, ease: 'power2.inOut', overwrite: 'auto' };
-      gsap.to(paires[0].querySelector('.sch-p'), { rotation: t ? -7 : 0, y: t ? -4 : 0, svgOrigin: '80 109', ...o });
-      gsap.to(paires[2].querySelector('.sch-p'), { rotation: t ? 7 : 0, y: t ? -4 : 0, svgOrigin: '280 109', ...o });
-      gsap.to(paires[1].querySelector('.sch-p'), { y: t ? -14 : -30, ...o });
-      gsap.to(vis(1), { scaleY: t ? 1 : 1.4, svgOrigin: '180 162', ...o });
-      $$('[data-radius-mode]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.radiusMode === mode)));
-    };
-    let choisi = false;
-    etat('classique', 0);
-    ST().create({ trigger: '#true-radius', start: 'top 70%', end: 'center 45%', onUpdate: (s) => { if (!choisi) etat(s.progress > .5 ? 'true' : 'classique', .6); } });
-    $$('[data-radius-mode]').forEach((b) => b.addEventListener('click', () => { choisi = true; etat(b.dataset.radiusMode, .6); }));
-  }
   const trajet = $$('[data-trajet]');
   if (trajet.length) gsap.fromTo(trajet, { strokeDashoffset: 1 }, { strokeDashoffset: 0, stagger: .3, ease: 'none', scrollTrigger: { trigger: '#true-load-path', start: 'top 75%', end: 'center 40%', scrub: .5 } });
+}
+
+/* ---------- Jeu « Réglez le radius » ---------- */
+function jeuRadius() {
+  const svg = $('[data-jeu-radius]');
+  if (!svg) return;
+  const statut = $('[data-jeu-statut]');
+  const T = (() => { try { return JSON.parse($('[data-jeu-textes]')?.textContent || '{}'); } catch { return {}; } })();
+  const arcY = (x) => { const t = (x - 30) / 360; return 90 - 120 * t * (1 - t); };
+  const paires = $$('.jr-paire', svg).map((g) => {
+    const x = +g.dataset.x;
+    const cible = Math.max(arcY(x - 30), arcY(x + 30)) + 4.5;
+    return { g, x, cible, haut: 150, ok: false, pontet: $('.jr-pontet', g), vis: $$('.jr-vis', g), nom: g.getAttribute('aria-label') };
+  });
+  let mode = 'classique', reglages = 0, gagne = false, dernier = null;
+  const compter = (p) => { if (dernier !== p) { reglages++; dernier = p; } };
+  const pts = (p, haut, courbe) => {
+    const xs = [-45, -30, -15, 0, 15, 30, 45].map((d) => p.x + d);
+    const ys = xs.map((x) => (courbe ? arcY(x) + 4.5 : haut));
+    const bas = courbe ? 118 : haut + 24;
+    return { d: `M${xs.map((x, i) => `${x.toFixed(1)} ${ys[i].toFixed(1)}`).join(' L')} L${(p.x + 45).toFixed(1)} ${bas.toFixed(1)} L${(p.x - 45).toFixed(1)} ${bas.toFixed(1)} Z`, bas };
+  };
+  function poser(p, duree = 0) {
+    const f = pts(p, p.haut, mode === 'true');
+    const vis = { y: f.bas, height: Math.max(0, 204 - f.bas) };
+    if (duree && window.gsap) { gsap.to(p.pontet, { attr: { d: f.d }, duration: duree, ease: 'power2.inOut' }); p.vis.forEach((v) => gsap.to(v, { attr: vis, duration: duree, ease: 'power2.inOut' })); }
+    else { p.pontet.setAttribute('d', f.d); p.vis.forEach((v) => { v.setAttribute('y', vis.y); v.setAttribute('height', vis.height); }); }
+    const val = Math.round((150 - p.haut) / 0.8);
+    p.g.setAttribute('aria-valuenow', String(Math.max(0, Math.min(100, val))));
+    p.g.classList.toggle('calee', mode === 'true' || p.ok);
+  }
+  function verifier(p) {
+    const avant = p.ok;
+    p.ok = Math.abs(p.haut - p.cible) < 2.5;
+    if (p.ok) p.haut = p.cible;
+    poser(p);
+    if (p.ok && !avant && statut) statut.textContent = (T.calee || '{p}').replace('{p}', p.nom);
+    if (!gagne && paires.every((q) => q.ok)) { gagne = true; svg.classList.add('gagne'); if (statut) statut.textContent = (T.gagne || '').replace('{n}', reglages); }
+  }
+  function choisir(m, duree = .6) {
+    mode = m;
+    svg.classList.toggle('mode-true', m === 'true');
+    paires.forEach((p) => { if (m === 'classique') { p.ok = false; p.haut = 150; } poser(p, duree); p.g.setAttribute('aria-disabled', String(m === 'true')); });
+    gagne = false; reglages = 0; dernier = null; svg.classList.remove('gagne');
+    $$('[data-radius-mode]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.radiusMode === m)));
+    if (statut) statut.textContent = m === 'true' ? (T.trueOk || '') : (T.consigne || '');
+  }
+  const point = (e) => { const pt = svg.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY; return pt.matrixTransform(svg.getScreenCTM().inverse()); };
+  paires.forEach((p) => {
+    let depart = null;
+    p.g.addEventListener('pointerdown', (e) => { if (mode !== 'classique') return; e.preventDefault(); p.g.setPointerCapture(e.pointerId); depart = { y: point(e).y, haut: p.haut }; p.g.classList.add('saisie'); });
+    p.g.addEventListener('pointermove', (e) => { if (!depart) return; p.haut = Math.max(50, Math.min(150, depart.haut + point(e).y - depart.y)); poser(p); });
+    const fin = () => { if (!depart) return; depart = null; p.g.classList.remove('saisie'); dernier = null; compter(p); verifier(p); };
+    p.g.addEventListener('pointerup', fin); p.g.addEventListener('pointercancel', fin);
+    p.g.addEventListener('keydown', (e) => {
+      if (mode !== 'classique') return;
+      const pas = { ArrowUp: -2, ArrowRight: -2, ArrowDown: 2, ArrowLeft: 2, PageUp: -10, PageDown: 10 }[e.key];
+      if (pas == null) return;
+      e.preventDefault(); p.haut = Math.max(50, Math.min(150, p.haut + pas)); compter(p); verifier(p);
+    });
+  });
+  $$('[data-radius-mode]').forEach((b) => b.addEventListener('click', () => choisir(b.dataset.radiusMode)));
+  $('[data-radius-raz]')?.addEventListener('click', () => choisir('classique', .4));
+  choisir('classique', 0);
+  if (window.ScrollTrigger) gsap.fromTo($('.jr-touche', svg), { strokeDashoffset: 1 }, { strokeDashoffset: 0, ease: 'none', scrollTrigger: { trigger: svg, start: 'top 85%', end: 'center 50%', scrub: .5 } });
 }
 
 /* ---------- Visionneuse des plans cotés ---------- */
@@ -117,7 +165,8 @@ function collection(devis) {
   const compte = $('[data-compte]'), aucun = $('[data-aucun]');
   const sans = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/″/g, '').replace(/,/g, '.');
   const params = new URLSearchParams(location.search);
-  ['famille', 'type', 'techno'].forEach((n) => { const v = params.get(n); if (v) { const r = form.querySelector(`[name="${n}"][value="${CSS.escape(v)}"]`); if (r) r.checked = true; } });
+  const champ = (n, v) => { const el = form.querySelector(`[name="${n}"][value="${CSS.escape(v)}"]`); if (el && el.type === 'radio') el.checked = true; else if (form.elements[n] && form.elements[n].tagName === 'SELECT') form.elements[n].value = v; };
+  ['famille', 'type', 'techno'].forEach((n) => { const v = params.get(n); if (v) champ(n, v); });
   if (params.get('q')) form.q.value = params.get('q');
   let premier = true;
   function appliquer() {
@@ -132,8 +181,8 @@ function collection(devis) {
       if (ok && p.classList.contains('cache')) { p.classList.remove('cache'); p.classList.add('sort'); requestAnimationFrame(() => requestAnimationFrame(() => p.classList.remove('sort'))); }
       else if (!ok && !p.classList.contains('cache')) { p.classList.add('cache'); }
     });
-    const autre = d.famille === 'mecaniques' || d.famille === 'accessoires';
-    compte.textContent = n === 1 ? '1 pièce' : `${n} pièces`;
+    const autre = d.famille === 'autres';
+    compte.textContent = autre ? (compte.dataset.surDemande || '') : n === 1 ? '1 pièce' : `${n} pièces`;
     aucun.hidden = n > 0 || autre;
     const u = new URL(location.href);
     ['famille', 'type', 'techno', 'q'].forEach((k) => { if (d[k]) u.searchParams.set(k, d[k]); else u.searchParams.delete(k); });
@@ -154,7 +203,8 @@ function collection(devis) {
     const f = a.dataset.onglet || 'chevalets';
     const r = form.querySelector(`[name="famille"][value="${f}"]`); if (r) r.checked = true;
     appliquer();
-    const cible = (f === 'mecaniques' || f === 'accessoires') ? $('#mecaniques') : $('#collection');
+    const cible = f === 'autres' ? $('#mecaniques') : $('#collection');
+    if (cible) history.replaceState(history.state, '', location.pathname + location.search + '#' + cible.id);
     cible?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }));
   appliquer();
@@ -213,6 +263,7 @@ function rendezVous() {
   if (!form) return;
   const jours = $('[data-rdv-jours]'), mois = $('[data-rdv-mois]'), recap = $('[data-rdv-recap-texte]');
   const msg = form.querySelector('[data-message-envoi]');
+  const T = { agenda: form.dataset.agenda };
   const NOMS = ['dim.', 'lun.', 'mar.', 'mer.', 'jeu.', 'ven.', 'sam.'];
   const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
   /* Date et heure à Gières, quel que soit le fuseau du visiteur. */
@@ -270,6 +321,22 @@ function rendezVous() {
       (form.querySelector(!j ? '[name="jour"]:not(:disabled)' : '[name="heure"]:not(:disabled)'))?.focus();
     } else if (err) err.textContent = '';
   }, true);
+  /* Après l'envoi simulé : carte de confirmation et fichier agenda (.ics), à l'heure de Gières. */
+  form.addEventListener('submit', () => setTimeout(() => {
+    const j = form.querySelector('[name="jour"]:checked'), h = form.querySelector('[name="heure"]:checked');
+    if (!msg || msg.hidden || !j || !h || form.querySelector('.rdv-agenda')) return;
+    const d = j.value.replace(/-/g, ''), hh = h.value.replace(':', '');
+    const fin = String(parseInt(hh.slice(0, 2), 10) + 1).padStart(2, '0') + hh.slice(2);
+    const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//FAUVE guitar parts//Maquette//FR', 'BEGIN:VEVENT', `UID:${Date.now()}@fauve-maquette`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').slice(0, 15)}Z`,
+      `DTSTART;TZID=Europe/Paris:${d}T${hh}00`, `DTEND;TZID=Europe/Paris:${d}T${fin}00`, 'SUMMARY:Showroom FAUVE guitar parts (demande simulée)', 'LOCATION:52 rue de la Libération\\, 38610 Gières', 'END:VEVENT', 'END:VCALENDAR'].join('\r\n');
+    const a = document.createElement('a');
+    a.className = 'lien-fleche rdv-agenda';
+    a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' }));
+    a.download = 'rendez-vous-fauve.ics';
+    a.setAttribute('data-sans-transition', '');
+    a.textContent = T.agenda || 'Ajouter à mon agenda';
+    msg.after(a);
+  }, 60));
   dessiner();
 }
 
@@ -277,6 +344,7 @@ export function initPages(devis) {
   departOuverture();
   ouverturesAuDefilement();
   schemas();
+  jeuRadius();
   visionneuse();
   collection(devis);
   rendezVous();

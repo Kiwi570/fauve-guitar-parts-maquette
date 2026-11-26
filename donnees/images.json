@@ -2779,5 +2779,72 @@
       "partenaire-boxis-240.webp": 2168
     },
     "media": "c.media({ nom: 'partenaire-boxis', alt: \"Boxis Guitars\", sizes: '240px' })"
+  },
+  "famille-autres": {
+    "nom": "famille-autres",
+    "source": "recu/chevalets-recadre.jpg",
+    "role": "carte-service",
+    "alt": "Mécanique, boutons et chevalets FAUVE sur ardoise",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "64daf334675b1aa0",
+    "ratio": "4:5",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 22.7,
+      "l": 77.1,
+      "h": 59.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 766,
+      "top": 0,
+      "width": 940,
+      "height": 1175,
+      "source": [
+        1766,
+        1175
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,24 fois (source de 940 px après recadrage)"
+    ],
+    "fichiers": [
+      "famille-autres-1168.webp"
+    ],
+    "poids": {
+      "famille-autres-1168.webp": 237054
+    },
+    "media": "c.media({ nom: 'famille-autres', alt: \"Mécanique, boutons et chevalets FAUVE sur ardoise\", cadrage: '50% 45%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
   }
 }

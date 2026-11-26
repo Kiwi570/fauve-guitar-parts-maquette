@@ -1,16 +1,16 @@
 {
- "id": "20261126-111313-standard-cible-partiel",
- "date": "2026-11-26T11:14:20.441Z",
+ "id": "20261126-132938-standard-cible-partiel",
+ "date": "2026-11-26T13:32:47.041Z",
  "niveau": "standard",
- "pages": "/",
+ "pages": "/atelier,/collection",
  "etapes": [
   "fichiers",
   "mesures",
-  "films"
+  "parcours"
  ],
- "version": "1",
+ "version": "2",
  "echecs": 0,
- "aRegarder": 6,
+ "aRegarder": 9,
  "nonLances": 0,
  "manquants": 0,
  "statut": "complet"

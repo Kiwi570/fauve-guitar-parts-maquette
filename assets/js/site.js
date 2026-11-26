@@ -1,23 +1,24 @@
 /* Effets propres à FAUVE guitar parts. Le socle gère l'ouverture, les transitions, l'en-tête, le menu, les boucles,
    les mesures et la bibliothèque d'effets (posés par attributs dans les pages).
-   Effets du plan (data-effet) : usinage, reflet, eclatee, radius, bouton, echantillons, axe, trajet, millesime, tiroirs, rendez-vous. */
-import { demarrer, boucle, versObjet, quand } from './socle/index.js?v=1';
-import { initEclatee } from './fauve/eclatee.js?v=1';
-import { initDevis } from './fauve/devis.js?v=1';
-import { initBouton } from './fauve/bouton.js?v=1';
-import { initPages, jouerPage, finalPage, arriveePage } from './fauve/pages.js?v=1';
+   Effets du plan (data-effet) : usinage, lampe, eclatee, bouton, echantillons, axe, radius-arc, trajet, millesime, tiroirs, rendez-vous. */
+import { demarrer, boucle, versObjet, quand } from './socle/index.js?v=2';
+import { initEclatee } from './fauve/eclatee.js?v=2';
+import { initDevis } from './fauve/devis.js?v=2';
+import { initBouton } from './fauve/bouton.js?v=2';
+import { initPages, jouerPage, finalPage, arriveePage } from './fauve/pages.js?v=2';
 
 const gsap = window.gsap;
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const sourisFine = matchMedia('(hover: hover) and (pointer: fine)').matches;
 
-/* Reflet : une lumière chaude glisse sur le métal sous la souris (lissage selon le temps écoulé, se stabilise à l'arrêt) ;
-   sur écran tactile, elle balaie lentement la pièce. */
-function reflet() {
+/* Lampe d'établi : le faisceau balaie seul le chevalet tant que la souris n'a pas bougé, puis la suit
+   (lissage selon le temps écoulé, se stabilise à l'arrêt). Ombre et lueur sont déplacées par transform. */
+function lampe() {
   const scene = $('.hero-scene');
   if (!scene) return;
-  let x = .58, y = .42, cx = x, cy = y, bouge = false;
+  let x = .58, y = .42, cx = x, cy = y, bouge = false, W = scene.clientWidth, H = scene.clientHeight;
+  new ResizeObserver(() => { W = scene.clientWidth; H = scene.clientHeight; }).observe(scene);
   if (sourisFine) {
     scene.addEventListener('pointermove', (e) => {
       bouge = true;
@@ -25,13 +26,17 @@ function reflet() {
       cx = (e.clientX - r.left) / r.width; cy = (e.clientY - r.top) / r.height;
     });
   }
+  let dernier = '';
   boucle(scene, (dt, t) => {
-    if (!bouge) { cx = .5 + Math.sin(t * .35) * .22; cy = .42 + Math.cos(t * .27) * .1; }
+    if (!bouge) { cx = .54 + Math.sin(t * .55) * .24; cy = .44 + Math.cos(t * .41) * .16; }
     const k = 1 - Math.exp(-dt * 6);
     x += (cx - x) * k; y += (cy - y) * k;
     if (Math.abs(cx - x) < .0005 && Math.abs(cy - y) < .0005) { x = cx; y = cy; }
-    scene.style.setProperty('--rx', x.toFixed(4));
-    scene.style.setProperty('--ry', y.toFixed(4));
+    const v = `${((x - .5) * W).toFixed(1)}|${((y - .5) * H).toFixed(1)}`;
+    if (v === dernier) return;
+    dernier = v;
+    scene.style.setProperty('--lx', ((x - .5) * W).toFixed(1) + 'px');
+    scene.style.setProperty('--ly', ((y - .5) * H).toFixed(1) + 'px');
   });
 }
 
@@ -45,16 +50,6 @@ function cotes() {
 function tracerCotes(delai = 0) {
   if (!gsap) return;
   gsap.fromTo('.hero-cotes path', { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.1, stagger: .18, ease: 'power2.inOut', delay: delai });
-}
-
-/* True Radius : l'arc de la touche se trace, puis chaque paire de pontets se pose dessus. */
-function radius() {
-  const schema = $('.techno-schema');
-  if (!schema || !window.ScrollTrigger) return;
-  const p = $$('.radius-p', schema);
-  const tl = gsap.timeline({ scrollTrigger: { trigger: schema, start: 'top 85%', end: 'center 45%', scrub: .5 } });
-  tl.fromTo($('.radius-touche', schema), { strokeDashoffset: 1 }, { strokeDashoffset: 0, ease: 'none', duration: 1 }, 0)
-    .fromTo(p, { y: (i) => [26, 40, 26][i], opacity: .4 }, { y: (i) => [0, 0, 0][i], opacity: 1, stagger: .15, duration: .7, ease: 'power2.out' }, .3);
 }
 
 /* Rail des chevalets : boutons précédent et suivant. */
@@ -89,9 +84,8 @@ let devis = null;
 demarrer({
   preparer() {
     devis = initDevis();
-    reflet();
+    lampe();
     cotes();
-    radius();
     rail();
     initEclatee($('#eclatee'));
     initBouton(devis);

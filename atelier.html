@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/instrument-serif-italique.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#141311">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -83,7 +83,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </nav>
     <div class="entete-actions">
       <button type="button" class="entete-devis" data-devis-ouvrir aria-label="Ma demande de devis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z M15 3v4h4 M9 12h7 M9 16h7"/></svg><span class="entete-devis-texte">Devis</span><span class="entete-devis-compte" data-devis-compte hidden>0</span></button>
-      <a class="bouton" href="/showroom-contact?sujet=devis#contact" data-libelle="Showroom et contact">Demander un devis</a>
+      <a class="bouton" href="/showroom-contact?sujet=devis" data-devis-ouvrir data-sans-transition>Demander un devis</a>
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
     </div>
@@ -108,7 +108,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
   <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/atelier" class="menu-lien" data-libelle="L’atelier" aria-current="page">L’atelier</a></li><li style="--i:2"><a href="/notre-histoire" class="menu-lien" data-libelle="Notre histoire">Notre histoire</a></li><li style="--i:3"><a href="/collection" class="menu-lien" data-libelle="Collection">Collection</a></li><li style="--i:4"><a href="/showroom-contact" class="menu-lien" data-libelle="Showroom et contact">Showroom et contact</a></li></ul>
-  <p class="menu-actions"><a class="bouton" href="/showroom-contact?sujet=devis#contact" data-libelle="Showroom et contact">Demander un devis</a> <a class="bouton bouton--contour" href="tel:+33482866980">Appeler 04 82 86 69 80</a></p>
+  <p class="menu-actions"><a class="bouton" href="/showroom-contact?sujet=devis" data-devis-ouvrir data-sans-transition>Demander un devis</a> <a class="bouton bouton--contour" href="tel:+33482866980">Appeler 04 82 86 69 80</a></p>
   <p class="menu-horaires">Showroom du lundi au vendredi, 10 h à 18 h, sur rendez-vous</p>
 </div>
 <main id="contenu" tabindex="-1">
@@ -118,7 +118,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p class="surtitre" data-anime="gsap" data-ouv>L’atelier</p>
       <h1 class="titre-geant"><span class="ligne-masque"><span class="ouv-ligne" data-anime="gsap">La matière</span></span><span class="ligne-masque"><span class="ouv-ligne" data-anime="gsap"><em>est un choix</em></span></span></h1>
       <p class="ouv-intro masque-ecran-tres-bas" data-anime="gsap" data-ouv>Il n’existe pas de matériau parfait. Chaque alliage a ses qualités, ses contraintes et son caractère.</p>
-      <p class="hero-actions" data-anime="gsap" data-ouv><a href="/showroom-contact?sujet=devis#contact" class="bouton" data-libelle="Showroom et contact" data-action-principale>Demander un devis</a></p>
+      <p class="hero-actions" data-anime="gsap" data-ouv><a class="bouton" href="/showroom-contact?sujet=devis" data-devis-ouvrir data-sans-transition data-action-principale>Demander un devis</a></p>
       <p class="hero-info" data-info-cle data-anime="gsap" data-ouv>Des alliages courants aux plus exclusifs</p>
     </div>
     <ul class="echantillons">
@@ -149,13 +149,9 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="criteres conteneur" id="criteres">
   <div class="criteres-tete">
-    <h2 class="titre-grand" data-anime="lignes">Cinq critères, une fonction</h2>
+    <h2 class="titre-grand" data-anime="lignes">Cinq critères, <em>une</em> fonction</h2>
     <p data-anime>Aucun matériau ne surpasse toujours les autres. Le choix dépend de la fonction de la pièce, de l’instrument et des besoins du musicien ou du luthier.</p>
-    <svg class="radar" viewBox="0 0 220 220" aria-hidden="true" data-visuel>
-  <polygon points="110,20 196,82 163,183 57,183 24,82" fill="none"/>
-  <polygon points="110,56 162,94 142,154 78,154 58,94" fill="none"/>
-  <path d="M110 110L110 20M110 110L196 82M110 110L163 183M110 110L57 183M110 110L24 82"/>
-</svg>
+    <ul class="disques" data-visuel data-anime="cascade" aria-label="Des alliages courants aux plus exclusifs"><li><span class="disque m-laiton" aria-hidden="true"></span>Laiton</li><li><span class="disque m-acier" aria-hidden="true"></span>Acier</li><li><span class="disque m-aluminium" aria-hidden="true"></span>Aluminium</li></ul>
   </div>
   <ol class="criteres-liste" data-anime="cascade">
     <li><span class="critere-num">01</span><h3>Densité</h3><p>La masse de la pièce, au cœur de la transmission des vibrations.</p></li><li><span class="critere-num">02</span><h3>Rigidité</h3><p>Sa tenue sous la tension des cordes.</p></li><li><span class="critere-num">03</span><h3>Résistance</h3><p>Sa réponse aux efforts, aux chocs et à l’usure.</p></li><li><span class="critere-num">04</span><h3>Usinabilité</h3><p>La précision qu’elle permet à l’usinage.</p></li><li><span class="critere-num">05</span><h3>Durabilité</h3><p>Sa façon de vieillir, et de se patiner.</p></li>
@@ -170,7 +166,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure></div>
     <div>
-      <h2 class="titre-grand" data-anime="lignes">Les détails façonnent le caractère</h2>
+      <h2 class="titre-grand" data-anime="lignes">Les détails font <em>le caractère</em></h2>
       <p class="details-intro" data-anime>Les petits détails font les grandes différences. Visibles ou cachés, ils reçoivent la même attention.</p>
       <ol class="details-liste" data-anime="cascade">
         <li><span class="critere-num">01</span><div><h3>Courbes et arêtes adoucies</h3><p>Pour le confort de la paume, en palm mute.</p></div></li><li><span class="critere-num">02</span><div><h3>Guide-cordes</h3><p>Pensé pour limiter les contraintes sur la corde.</p></div></li><li><span class="critere-num">03</span><div><h3>Logement de la boule</h3><p>Qui protège la corde à son point d’ancrage.</p></div></li><li><span class="critere-num">04</span><div><h3>Pontets pré-radiussés</h3><p>Au radius de la touche, dès le montage.</p></div></li><li><span class="critere-num">05</span><div><h3>Repères de montage discrets</h3><p>Pour positionner le chevalet sans hésiter.</p></div></li>
@@ -182,7 +178,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <section class="techno-sec conteneur" id="true-axis">
   <div class="techno-sec-texte">
     <p class="surtitre" data-anime>True Axis Technology™</p>
-    <h2 class="titre-grand" data-anime="lignes">L’axe du pontet suit la corde</h2>
+    <h2 class="titre-grand" data-anime="lignes">L’axe suit <em>la corde</em></h2>
     <p data-anime>Sur un chevalet compensé, les pontets sont inclinés pour régler l’intonation : leur axe ne suit plus tout à fait la corde. True Axis réoriente chaque pontet pour que son axe de contact suive le trajet de la corde, en gardant la compensation.</p>
     <p class="schema-etat" aria-hidden="true"><span class="actif" data-axe-avant>Pontet incliné classique</span> → <span data-axe-apres>True Axis</span></p>
   </div>
@@ -201,23 +197,42 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <section class="techno-sec techno-sec--inverse conteneur" id="true-radius">
   <div class="techno-sec-texte">
     <p class="surtitre" data-anime>True Radius Technology™</p>
-    <h2 class="titre-grand" data-anime="lignes">Le radius, dès le montage</h2>
+    <h2 class="titre-grand" data-anime="lignes">Réglez <em>le radius</em></h2>
     <p data-anime>Sur un chevalet classique, les pontets sont identiques : on retrouve le radius de la touche en montant chaque pontet à sa hauteur, ce qui change sa géométrie. Les pontets True Radius sont compensés, pré-radiussés à 9,5″ et appairés E/A, D/G, B/E : chaque paire a sa géométrie, et la plage de réglage reste entière.</p>
     <ul class="avantages" data-anime="cascade"><li>Les rampes de guidage gardent leur orientation</li><li>Moins de contraintes mécaniques sur les cordes</li><li>Des réglages plus reproductibles au changement de cordes</li></ul>
   </div>
   <div class="techno-sec-visuel">
-    <div class="schema-cadre" data-effet="radius-comparateur"><svg class="schema schema-radius" viewBox="0 0 360 220" aria-hidden="true" data-visuel>
-  <path class="sch-touche" d="M20 70 Q180 10 340 70" pathLength="1"/>
-  <text class="sch-txt" x="180" y="20" text-anchor="middle">R 9,5″</text>
-  <g data-radius-paire="0"><rect class="sch-p" x="38" y="96" width="84" height="26" rx="7"/><rect class="sch-vis" x="56" y="122" width="8" height="40"/><rect class="sch-vis" x="96" y="122" width="8" height="40"/></g>
-  <g data-radius-paire="1"><rect class="sch-p" x="138" y="96" width="84" height="26" rx="7"/><rect class="sch-vis" x="156" y="122" width="8" height="40"/><rect class="sch-vis" x="196" y="122" width="8" height="40"/></g>
-  <g data-radius-paire="2"><rect class="sch-p" x="238" y="96" width="84" height="26" rx="7"/><rect class="sch-vis" x="256" y="122" width="8" height="40"/><rect class="sch-vis" x="296" y="122" width="8" height="40"/></g>
-  <path class="sch-plaque" d="M20 166H340"/>
-  <g class="sch-noms"><text x="80" y="200">E/A</text><text x="180" y="200">D/G</text><text x="280" y="200">B/E</text></g>
-</svg></div>
+    <div class="schema-cadre jeu-cadre" data-grille="manipuler"><svg class="jeu-radius" viewBox="0 0 420 250" data-jeu-radius data-visuel role="group" aria-label="Jeu : caler les trois paires de pontets sous les cordes">
+  <path class="jr-touche" d="M30 90 Q210 30 390 90" pathLength="1" data-effet="radius-arc"/>
+  <text class="sch-txt" x="210" y="22" text-anchor="middle">R 9,5″</text>
+  <circle class="jr-corde" cx="60" cy="80.8" r="4.5"/><circle class="jr-corde" cx="120" cy="67.5" r="4.5"/><circle class="jr-corde" cx="180" cy="60.8" r="4.5"/><circle class="jr-corde" cx="240" cy="60.8" r="4.5"/><circle class="jr-corde" cx="300" cy="67.5" r="4.5"/><circle class="jr-corde" cx="360" cy="80.8" r="4.5"/>
+  <path class="jr-plaque" d="M30 204H390"/>
+  <g class="jr-paire" data-paire="0" data-x="90" tabindex="0" role="slider" aria-label="E/A" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <rect class="jr-prise" x="34" y="40" width="112" height="176"/>
+    <rect class="jr-vis" x="60" y="120" width="7" height="84"/><rect class="jr-vis" x="113" y="120" width="7" height="84"/>
+    <path class="jr-pontet" d="M45 120 H135 V144 H45 Z"/>
+    <text class="jr-nom" x="90" y="236" text-anchor="middle">E/A</text>
+    <text class="jr-ok" x="90" y="112" text-anchor="middle">✓</text>
+  </g><g class="jr-paire" data-paire="1" data-x="210" tabindex="0" role="slider" aria-label="D/G" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <rect class="jr-prise" x="154" y="40" width="112" height="176"/>
+    <rect class="jr-vis" x="180" y="120" width="7" height="84"/><rect class="jr-vis" x="233" y="120" width="7" height="84"/>
+    <path class="jr-pontet" d="M165 120 H255 V144 H165 Z"/>
+    <text class="jr-nom" x="210" y="236" text-anchor="middle">D/G</text>
+    <text class="jr-ok" x="210" y="112" text-anchor="middle">✓</text>
+  </g><g class="jr-paire" data-paire="2" data-x="330" tabindex="0" role="slider" aria-label="B/E" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <rect class="jr-prise" x="274" y="40" width="112" height="176"/>
+    <rect class="jr-vis" x="300" y="120" width="7" height="84"/><rect class="jr-vis" x="353" y="120" width="7" height="84"/>
+    <path class="jr-pontet" d="M285 120 H375 V144 H285 Z"/>
+    <text class="jr-nom" x="330" y="236" text-anchor="middle">B/E</text>
+    <text class="jr-ok" x="330" y="112" text-anchor="middle">✓</text>
+  </g>
+</svg><p class="jeu-mention">Schéma illustratif</p></div>
+    <p class="jeu-statut" data-jeu-statut aria-live="polite">Pontets identiques : montez chaque paire jusqu’aux cordes (glisser, ou flèches du clavier).</p>
+    <script type="application/json" data-jeu-textes>{"consigne":"Pontets identiques : montez chaque paire jusqu’aux cordes (glisser, ou flèches du clavier).","gagne":"Calé en {n} réglages, en montant chaque pontet à sa hauteur. Avec True Radius, le radius est là dès le montage.","calee":"{p} calée.","trueOk":"True Radius : les trois paires sont pré-radiussées, les vis gardent leur plage de réglage entière."}</script>
     <div class="comparer" role="group" aria-label="Comparer">
-      <button type="button" class="pastille-bouton" data-radius-mode="classique" aria-pressed="false">Pontets identiques</button>
-      <button type="button" class="pastille-bouton" data-radius-mode="true" aria-pressed="true">True Radius</button>
+      <button type="button" class="pastille-bouton" data-radius-mode="classique" aria-pressed="true">Pontets identiques</button>
+      <button type="button" class="pastille-bouton" data-radius-mode="true" aria-pressed="false">True Radius</button>
+      <button type="button" class="pastille-bouton" data-radius-raz>Recommencer</button>
     </div>
     <p class="phrase" data-anime="lignes">Le réglage adapte la pièce à l’instrument, il ne corrige pas sa conception.</p>
   </div>
@@ -225,7 +240,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <section class="techno-sec conteneur" id="true-load-path">
   <div class="techno-sec-texte">
     <p class="surtitre" data-anime>True Load Path Technology™</p>
-    <h2 class="titre-grand" data-anime="lignes">Un chemin pour chaque corde</h2>
+    <h2 class="titre-grand" data-anime="lignes">Un chemin <em>par corde</em></h2>
     <p data-anime>Sur le ROGUE en Wraparound, chaque corde a sa rampe. La position d’ancrage, la longueur du trajet et les rayons de courbure sont calculés pour que la corde s’enroule au-delà de sa partie torsadée, qui n’est jamais un point d’appui.</p>
   </div>
   <div class="techno-sec-visuel">
@@ -251,13 +266,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   <div class="conteneur usinage-contenu">
-    <h2 class="titre-geant" data-anime="lignes">Taillé dans la masse</h2>
+    <h2 class="titre-geant" data-anime="lignes">Taillé dans <em>la masse</em></h2>
     <p data-anime>Chaque composant est intégralement usiné à partir d’un bloc de matériau soigneusement choisi : la précision dimensionnelle et la répétabilité viennent de là.</p>
   </div>
 </section>
 <section class="plans conteneur" id="plans">
   <div class="plans-tete">
-    <h2 class="titre-moyen" data-anime="lignes">Des plans cotés pour chaque pièce</h2>
+    <h2 class="titre-moyen" data-anime="lignes">Des plans <em>cotés</em></h2>
     <p data-anime>Chaque fiche a ses plans cotés, pour vérifier la compatibilité avant de commander.</p>
   </div>
   <ul class="plans-liste" data-anime="cascade">
@@ -283,10 +298,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   <div class="conteneur fin-contenu">
-    <h2 class="titre-geant" data-anime="lignes">Choisissons la matière ensemble</h2>
+    <h2 class="titre-geant" data-anime="lignes">Choisissons <em>ensemble</em></h2>
     <p data-anime>Envoyez-nous votre instrument et votre usage : nous vous conseillons la matière et la finition.</p>
     <p class="fin-actions" data-anime>
-      <a href="/showroom-contact?sujet=devis#contact" class="bouton" data-libelle="Showroom et contact">Demander un devis</a>
+      <a class="bouton" href="/showroom-contact?sujet=devis" data-devis-ouvrir data-sans-transition>Demander un devis</a>
       <a href="/showroom-contact#rendez-vous" class="bouton bouton--contour" data-libelle="Showroom et contact">Comparer au showroom</a>
     </p>
   </div>
@@ -324,8 +339,9 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </footer>
 <div data-barre-fixe>
   <a class="bouton bouton--contour" href="tel:+33482866980">Appeler</a>
-  <a class="bouton" href="/showroom-contact?sujet=devis#contact" data-libelle="Showroom et contact">Devis</a>
+  <a class="bouton barre-devis" href="/showroom-contact?sujet=devis" data-devis-ouvrir data-sans-transition>Devis <span class="entete-devis-compte" data-devis-compte hidden>0</span></a>
 </div>
+<button type="button" class="devis-pastille" data-devis-ouvrir data-devis-pastille data-grille="retour" aria-label="Ma demande de devis" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z M15 3v4h4 M9 12h7 M9 16h7"/></svg><span>Devis</span><span class="entete-devis-compte" data-devis-compte>0</span></button>
 <div class="devis" data-devis data-recouvrement hidden>
   <div class="devis-fond" data-devis-fermer></div>
   <section class="devis-panneau" role="dialog" aria-modal="true" aria-labelledby="devis-titre" tabindex="-1">
@@ -334,10 +350,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <button type="button" class="devis-x" data-devis-fermer aria-label="Fermer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
     </header>
     <div class="devis-etape" data-devis-etape="liste">
-      <p class="devis-vide" data-devis-vide>Votre demande est vide. Ajoutez des pièces depuis la collection. <a href="/collection#collection" class="lien-fleche" data-libelle="Collection">Parcourir la collection</a></p>
+      <p class="devis-vide" data-devis-vide>Ajoutez des pièces depuis la collection, ou décrivez directement votre projet. <a href="/collection#collection" class="lien-fleche" data-libelle="Collection">Parcourir la collection</a></p>
       <ul class="devis-lignes" data-devis-lignes></ul>
       <p class="devis-note">Pas de prix affiché : le devis tient compte des matières, des finitions et de votre compte professionnel.</p>
-      <p class="devis-pied"><span data-devis-total aria-live="polite"></span><button type="button" class="bouton" data-devis-suite>Mes coordonnées</button></p>
+      <p class="devis-pied"><span data-devis-total aria-live="polite"></span><button type="button" class="bouton" data-devis-suite data-texte-plein="Mes coordonnées" data-texte-vide="Décrire mon projet">Décrire mon projet</button></p>
     </div>
     <form class="devis-etape formulaire" data-devis-etape="coordonnees" data-devis-form novalidate hidden>
       <div class="champ"><label for="d-societe">Atelier ou société</label><input id="d-societe" name="societe" autocomplete="organization"></div>
@@ -345,7 +361,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <div class="champ"><label for="d-email">E-mail</label><input id="d-email" name="email" type="email" autocomplete="email" required></div>
       <div class="champ"><label for="d-tel">Téléphone</label><input id="d-tel" name="tel" type="tel" autocomplete="tel"></div>
       <div class="champ"><label for="d-profil">Vous êtes</label><select id="d-profil" name="profil"><option>Luthier ou atelier</option><option>Distributeur ou magasin</option><option>Guitariste</option></select></div>
-      <div class="champ"><label for="d-message">Matières, finitions, instrument</label><textarea id="d-message" name="message" rows="3"></textarea></div>
+      <div class="champ"><label for="d-message">Votre projet : instrument, pièces, matières, finitions</label><textarea id="d-message" name="message" rows="3"></textarea></div>
       <p class="mention-donnees">Vos données servent uniquement à vous répondre. <a href="#confidentialite">Politique de confidentialité</a> : à compléter.</p>
       <p class="devis-pied"><button type="button" class="bouton bouton--contour" data-devis-retour>Revenir à la sélection</button><button type="submit" class="bouton">Envoyer la demande</button></p>
     </form>

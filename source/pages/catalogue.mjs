@@ -24,7 +24,7 @@ export default (c) => {
   </div>
   <div class="ouv-catalogue-bandeau">
     ${c.media({ nom: 'p-aeon-x', alt: c.s('catalogue.ouverture.alt'), cadrage: '45% 52%', priorite: true, classe: 'bandeau-media', sizes: '100vw', attrs: 'data-iris-centre data-fx="parallaxe"' })}
-    <ul class="onglets" data-effet="tiroirs">
+    <ul class="onglets" data-masque-barre data-effet="tiroirs">
       ${cat.familles.map((f) => html`<li data-anime="gsap"><a href="?famille=${f.id}#collection" data-sans-transition data-onglet="${f.id}"><span class="onglet-nom">${f.court}</span><span class="onglet-n">${nb(f.id) ? String(nb(f.id)).padStart(2, '0') : '—'}</span></a></li>`)}
     </ul>
   </div>
@@ -49,36 +49,30 @@ export default (c) => {
 <section class="catalogue clair" id="collection">
   <div class="conteneur">
     <div class="catalogue-tete">
-      <h2 class="titre-grand" data-anime="lignes">${c.t('catalogue.filtres.titre')}</h2>
-      <p class="catalogue-compte" data-compte aria-live="polite">${c.t('catalogue.filtres.resultats', { n: cat.produits.length })}</p>
+      <h2 class="titre-grand" data-anime="lignes">${c.tb('catalogue.filtres.titre')}</h2>
     </div>
-    <form class="filtres" data-filtres role="search" data-anime>
-      <fieldset class="filtres-groupe"><legend>${c.t('catalogue.filtres.famille')}</legend>
+    <form class="filtres" data-filtres role="search">
+      <fieldset class="filtres-groupe filtres-familles"><legend class="visuellement-cache">${c.t('catalogue.filtres.famille')}</legend>
         <label class="puce"><input type="radio" name="famille" value="" checked><span>${c.t('catalogue.filtres.toutes')}</span></label>
         ${cat.familles.map((f) => html`<label class="puce${nb(f.id) ? '' : ' puce--vide'}"><input type="radio" name="famille" value="${f.id}"><span>${f.court}</span></label>`)}
       </fieldset>
-      <fieldset class="filtres-groupe"><legend>${c.t('catalogue.filtres.type')}</legend>
-        <label class="puce"><input type="radio" name="type" value="" checked><span>${c.t('catalogue.filtres.tous')}</span></label>
-        ${cat.types.map((t) => html`<label class="puce"><input type="radio" name="type" value="${t.id}"><span>${t.nom}</span></label>`)}
-      </fieldset>
-      <fieldset class="filtres-groupe"><legend>${c.t('catalogue.filtres.techno')}</legend>
-        <label class="puce"><input type="radio" name="techno" value="" checked><span>${c.t('catalogue.filtres.toutes')}</span></label>
-        ${cat.technos.map((t) => html`<label class="puce"><input type="radio" name="techno" value="${t.id}"><span>${t.nom}</span></label>`)}
-      </fieldset>
-      <div class="champ filtres-recherche"><label for="recherche">${c.t('catalogue.filtres.recherche')}</label><input id="recherche" name="q" type="search" placeholder="${c.s('catalogue.filtres.placeholder')}" autocomplete="off"></div>
+      <div class="champ champ--compact"><label for="f-type">${c.t('catalogue.filtres.type')}</label><select id="f-type" name="type"><option value="">${c.t('catalogue.filtres.tous')}</option>${cat.types.map((t) => html`<option value="${t.id}">${t.nom}</option>`)}</select></div>
+      <div class="champ champ--compact"><label for="f-techno">${c.t('catalogue.filtres.techno')}</label><select id="f-techno" name="techno"><option value="">${c.t('catalogue.filtres.toutes')}</option>${cat.technos.map((t) => html`<option value="${t.id}">${t.nom}</option>`)}</select></div>
+      <div class="champ champ--compact filtres-recherche"><label for="recherche">${c.t('catalogue.filtres.recherche')}</label><input id="recherche" name="q" type="search" placeholder="${c.s('catalogue.filtres.placeholder')}" autocomplete="off"></div>
+      <p class="filtres-compte" data-compte data-sur-demande="${c.s('catalogue.filtres.surDemande')}" aria-live="polite">${c.t('catalogue.filtres.resultats', { n: cat.produits.length })}</p>
     </form>
     <ul class="produits" data-produits data-anime="cascade">
       ${cat.produits.map((p) => html`<li class="produit" id="modele-${p.id}" data-produit="${p.id}" data-famille="${p.famille}" data-type="${p.type}" data-techno="${p.techno.join(' ')}" data-cherche="${[p.nom, type(p.type), p.resume, p.compat, ...p.techno.map(techno)].join(' ')}">
         <a class="produit-lien" href="?modele=${p.id}" data-fiche="${p.id}" data-sans-transition>
           ${c.media({ nom: p.image, alt: p.nom, classe: 'produit-media', sizes: '(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 30vw' })}
           <span class="produit-type">${type(p.type)}</span>
-          <span class="produit-nom">${p.nom}</span>
+          <span class="produit-nom">${p.nom.split(' ').map((m, i) => html`${i ? ' ' : ''}<span class="insecable">${m}</span>`)}</span>
           <span class="produit-resume">${p.resume}</span>
           ${p.techno.length ? html`<span class="produit-technos">${p.techno.map((t) => html`<span>${techno(t)}</span>`)}</span>` : ''}
         </a>
         <p class="produit-actions">
           <a class="lien-fleche" href="?modele=${p.id}" data-fiche="${p.id}" data-sans-transition>${c.t('catalogue.carte.fiche')}<span class="visuellement-cache"> ${p.nom}</span></a>
-          <button type="button" class="bouton bouton--petit" data-devis-ajouter="${p.id}" data-devis-nom="${p.nom}" data-devis-image="${p.image}"><span class="ajout-texte">${c.t('catalogue.carte.ajouter')}</span><span class="ajout-fait">${c.t('catalogue.carte.ajoute')}</span><span class="visuellement-cache"> : ${p.nom}</span></button>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="${p.id}" data-devis-nom="${p.nom}" data-devis-image="${p.image}"><span class="ajout-texte">${c.t('catalogue.carte.ajouter')}</span><span class="ajout-court" aria-hidden="true">+ ${c.t('commun.devis')}</span><span class="ajout-fait">${c.t('catalogue.carte.ajoute')}</span><span class="visuellement-cache"> : ${p.nom}</span></button>
         </p>
       </li>`)}
     </ul>
@@ -86,9 +80,9 @@ export default (c) => {
     <div class="autres" id="mecaniques" data-autres>
       ${c.media({ nom: 'famille-mecaniques', alt: c.s('catalogue.autres.alt'), classe: 'autres-media', sizes: '(max-width: 760px) 100vw, 32vw', attrs: 'data-anime="rideau"' })}
       <div>
-        <h3 class="titre-moyen" data-anime="lignes">${c.t('catalogue.autres.titre')}</h3>
+        <h3 class="titre-moyen" data-anime="lignes">${c.tb('catalogue.autres.titre')}</h3>
         <p data-anime>${c.t('catalogue.autres.texte')}</p>
-        <p data-anime>${c.lien('showroom', { ancre: 'contact', params: 'sujet=devis', classe: 'bouton', texte: c.t('catalogue.autres.action') })}</p>
+        <p data-anime>${html`<a class="bouton" href="${c.url('showroom', '', 'sujet=devis')}" data-devis-ouvrir data-sans-transition>${c.t('catalogue.autres.action')}</a>`}</p>
       </div>
     </div>
   </div>
@@ -129,7 +123,7 @@ export default (c) => {
 
 <section class="faq conteneur" id="faq">
   <div class="faq-tete">
-    <h2 class="titre-grand" data-anime="lignes">${c.t('catalogue.faq.titre')}</h2>
+    <h2 class="titre-moyen faq-titre" data-anime="lignes">${c.tb('catalogue.faq.titre')}</h2>
     ${c.media({ nom: 'pontets-cordes', alt: c.s('atelier.axe.alt'), classe: 'faq-media', sizes: '(max-width: 760px) 100vw, 34vw', attrs: 'data-fx="parallaxe"' })}
   </div>
   <div class="faq-liste" data-anime="cascade">
@@ -138,9 +132,9 @@ export default (c) => {
 </section>
 
 <section class="fin fin--court" id="fin">
-  ${c.media({ nom: 'collection', alt: '', classe: 'fin-media', sizes: '100vw', attrs: 'data-fx="parallaxe"' })}
+  ${c.media({ nom: 'tiroir', alt: '', classe: 'fin-media', sizes: '100vw', attrs: 'data-fx="parallaxe"' })}
   <div class="conteneur fin-contenu">
-    <h2 class="titre-geant" data-anime="lignes">${c.t('catalogue.fin.titre')}</h2>
+    <h2 class="titre-geant" data-anime="lignes">${c.tb('catalogue.fin.titre')}</h2>
     <p data-anime>${c.t('catalogue.fin.texte')}</p>
     <p class="fin-actions" data-anime>
       <button type="button" class="bouton" data-devis-ouvrir>${c.t('catalogue.fin.devis')}</button>

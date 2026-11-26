@@ -6,7 +6,7 @@ const NS = 'http://www.w3.org/2000/svg';
 export function initEclatee(root, options = {}) {
   const gsap = window.gsap, ScrollTrigger = window.ScrollTrigger;
   if (!root || !gsap || !ScrollTrigger) return;
-  const o = { ecart: 58, longueur: 2, lissage: .6, recomposer: true, leve: 10, largeurMin: 900, hauteurMin: 600, ...options };
+  const o = { ecart: 66, longueur: 2, lissage: .6, recomposer: true, leve: 10, largeurMin: 900, hauteurMin: 600, ...options };
   const svg = root.querySelector('.vec__svg');
   const plan = root.querySelector('.vec__plan');
   const boutons = [...root.querySelectorAll('.vec__legende[data-piece]')];
@@ -29,7 +29,7 @@ export function initEclatee(root, options = {}) {
     const et = document.createElement('span');
     et.className = 'vec__etiquette'; et.dataset.piece = id; et.setAttribute('aria-hidden', 'true');
     const num = document.createElement('b'); num.textContent = b.querySelector('.vec__num')?.textContent.trim() || String(i + 1).padStart(2, '0');
-    const nom = document.createElement('span'); nom.textContent = b.querySelector('.vec__nom')?.textContent.trim() || b.textContent.trim();
+    const nom = document.createElement('span'); nom.textContent = b.dataset.nom || b.querySelector('.vec__nom')?.firstChild?.textContent.trim() || b.textContent.trim();
     et.append(num, nom);
     et.style.setProperty('--x', ((xE - vb.x) / vb.width * 100).toFixed(3) + '%');
     plan.appendChild(et);

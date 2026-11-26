@@ -1,4 +1,4 @@
-# FAUVE guitar parts · maquette v1
+# FAUVE guitar parts · maquette v1.1
 
 Maquette de présentation du nouveau site de FAUVE guitar parts (accastillage de guitare électrique, Gières).
 Adresse prévue : https://fauve-guitar-parts-maquette.vercel.app

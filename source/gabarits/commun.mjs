@@ -60,7 +60,7 @@ function entete(c) {
     <div class="entete-actions">
       ${autreLangue.map((a) => html`<a class="entete-langue" href="${a.url}" hreflang="${a.l}" lang="${a.l}" data-langue="${a.l}" aria-label="${c.s('commun.langueAutre')}">${a.l}</a>`)}
       <button type="button" class="entete-devis" data-devis-ouvrir aria-label="${c.s('commun.devisAria')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z M15 3v4h4 M9 12h7 M9 16h7"/></svg><span class="entete-devis-texte">${c.t('commun.devis')}</span><span class="entete-devis-compte" data-devis-compte hidden>0</span></button>
-      ${c.site.actionEntete ? html`<a class="bouton" href="${c.url(c.site.actionEntete.page, c.site.actionEntete.ancre || '', c.site.actionEntete.params || '')}" data-libelle="${c.libelle(c.site.actionEntete.page)}">${c.t('commun.actionEntete')}</a>` : ''}
+      ${c.site.actionEntete ? html`<a class="bouton" href="${c.url(c.site.actionEntete.page, c.site.actionEntete.ancre || '', c.site.actionEntete.params || '')}" data-devis-ouvrir data-sans-transition>${c.t('commun.actionEntete')}</a>` : ''}
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="${c.s('commun.menu')}" data-libelle-fermer="${c.s('commun.fermer')}"><span data-libelle-bouton>${c.t('commun.menu')}</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>${c.t('commun.menu')}</a>
     </div>
@@ -85,7 +85,7 @@ function entete(c) {
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="${c.s('commun.menu')}">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">${c.t('commun.fermer')}</a></p>
   <ul>${navigation(c).map((k, i) => html`<li style="--i:${i}">${c.lien(k, { classe: 'menu-lien' })}</li>`)}</ul>
-  <p class="menu-actions"><a class="bouton" href="${c.url('showroom', 'contact', 'sujet=devis')}" data-libelle="${c.libelle('showroom')}">${c.t('commun.actionEntete')}</a> <a class="bouton bouton--contour" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.appeler')} ${c.site.contact.telephone}</a></p>
+  <p class="menu-actions"><a class="bouton" href="${c.url('showroom', '', 'sujet=devis')}" data-devis-ouvrir data-sans-transition>${c.t('commun.actionEntete')}</a> <a class="bouton bouton--contour" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.appeler')} ${c.site.contact.telephone}</a></p>
   <p class="menu-horaires">${c.t('commun.horaires')}</p>
   ${autreLangue.map((a) => html`<p><a class="entete-langue" href="${a.url}" hreflang="${a.l}" lang="${a.l}" data-langue="${a.l}">${c.s('commun.langueAutre')}</a></p>`)}
 </div>`;
@@ -129,7 +129,7 @@ function barre(c) {
   const a = c.site.actionEntete;
   return html`<div data-barre-fixe>
   <a class="bouton bouton--contour" href="tel:${c.site.contact.telephoneLien}">${c.t('commun.appeler')}</a>
-  ${a ? html`<a class="bouton" href="${c.url(a.page, a.ancre || '', a.params || '')}" data-libelle="${c.libelle(a.page)}">${c.t('commun.devisBarre')}</a>` : ''}
+  ${a ? html`<a class="bouton barre-devis" href="${c.url(a.page, a.ancre || '', a.params || '')}" data-devis-ouvrir data-sans-transition>${c.t('commun.devisBarre')} <span class="entete-devis-compte" data-devis-compte hidden>0</span></a>` : ''}
 </div>`;
 }
 
@@ -144,7 +144,8 @@ function voile(c) {
 }
 
 function devis(c) {
-  return html`<div class="devis" data-devis data-recouvrement hidden>
+  return html`<button type="button" class="devis-pastille" data-devis-ouvrir data-devis-pastille data-grille="retour" aria-label="${c.s('commun.devisAria')}" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z M15 3v4h4 M9 12h7 M9 16h7"/></svg><span>${c.t('commun.devis')}</span><span class="entete-devis-compte" data-devis-compte>0</span></button>
+<div class="devis" data-devis data-recouvrement hidden>
   <div class="devis-fond" data-devis-fermer></div>
   <section class="devis-panneau" role="dialog" aria-modal="true" aria-labelledby="devis-titre" tabindex="-1">
     <header class="devis-tete">
@@ -155,7 +156,7 @@ function devis(c) {
       <p class="devis-vide" data-devis-vide>${c.t('devis.vide')} ${c.lien('catalogue', { ancre: 'collection', texte: c.t('devis.parcourir'), classe: 'lien-fleche' })}</p>
       <ul class="devis-lignes" data-devis-lignes></ul>
       <p class="devis-note">${c.t('devis.sansPrix')}</p>
-      <p class="devis-pied"><span data-devis-total aria-live="polite"></span><button type="button" class="bouton" data-devis-suite>${c.t('devis.suite')}</button></p>
+      <p class="devis-pied"><span data-devis-total aria-live="polite"></span><button type="button" class="bouton" data-devis-suite data-texte-plein="${c.s('devis.suite')}" data-texte-vide="${c.s('devis.projet')}">${c.t('devis.projet')}</button></p>
     </div>
     <form class="devis-etape formulaire" data-devis-etape="coordonnees" data-devis-form novalidate hidden>
       <div class="champ"><label for="d-societe">${c.t('devis.societe')}</label><input id="d-societe" name="societe" autocomplete="organization"></div>

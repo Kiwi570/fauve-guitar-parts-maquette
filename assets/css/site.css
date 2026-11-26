@@ -425,7 +425,6 @@ fieldset { min-width: 0; }
 
 .criteres { padding-block: clamp(64px, 9vw, 120px); display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: clamp(28px, 5vw, 80px); align-items: start; }
 .criteres-tete > p { color: var(--texte-doux); }
-.radar { width: min(240px, 60%); margin-top: 24px; stroke: var(--laiton); stroke-width: 1.2; fill: none; overflow: visible; }
 .criteres-liste { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
 .criteres-liste li { display: grid; grid-template-columns: 3.2em minmax(0, 1fr); column-gap: 12px; padding: 18px 0; border-top: 1px solid var(--ligne); }
 .criteres-liste h3, .details-liste h3 { font-size: 1.05rem; margin: 0 0 4px; }
@@ -534,10 +533,10 @@ fieldset { min-width: 0; }
 .ouv-catalogue-cote > p:first-child { color: var(--texte-doux); }
 .ouv-catalogue-bandeau { position: relative; min-height: 30svh; display: grid; }
 .bandeau-media { border-radius: 0; height: 100%; }
-.onglets { position: absolute; left: 0; right: 0; bottom: 0; list-style: none; margin: 0; padding: 0 var(--gouttiere); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.onglets { position: absolute; left: 0; right: 0; bottom: 0; list-style: none; margin: 0; padding: 0 var(--gouttiere); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .onglets a { display: flex; justify-content: space-between; align-items: center; gap: 8px; min-height: 56px; padding: 0 18px; background: rgba(20, 19, 17, .94); border-radius: 8px 8px 0 0; text-decoration: none; font-family: var(--police-titres); font-stretch: 118%; font-weight: 700; text-transform: uppercase; font-size: clamp(.78rem, .7rem + .3vw, .95rem); border-top: 2px solid var(--laiton); }
 .onglet-n { font-family: var(--police-mono); color: var(--laiton); font-weight: 400; }
-@media (max-width: 760px) { .ouv-catalogue-tete { grid-template-columns: minmax(0, 1fr); } .onglets { grid-template-columns: repeat(2, minmax(0, 1fr)); } .ouv-catalogue-bandeau { min-height: 34svh; } }
+@media (max-width: 760px) { .ouv-catalogue-tete { grid-template-columns: minmax(0, 1fr); } .onglets { gap: 4px; } .onglets a { justify-content: flex-start; padding: 8px; font-size: 13px; font-stretch: 100%; letter-spacing: 0; line-height: 1.15; hyphens: none; overflow-wrap: normal; } .onglet-n { display: none; } .ouv-catalogue-bandeau { min-height: 34svh; } }
 @media (max-height: 500px) and (min-width: 761px) { .ouv-catalogue-bandeau { min-height: 26svh; } .onglets a { min-height: 44px; } }
 
 .pro { padding-block: clamp(40px, 6vw, 72px); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
@@ -684,7 +683,7 @@ html.js .fiches { display: none; }
 @media (max-width: 420px) { .ouv-showroom h1.titre-geant { font-size: clamp(1.9rem, 10vw, 2.6rem); } }
 
 html:not(.js) .hero-cotes path { stroke-dashoffset: 0; }
-html:not(.js) .entete-devis, html:not(.js) [data-devis-ouvrir] { display: none; }
+html:not(.js) .entete-devis, html:not(.js) button[data-devis-ouvrir] { display: none; }
 .entete-devis { border: 0; background: none; color: inherit; cursor: pointer; }
 @media (max-width: 420px) {
   h1, h2 { font-stretch: 112%; }
@@ -712,3 +711,145 @@ html:not(.js) :is(.hero, .ouv-atelier, .ouv-histoire, .ouv-catalogue, .ouv-showr
   .ouv-histoire .surtitre { display: none; }
 }
 @media (max-height: 620px) and (min-width: 761px) { .hero-intro { display: none; } .hero .surtitre { margin-bottom: .6em; } }
+
+/* ===== v1.1 ===== */
+.bouton--sombre { background: var(--graphite); color: var(--creme); }
+.bouton--sombre:hover { background: #2a2722; }
+
+/* Lampe d'établi : le chevalet sort de l'ombre sous un faisceau qui balaie seul, puis suit la souris.
+   Ombre et lueur sont de grands calques déplacés par transform (aucun repeint pendant le mouvement). */
+.hero-scene { overflow: hidden; }
+.hero-ombre, .hero-lueur { position: absolute; left: -100%; top: -100%; width: 300%; height: 300%; pointer-events: none; will-change: transform; transform: translate3d(var(--lx, 0px), var(--ly, 0px), 0); }
+.hero-ombre { background: radial-gradient(circle at center, rgba(10, 9, 8, 0) 0, rgba(10, 9, 8, 0) clamp(110px, 13vw, 230px), rgba(10, 9, 8, .84) clamp(260px, 30vw, 560px)); }
+.hero-lueur { background: radial-gradient(circle at center, rgba(255, 228, 170, .2) 0, rgba(255, 228, 170, .07) clamp(90px, 10vw, 180px), rgba(255, 228, 170, 0) clamp(200px, 22vw, 400px)); }
+.hero-reflet { display: none; }
+.hero-cotes, .hero-cote { z-index: 2; }
+.hero-aide { position: absolute; right: 16px; top: calc(var(--entete-h) + 16px); margin: 0; z-index: 2; font-family: var(--police-mono); font-size: max(13px, .8rem); color: var(--texte-doux); background: rgba(20, 19, 17, .85); padding: 4px 10px; border-radius: 999px; }
+@media (max-width: 760px) {
+  .hero-scene { height: 50svh; }
+  .hero-texte { margin-top: -56px; position: relative; z-index: 3; }
+  .hero-aide { top: 12px; }
+}
+@media (max-width: 760px) and (max-height: 640px) { .hero-scene { height: 34svh; } .hero-texte { margin-top: -24px; } }
+
+/* Collection de l'accueil : trois familles. */
+.familles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.famille-media { aspect-ratio: 4 / 4.4; }
+@media (max-width: 900px) { .familles { grid-template-columns: minmax(0, 1fr); } .famille-media { aspect-ratio: 16 / 10; } }
+
+/* Vue éclatée en métal, plus grande. */
+.vec { background: var(--graphite); }
+.vec__plan { --vec-ratio: 760 / 620; }
+.vec.vec--epinglee .vec__plan { width: min(100cqw, 100cqh * 760 / 620); }
+.mat-acier .vec__dessus { fill: url(#e-acier-dessus); }
+.mat-acier .vec__flanc--g { fill: url(#e-acier-g); }
+.mat-acier .vec__flanc--d { fill: url(#e-acier-d); }
+.mat-laiton .vec__dessus { fill: url(#e-laiton-dessus); }
+.mat-laiton .vec__flanc--g { fill: url(#e-laiton-g); }
+.mat-laiton .vec__flanc--d { fill: url(#e-laiton-d); }
+.vec__dessus, .vec__flanc { stroke: rgba(0, 0, 0, .45); stroke-width: .8; }
+.vec__ombre { fill: rgba(0, 0, 0, .38); stroke: none; }
+.vec__reflet { stroke: rgba(255, 255, 255, .55); stroke-width: 1.2; }
+.vec__creux { fill: #111; }
+.vec__piece.est-mise .vec__dessus, .vec__piece.est-mise .vec__flanc { stroke: var(--laiton); stroke-width: 1.6; }
+.vec__nom { display: grid; gap: 2px; }
+.vec__nom small { font-size: max(13px, .8rem); color: var(--texte-doux); line-height: 1.3; }
+.vec__legende { align-items: flex-start; padding-block: 6px; }
+.vec__num { margin-top: 2px; }
+.technos-puces { list-style: none; margin: 6px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.technos-puces a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 999px; box-shadow: inset 0 0 0 1.5px rgba(201, 164, 92, .5); color: var(--laiton); text-decoration: none; font-family: var(--police-mono); font-size: max(13px, .8rem); }
+.technos-puces a:hover { background: rgba(201, 164, 92, .12); }
+@media (max-height: 760px) and (min-width: 900px) { .vec.vec--epinglee .vec__nom small { display: none; } }
+
+/* Bouton à composer : même fond que la vue éclatée, séparé par un filet. */
+.composeur { background: var(--graphite); border-top: 1px solid var(--ligne); }
+
+/* L'esprit et 1956, réunis sur fond clair. */
+.esprit.clair { padding-block: clamp(64px, 9vw, 120px); display: block; }
+.esprit-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 6vw, 96px); align-items: center; }
+.clair .esprit-texte p:not(.surtitre):not(.phrase) { color: var(--texte-doux); }
+.esprit-histoire { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(24px, 5vw, 80px); align-items: end; margin-top: clamp(48px, 6vw, 80px); padding-top: 32px; border-top: 1px solid var(--ligne); }
+.esprit-histoire-texte p:not(.surtitre) { color: var(--texte-doux); }
+.clair .chiffres li { border-top-color: var(--ligne); }
+.clair .chiffre { color: var(--laiton-fonce); }
+.clair .chiffres span { color: var(--texte-doux); }
+.chiffres { margin: 0; }
+.chiffre--mot { font-size: clamp(1.6rem, 3.2vw, 2.8rem); }
+@media (max-width: 760px) { .esprit-grille, .esprit-histoire { grid-template-columns: minmax(0, 1fr); } }
+
+/* Toucher avant de choisir : showroom et luthiers. */
+.toucher { padding-block: clamp(64px, 9vw, 120px); }
+.toucher-tete { margin-bottom: clamp(24px, 4vw, 48px); }
+.toucher-grille { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(16px, 3vw, 40px); align-items: start; }
+.toucher-carte { display: grid; gap: 10px; align-content: start; }
+.toucher-carte h3 { font-size: clamp(1.05rem, .95rem + .5vw, 1.4rem); margin: 14px 0 0; }
+.toucher-carte > p:not(.horaires):not(.encart) { color: var(--texte-doux); margin: 0; }
+.toucher-media { aspect-ratio: 16 / 10; }
+.logos { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; aspect-ratio: 16 / 10; align-content: stretch; }
+.logos li { background: #000; border-radius: var(--rayon); display: grid; place-items: center; padding: 8px; min-height: 0; }
+.logos img { width: 100%; height: 100%; object-fit: contain; }
+@media (max-width: 760px) { .toucher-grille { grid-template-columns: minmax(0, 1fr); } .logos { aspect-ratio: auto; grid-template-columns: repeat(3, minmax(0, 1fr)); } .logos li { aspect-ratio: 4 / 3; } }
+.logos li:last-child:nth-child(4n + 3) { grid-column: span 2; }
+.devis-pastille { position: fixed; right: 20px; bottom: calc(var(--barres-h) + 20px); z-index: 700; display: inline-flex; align-items: center; gap: 8px; min-height: 52px; padding: 0 18px; border: 0; border-radius: 999px; background: var(--laiton); color: var(--graphite); font-weight: 700; box-shadow: 0 14px 34px rgba(0, 0, 0, .45); cursor: pointer; }
+.devis-pastille svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.devis-pastille .entete-devis-compte { background: var(--graphite); color: var(--creme); }
+.devis-pastille.sursaut, .barre-devis.sursaut { animation: sursaut .6s var(--courbe); }
+@media (max-width: 760px) { .devis-pastille { display: none; } }
+html:not(.js) .devis-pastille { display: none; }
+.barre-devis .entete-devis-compte { background: var(--graphite); color: var(--creme); }
+.devis-envol { position: fixed; z-index: 880; background: center / cover no-repeat; border-radius: 6px; pointer-events: none; box-shadow: 0 10px 30px rgba(0, 0, 0, .5); }
+/* Jeu « Réglez le radius ». */
+.jeu-cadre { position: relative; padding: clamp(14px, 2.4vw, 28px); }
+.jeu-radius { width: 100%; overflow: visible; }
+.jr-touche { fill: none; stroke: var(--laiton); stroke-width: 2; stroke-dasharray: 1; }
+.jr-corde { fill: var(--creme); }
+.jr-plaque { stroke: rgba(241, 237, 230, .45); stroke-width: 3; }
+.jr-pontet { fill: #4a3f2c; stroke: var(--laiton); stroke-width: 1.5; transition: fill .3s; }
+.jr-vis { fill: rgba(241, 237, 230, .5); }
+.jr-paire { cursor: ns-resize; touch-action: none; outline: none; }
+.jr-paire:focus-visible .jr-pontet { stroke: var(--creme); stroke-width: 3; }
+.jr-paire.saisie .jr-pontet { fill: #6b5733; }
+.jr-nom { font-family: var(--police-mono); font-size: 13px; fill: var(--texte-doux); }
+.jr-ok { font-size: 15px; fill: var(--creme); opacity: 0; transition: opacity .3s; }
+.jr-paire.calee .jr-ok { opacity: 1; }
+.jr-paire.calee .jr-pontet { fill: #7a6234; }
+.mode-true .jr-paire { cursor: default; }
+.gagne .jr-touche { stroke-width: 3; }
+.jeu-mention { margin: 0 0 6px; font-family: var(--police-mono); font-size: 13px; color: var(--texte-doux); }
+.jeu-statut { min-height: 3em; margin: 0; font-size: .95rem; color: var(--creme); }
+.disques { list-style: none; margin: 28px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 18px 28px; }
+.disques li { display: grid; justify-items: center; gap: 10px; font-family: var(--police-mono); font-size: max(13px, .8rem); letter-spacing: .1em; text-transform: uppercase; color: var(--texte-doux); }
+.disque { width: clamp(72px, 8vw, 104px); aspect-ratio: 1; border-radius: 50%; box-shadow: inset 0 2px 6px rgba(255, 255, 255, .35), inset 0 -6px 12px rgba(0, 0, 0, .35), 0 16px 30px rgba(0, 0, 0, .45); }
+/* Collection v1.1 : barre de filtres compacte et collante, grille en deux colonnes sur téléphone. */
+.filtres { grid-template-columns: minmax(0, 1fr) minmax(0, 180px) minmax(0, 180px) minmax(0, 240px) auto; align-items: end; gap: 12px 16px; padding: 14px 0; background: var(--clair); z-index: 30; }
+.filtres-familles { flex-wrap: wrap; }
+.champ--compact { gap: 4px; }
+.champ--compact label { font-family: var(--police-mono); font-size: max(13px, .78rem); letter-spacing: .08em; text-transform: uppercase; color: var(--texte-doux); font-weight: 400; }
+.champ--compact select, .champ--compact input { min-height: 44px; padding: 8px 12px; }
+.filtres-compte { margin: 0; font-family: var(--police-mono); color: var(--texte-doux); white-space: nowrap; padding-bottom: 12px; }
+@media (min-width: 1000px) { .filtres { position: sticky; top: var(--entete-h); transition: top .35s var(--courbe); } html.entete-cache .filtres { top: 0; } }
+@media (max-width: 999px) { .filtres { grid-template-columns: repeat(2, minmax(0, 1fr)); } .filtres-familles, .filtres-recherche { grid-column: 1 / -1; } .filtres-compte { grid-column: 1 / -1; padding: 0; } }
+.ajout-court { display: none; }
+.faq-titre { font-size: clamp(1.5rem, min(2.8vw, 5vh), 2.6rem); }
+@media (max-width: 640px) {
+  .produits { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 12px; }
+  .produit-resume, .produit-technos { display: none; }
+  .produit-nom { font-size: 1rem; }
+  .produit-type { font-size: 13px; margin-top: 6px; }
+  .produit-actions { flex-direction: column; align-items: stretch; gap: 4px; }
+  .produit-actions .lien-fleche { justify-content: space-between; }
+  .bouton--petit .ajout-texte { display: none; }
+  .bouton--petit .ajout-court { display: inline; }
+  .dans-devis .ajout-court { display: none; }
+  .filtres-familles { flex-wrap: wrap; }
+}
+[data-rdv] [data-message-envoi]:not([hidden]) { padding: 16px 18px; border-radius: 8px; background: var(--graphite); color: var(--creme); margin: 0; }
+.rdv-agenda { align-self: start; }
+.jr-prise { fill: transparent; }
+.insecable { white-space: nowrap; }
+@media (min-width: 1000px) { .plan-acces { aspect-ratio: 4 / 3; object-fit: cover; } }
+@media (max-width: 760px) { .onglets li { display: flex; } .onglets a { flex: 1; } }
+@media (max-width: 380px) { .onglets { grid-template-columns: repeat(2, minmax(0, 1fr)); } .onglets li:nth-child(3) { grid-column: 1 / -1; } .onglets a { min-height: 48px; border-radius: 8px; } }
+.esprit-histoire .chiffres { margin: 0; gap: 20px; }
+.esprit-histoire .chiffre { font-size: clamp(1.7rem, 2.7vw, 2.7rem); }
+@media (max-width: 1100px) and (min-width: 761px) { .esprit-histoire .chiffres { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

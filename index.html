@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/instrument-serif-italique.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#141311">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -83,7 +83,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </nav>
     <div class="entete-actions">
       <button type="button" class="entete-devis" data-devis-ouvrir aria-label="Ma demande de devis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z M15 3v4h4 M9 12h7 M9 16h7"/></svg><span class="entete-devis-texte">Devis</span><span class="entete-devis-compte" data-devis-compte hidden>0</span></button>
-      <a class="bouton" href="/showroom-contact?sujet=devis#contact" data-libelle="Showroom et contact">Demander un devis</a>
+      <a class="bouton" href="/showroom-contact?sujet=devis" data-devis-ouvrir data-sans-transition>Demander un devis</a>
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
     </div>
@@ -108,7 +108,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
   <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/atelier" class="menu-lien" data-libelle="L’atelier">L’atelier</a></li><li style="--i:2"><a href="/notre-histoire" class="menu-lien" data-libelle="Notre histoire">Notre histoire</a></li><li style="--i:3"><a href="/collection" class="menu-lien" data-libelle="Collection">Collection</a></li><li style="--i:4"><a href="/showroom-contact" class="menu-lien" data-libelle="Showroom et contact">Showroom et contact</a></li></ul>
-  <p class="menu-actions"><a class="bouton" href="/showroom-contact?sujet=devis#contact" data-libelle="Showroom et contact">Demander un devis</a> <a class="bouton bouton--contour" href="tel:+33482866980">Appeler 04 82 86 69 80</a></p>
+  <p class="menu-actions"><a class="bouton" href="/showroom-contact?sujet=devis" data-devis-ouvrir data-sans-transition>Demander un devis</a> <a class="bouton bouton--contour" href="tel:+33482866980">Appeler 04 82 86 69 80</a></p>
   <p class="menu-horaires">Showroom du lundi au vendredi, 10 h à 18 h, sur rendez-vous</p>
 </div>
 <main id="contenu" tabindex="-1">
@@ -118,114 +118,34 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <h1 class="hero-titre"><span class="ligne-masque"><span data-anime="gsap" class="hero-ligne">L’art et la</span></span><span class="ligne-masque"><span data-anime="gsap" class="hero-ligne">technologie</span></span><span class="ligne-masque"><span data-anime="gsap" class="hero-ligne"><em>sans compromis</em></span></span></h1>
     <p class="hero-intro masque-ecran-tres-bas" data-anime="gsap">Chevalets, mécaniques et boutons conçus et taillés dans la masse près de Grenoble, par un atelier d’usinage de précision fondé en 1956.</p>
     <p class="hero-actions" data-anime="gsap">
-      <a href="/showroom-contact?sujet=devis#contact" class="bouton" data-libelle="Showroom et contact" data-action-principale data-survol="magnetique">Demander un devis</a>
+      <a class="bouton" href="/showroom-contact?sujet=devis" data-devis-ouvrir data-sans-transition data-action-principale data-survol="magnetique">Demander un devis</a>
       <a href="/collection#collection" class="bouton bouton--contour masque-ecran-tres-bas" data-libelle="Collection">Voir la collection</a>
     </p>
     <p class="hero-info" data-info-cle data-anime="gsap">Fabriqué en France · boutique réservée aux professionnels</p>
   </div>
-  <div class="hero-scene" data-effet="reflet" data-souris>
+  <div class="hero-scene" data-effet="lampe" data-souris data-grille="manipuler">
     <figure class="media hero-media" data-iris-centre style="--cadrage:47% 40%;--cadrage-mobile:50% 45%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/ouverture-orba-mobile-640.webp 640w, /assets/images/ouverture-orba-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 62vw">
     <img src="/assets/images/ouverture-orba-1280.webp" srcset="/assets/images/ouverture-orba-640.webp 640w, /assets/images/ouverture-orba-1280.webp 1280w, /assets/images/ouverture-orba-1920.webp 1920w, /assets/images/ouverture-orba-2560.webp 2560w" sizes="(max-width: 760px) 100vw, 62vw" alt="Chevalet ORBA en acier et laiton posé sur une ardoise sombre" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
   </picture>
 </figure>
-    <span class="hero-reflet" aria-hidden="true"></span>
+    <span class="hero-ombre" aria-hidden="true"></span>
+    <span class="hero-lueur" aria-hidden="true"></span>
     <svg class="hero-cotes" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" data-effet="usinage">
       <path pathLength="1" d="M30 82H66M30 79V85M66 79V85"/>
       <path pathLength="1" d="M74 22V70M71 22H77M71 70H77"/>
       <path pathLength="1" class="hero-cotes-fines" d="M28 18H72M28 18V76M72 18V76M28 76H72"/>
     </svg>
     <p class="hero-cote" aria-hidden="true">ORBA · type Telecaster® · R 9,5″</p>
+    <p class="hero-aide" aria-hidden="true"><span class="aide-souris">Promenez la lampe sur le chevalet.</span><span class="aide-tactile">La lampe balaie le chevalet.</span></p>
   </div>
-</section>
-<section class="esprit conteneur" id="esprit">
-  <div class="esprit-texte">
-    <p class="surtitre" data-anime>L’esprit FAUVE</p>
-    <h2 class="titre-grand" data-anime="mots">Nous ne cherchons pas à réinventer la guitare.</h2>
-    <p data-anime>L’accastillage mérite la même exigence que le reste de l’instrument. Chaque pièce répond à une fonction précise : le confort de jeu, la justesse, la tenue des réglages.</p>
-    <p class="phrase" data-anime="lignes">Le caractère d’un instrument se construit dans les détails.</p>
-    <p data-anime><a href="/atelier" class="lien-fleche" data-libelle="L’atelier">Entrer dans l’atelier</a></p>
-  </div>
-  <figure class="media esprit-media" data-fx="parallaxe" style="--cadrage:48% 62%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/esprit-mobile-640.webp 640w, /assets/images/esprit-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 46vw">
-    <img src="/assets/images/esprit-1280.webp" srcset="/assets/images/esprit-640.webp 640w, /assets/images/esprit-1280.webp 1280w, /assets/images/esprit-1920.webp 1920w, /assets/images/esprit-2560.webp 2560w" sizes="(max-width: 760px) 100vw, 46vw" alt="Mécanique en laiton, boutons et copeaux sur béton sombre" width="1280" height="960" loading="lazy" decoding="async">
-  </picture>
-</figure>
-</section>
-<section class="vec" id="eclatee" aria-labelledby="vec-titre">
-  <div class="vec__cadre conteneur">
-    <div class="vec__tete">
-      <p class="surtitre">Pièce par pièce</p>
-      <h2 class="vec__titre" id="vec-titre">Un chevalet, sans rien cacher</h2>
-      <p class="vec__intro">Faites défiler : le chevalet se décompose. Chaque pièce est usinée dans la masse, puis assemblée.</p>
-    </div>
-    <div class="vec__scene">
-      <div class="vec__plan" data-effet="eclatee" data-visuel>
-        <svg class="vec__svg" viewBox="0 0 640 560" data-etiquettes="432" aria-hidden="true" focusable="false">
-  <g class="vec__piece" data-piece="5" data-ancre="345 297"><path class="vec__tige" d="M242.9 234.0L242.9 268.0"/><ellipse class="vec__dessus" cx="242.9" cy="234.0" rx="9" ry="5"/><path class="vec__tige" d="M345.1 293.0L345.1 327.0"/><ellipse class="vec__dessus" cx="345.1" cy="293.0" rx="9" ry="5"/><path class="vec__tige" d="M80.1 328.0L80.1 362.0"/><ellipse class="vec__dessus" cx="80.1" cy="328.0" rx="9" ry="5"/><path class="vec__tige" d="M182.3 387.0L182.3 421.0"/><ellipse class="vec__dessus" cx="182.3" cy="387.0" rx="9" ry="5"/></g>
-  <g class="vec__piece" data-piece="4" data-ancre="281 332"><polygon class="vec__flanc vec__flanc--g" points="55.8 320.0 185.7 395.0 185.7 387.0 55.8 312.0"/><polygon class="vec__flanc vec__flanc--d" points="384.9 280.0 185.7 395.0 185.7 387.0 384.9 272.0"/><polygon class="vec__dessus" points="255.0 197.0 384.9 272.0 185.7 387.0 55.8 312.0"/><polygon class="vec__flanc vec__flanc--g" points="248.1 201.0 378.0 276.0 378.0 248.0 248.1 173.0"/><polygon class="vec__flanc vec__flanc--d" points="384.9 272.0 378.0 276.0 378.0 248.0 384.9 244.0"/><polygon class="vec__dessus" points="255.0 169.0 384.9 244.0 378.0 248.0 248.1 173.0"/><polygon class="vec__creux" points="156.3 288.0 227.3 329.0 177.1 358.0 106.0 317.0"/><ellipse class="vec__creux" cx="242.9" cy="220.0" rx="6.1" ry="3.5"/><ellipse class="vec__creux" cx="345.1" cy="279.0" rx="6.1" ry="3.5"/><ellipse class="vec__creux" cx="80.1" cy="314.0" rx="6.1" ry="3.5"/><ellipse class="vec__creux" cx="182.3" cy="373.0" rx="6.1" ry="3.5"/><ellipse class="vec__creux" cx="274.1" cy="198.0" rx="3.7" ry="2.1"/><ellipse class="vec__creux" cx="316.5" cy="222.5" rx="3.7" ry="2.1"/><ellipse class="vec__creux" cx="358.9" cy="247.0" rx="3.7" ry="2.1"/></g>
-  <g class="vec__piece" data-piece="3" data-ancre="336 264"><path class="vec__tige" d="M275.8 201.0L218.6 234.0"/><path class="vec__ressort" d="M265.4 207.0L260.2 209.0L263.7 209.0L253.3 213.0L256.7 213.0L246.3 217.0L249.8 217.0L239.4 221.0L242.9 221.0L232.5 225.0L235.9 225.0L225.6 229.0"/><polygon class="vec__flanc vec__flanc--g" points="272.3 203.0 279.2 207.0 279.2 199.0 272.3 195.0"/><polygon class="vec__flanc vec__flanc--d" points="286.2 203.0 279.2 207.0 279.2 199.0 286.2 195.0"/><polygon class="vec__dessus" points="279.2 191.0 286.2 195.0 279.2 199.0 272.3 195.0"/><path class="vec__tige" d="M318.2 225.5L261.1 258.5"/><path class="vec__ressort" d="M307.8 231.5L302.6 233.5L306.1 233.5L295.7 237.5L299.2 237.5L288.8 241.5L292.2 241.5L281.8 245.5L285.3 245.5L274.9 249.5L278.4 249.5L268.0 253.5"/><polygon class="vec__flanc vec__flanc--g" points="314.8 227.5 321.7 231.5 321.7 223.5 314.8 219.5"/><polygon class="vec__flanc vec__flanc--d" points="328.6 227.5 321.7 231.5 321.7 223.5 328.6 219.5"/><polygon class="vec__dessus" points="321.7 215.5 328.6 219.5 321.7 223.5 314.8 219.5"/><path class="vec__tige" d="M360.7 250.0L303.5 283.0"/><path class="vec__ressort" d="M350.3 256.0L345.1 258.0L348.5 258.0L338.1 262.0L341.6 262.0L331.2 266.0L334.7 266.0L324.3 270.0L327.7 270.0L317.4 274.0L320.8 274.0L310.4 278.0"/><polygon class="vec__flanc vec__flanc--g" points="357.2 252.0 364.1 256.0 364.1 248.0 357.2 244.0"/><polygon class="vec__flanc vec__flanc--d" points="371.0 252.0 364.1 256.0 364.1 248.0 371.0 244.0"/><polygon class="vec__dessus" points="364.1 240.0 371.0 244.0 364.1 248.0 357.2 244.0"/></g>
-  <g class="vec__piece" data-piece="2" data-ancre="317 293"><polygon class="vec__flanc vec__flanc--g" points="187.5 238.0 225.6 260.0 225.6 244.0 187.5 222.0"/><polygon class="vec__flanc vec__flanc--d" points="241.1 251.0 225.6 260.0 225.6 244.0 241.1 235.0"/><polygon class="vec__dessus" points="203.0 213.0 241.1 235.0 225.6 244.0 187.5 222.0"/><path class="vec__detail" d="M197.0 218.5L231.6 238.5"/><path class="vec__detail vec__detail--tirets" d="M216.0 220.5L200.4 229.5"/><path class="vec__detail vec__detail--tirets" d="M228.2 227.5L212.6 236.5"/><polygon class="vec__flanc vec__flanc--g" points="229.9 260.0 268.0 282.0 268.0 266.0 229.9 244.0"/><polygon class="vec__flanc vec__flanc--d" points="283.6 273.0 268.0 282.0 268.0 266.0 283.6 257.0"/><polygon class="vec__dessus" points="245.5 235.0 283.6 257.0 268.0 266.0 229.9 244.0"/><path class="vec__detail" d="M239.4 240.5L274.1 260.5"/><path class="vec__detail vec__detail--tirets" d="M258.5 242.5L242.9 251.5"/><path class="vec__detail vec__detail--tirets" d="M270.6 249.5L255.0 258.5"/><polygon class="vec__flanc vec__flanc--g" points="272.3 287.0 310.4 309.0 310.4 293.0 272.3 271.0"/><polygon class="vec__flanc vec__flanc--d" points="326.0 300.0 310.4 309.0 310.4 293.0 326.0 284.0"/><polygon class="vec__dessus" points="287.9 262.0 326.0 284.0 310.4 293.0 272.3 271.0"/><path class="vec__detail" d="M281.8 267.5L316.5 287.5"/><path class="vec__detail vec__detail--tirets" d="M300.9 269.5L285.3 278.5"/><path class="vec__detail vec__detail--tirets" d="M313.0 276.5L297.4 285.5"/></g>
-  <g class="vec__piece" data-piece="1" data-ancre="311 278"><polygon class="vec__flanc vec__flanc--g" points="200.4 223.5 204.8 226.0 204.8 219.0 200.4 216.5"/><polygon class="vec__flanc vec__flanc--d" points="210.0 223.0 204.8 226.0 204.8 219.0 210.0 216.0"/><polygon class="vec__dessus" points="205.6 213.5 210.0 216.0 204.8 219.0 200.4 216.5"/><polygon class="vec__flanc vec__flanc--g" points="219.5 234.5 223.8 237.0 223.8 230.0 219.5 227.5"/><polygon class="vec__flanc vec__flanc--d" points="229.0 234.0 223.8 237.0 223.8 230.0 229.0 227.0"/><polygon class="vec__dessus" points="224.7 224.5 229.0 227.0 223.8 230.0 219.5 227.5"/><polygon class="vec__flanc vec__flanc--g" points="242.9 245.5 247.2 248.0 247.2 241.0 242.9 238.5"/><polygon class="vec__flanc vec__flanc--d" points="252.4 245.0 247.2 248.0 247.2 241.0 252.4 238.0"/><polygon class="vec__dessus" points="248.1 235.5 252.4 238.0 247.2 241.0 242.9 238.5"/><polygon class="vec__flanc vec__flanc--g" points="261.9 256.5 266.3 259.0 266.3 252.0 261.9 249.5"/><polygon class="vec__flanc vec__flanc--d" points="271.5 256.0 266.3 259.0 266.3 252.0 271.5 249.0"/><polygon class="vec__dessus" points="267.1 246.5 271.5 249.0 266.3 252.0 261.9 249.5"/><polygon class="vec__flanc vec__flanc--g" points="285.3 272.5 289.6 275.0 289.6 268.0 285.3 265.5"/><polygon class="vec__flanc vec__flanc--d" points="294.8 272.0 289.6 275.0 289.6 268.0 294.8 265.0"/><polygon class="vec__dessus" points="290.5 262.5 294.8 265.0 289.6 268.0 285.3 265.5"/><polygon class="vec__flanc vec__flanc--g" points="304.4 283.5 308.7 286.0 308.7 279.0 304.4 276.5"/><polygon class="vec__flanc vec__flanc--d" points="313.9 283.0 308.7 286.0 308.7 279.0 313.9 276.0"/><polygon class="vec__dessus" points="309.6 273.5 313.9 276.0 308.7 279.0 304.4 276.5"/></g>
-</svg>
-        <p class="vec__mention">Schéma illustratif</p>
-      </div>
-    </div>
-    <div class="vec__pieces">
-      <p class="vec__liste-titre surtitre" id="vec-liste">Les pièces, de haut en bas</p>
-      <ol class="vec__liste" aria-labelledby="vec-liste">
-        <li><button type="button" class="vec__legende" data-piece="1" aria-pressed="false"><span class="vec__num">01</span><span class="vec__nom">Vis de réglage de hauteur</span></button></li><li><button type="button" class="vec__legende" data-piece="2" aria-pressed="false"><span class="vec__num">02</span><span class="vec__nom">Pontets True Radius™ appairés</span></button></li><li><button type="button" class="vec__legende" data-piece="3" aria-pressed="false"><span class="vec__num">03</span><span class="vec__nom">Vis d’intonation et ressorts</span></button></li><li><button type="button" class="vec__legende" data-piece="4" aria-pressed="false"><span class="vec__num">04</span><span class="vec__nom">Plaque taillée dans la masse</span></button></li><li><button type="button" class="vec__legende" data-piece="5" aria-pressed="false"><span class="vec__num">05</span><span class="vec__nom">Vis de fixation</span></button></li>
-      </ol>
-      <p><a href="/atelier#details" class="lien-fleche" data-libelle="L’atelier">Les détails à l’atelier</a></p>
-    </div>
-  </div>
-</section>
-<section class="technos conteneur" id="technologies">
-  <div class="technos-tete">
-    <p class="surtitre" data-anime>Trois technologies maison</p>
-    <h2 class="titre-moyen" data-anime="lignes">Quand une fonction peut être améliorée, chaque détail se repense.</h2>
-  </div>
-  <ol class="technos-liste" data-anime="cascade">
-    <li class="techno">
-      <figure class="media techno-media" style="--cadrage:45% 45%">
-  <picture>
-    <img src="/assets/images/true-axis-1168.webp" srcset="/assets/images/true-axis-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 30vw" alt="Pontets compensés en laiton, gros plan" width="1168" height="876" loading="lazy" decoding="async">
-  </picture>
-</figure>
-      <h3>True Axis™</h3>
-      <p>Chaque pontet est réorienté pour que son axe de contact suive la corde, sans perdre la compensation d’intonation.</p>
-    </li>
-    <li class="techno techno--schema">
-      <div class="techno-schema" data-effet="radius"><svg class="radius-svg" viewBox="0 0 320 150" aria-hidden="true" data-visuel>
-  <path class="radius-touche" d="M20 118 Q160 58 300 118" pathLength="1"/>
-  <g class="radius-pontets">
-    <rect class="radius-p" data-paire="0" x="38" y="96" width="70" height="22" rx="6"/>
-    <rect class="radius-p" data-paire="1" x="125" y="80" width="70" height="22" rx="6"/>
-    <rect class="radius-p" data-paire="2" x="212" y="96" width="70" height="22" rx="6"/>
-  </g>
-  <g class="radius-noms"><text x="73" y="140">E/A</text><text x="160" y="140">D/G</text><text x="247" y="140">B/E</text></g>
-</svg><p class="techno-legende">Rayon de touche 9,5″</p></div>
-      <h3>True Radius™</h3>
-      <p>Pontets compensés, pré-radiussés à 9,5″ et appairés E/A, D/G, B/E : le radius de la touche est là dès le montage.</p>
-    </li>
-    <li class="techno">
-      <figure class="media techno-media" style="--cadrage:50% 55%">
-  <picture>
-    <img src="/assets/images/rogue-finitions-1168.webp" srcset="/assets/images/rogue-finitions-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 30vw" alt="Chevalets ROGUE dans plusieurs finitions" width="1168" height="657" loading="lazy" decoding="async">
-  </picture>
-</figure>
-      <h3>True Load Path™</h3>
-      <p>En Wraparound, chaque corde a sa rampe : la partie torsadée n’est jamais un point d’appui.</p>
-    </li>
-  </ol>
-  <p class="technos-lien" data-anime><a href="/atelier#true-radius" class="lien-fleche" data-libelle="L’atelier">Comprendre les technologies</a></p>
 </section>
 <section class="collection clair" id="collection">
   <div class="conteneur">
     <div class="collection-tete">
       <div>
         <p class="surtitre" data-anime>La collection</p>
-        <h2 class="titre-grand" data-anime="lignes">Quatre familles, un même niveau d’exigence</h2>
+        <h2 class="titre-grand" data-anime="lignes">Trois familles, <em>une</em> exigence</h2>
       </div>
       <p data-anime>Chevalets, boutons, mécaniques et accessoires, disponibles dans plusieurs matières et finitions qui se patinent avec le temps.</p>
     </div>
@@ -234,7 +154,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <a href="/collection?famille=chevalets#collection" data-libelle="Collection" class="famille-lien">
           <figure class="media famille-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/famille-chevalets-1168.webp" srcset="/assets/images/famille-chevalets-1168.webp 1168w" sizes="(max-width: 760px) 50vw, 24vw" alt="" width="1168" height="1460" loading="lazy" decoding="async">
+    <img src="/assets/images/famille-chevalets-1168.webp" srcset="/assets/images/famille-chevalets-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="1460" loading="lazy" decoding="async">
   </picture>
 </figure>
           <span class="famille-nom">Chevalets et cordiers</span>
@@ -244,32 +164,26 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <a href="/collection?famille=boutons#collection" data-libelle="Collection" class="famille-lien">
           <figure class="media famille-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/famille-boutons-1168.webp" srcset="/assets/images/famille-boutons-1168.webp 1168w" sizes="(max-width: 760px) 50vw, 24vw" alt="" width="1168" height="1461" loading="lazy" decoding="async">
+    <img src="/assets/images/famille-boutons-1168.webp" srcset="/assets/images/famille-boutons-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="1461" loading="lazy" decoding="async">
   </picture>
 </figure>
           <span class="famille-nom">Boutons</span>
           <span class="famille-info">5 modèles</span>
         </a>
       </li><li class="famille">
-        <a href="/collection?famille=mecaniques#collection" data-libelle="Collection" class="famille-lien">
+        <a href="/collection?famille=autres#collection" data-libelle="Collection" class="famille-lien">
           <figure class="media famille-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/famille-mecaniques-1168.webp" srcset="/assets/images/famille-mecaniques-1168.webp 1168w" sizes="(max-width: 760px) 50vw, 24vw" alt="" width="1168" height="1460" loading="lazy" decoding="async">
+    <img src="/assets/images/famille-autres-1168.webp" srcset="/assets/images/famille-autres-1168.webp 1168w" sizes="(max-width: 760px) 90vw, 30vw" alt="" width="1168" height="1460" loading="lazy" decoding="async">
   </picture>
 </figure>
-          <span class="famille-nom">Mécaniques</span>
-          <span class="famille-info">Dites-nous votre instrument : nous vous présentons les pièces adaptées.</span>
-        </a>
-      </li><li class="famille famille--texte">
-        <a href="/collection?famille=accessoires#collection" data-libelle="Collection" class="famille-lien">
-          <span class="famille-motif" data-visuel aria-hidden="true"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="40"/><circle cx="60" cy="60" r="18"/><path d="M60 8V28M60 92V112M8 60H28M92 60H112"/></svg></span>
-          <span class="famille-nom">Accessoires</span>
-          <span class="famille-info">Dites-nous votre instrument : nous vous présentons les pièces adaptées.</span>
+          <span class="famille-nom">Mécaniques et accessoires</span>
+          <span class="famille-info">Pour un accastillage entièrement FAUVE, selon votre instrument.</span>
         </a>
       </li>
     </ul>
     <div class="rail-tete">
-      <h3 class="titre-moyen" data-anime="lignes">Neuf chevalets</h3>
+      <h3 class="titre-moyen" data-anime="lignes">Neuf <em>chevalets</em></h3>
       <p data-anime>Du type Telecaster® à l’Offset, chacun a sa fiche, ses compatibilités et ses plans cotés.</p>
       <p class="rail-boutons" data-anime><button type="button" class="rond" data-rail-prec aria-label="Précédent"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="rond" data-rail-suiv aria-label="Suivant"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></p>
     </div>
@@ -279,7 +193,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <a href="/collection?modele=ferox" data-libelle="Collection">
         <figure class="media rail-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/p-ferox-1600.webp" srcset="/assets/images/p-ferox-800.webp 800w, /assets/images/p-ferox-1600.webp 1600w" sizes="(max-width: 760px) 72vw, 26vw" alt="FEROX" width="1600" height="1200" loading="lazy" decoding="async">
+    <img src="/assets/images/p-ferox-1600.webp" srcset="/assets/images/p-ferox-800.webp 800w, /assets/images/p-ferox-1600.webp 1600w" sizes="(max-width: 760px) 72vw, 26vw" alt="FEROX" width="1600" height="1200" fetchpriority="high" loading="eager" decoding="async">
   </picture>
 </figure>
         <span class="rail-nom">FEROX</span>
@@ -289,7 +203,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <a href="/collection?modele=astral" data-libelle="Collection">
         <figure class="media rail-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/p-astral-1600.webp" srcset="/assets/images/p-astral-800.webp 800w, /assets/images/p-astral-1600.webp 1600w" sizes="(max-width: 760px) 72vw, 26vw" alt="ASTRAL" width="1600" height="1200" loading="lazy" decoding="async">
+    <img src="/assets/images/p-astral-1600.webp" srcset="/assets/images/p-astral-800.webp 800w, /assets/images/p-astral-1600.webp 1600w" sizes="(max-width: 760px) 72vw, 26vw" alt="ASTRAL" width="1600" height="1200" fetchpriority="high" loading="eager" decoding="async">
   </picture>
 </figure>
         <span class="rail-nom">ASTRAL</span>
@@ -299,7 +213,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <a href="/collection?modele=orba" data-libelle="Collection">
         <figure class="media rail-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/p-orba-1600.webp" srcset="/assets/images/p-orba-800.webp 800w, /assets/images/p-orba-1600.webp 1600w" sizes="(max-width: 760px) 72vw, 26vw" alt="ORBA" width="1600" height="1200" loading="lazy" decoding="async">
+    <img src="/assets/images/p-orba-1600.webp" srcset="/assets/images/p-orba-800.webp 800w, /assets/images/p-orba-1600.webp 1600w" sizes="(max-width: 760px) 72vw, 26vw" alt="ORBA" width="1600" height="1200" fetchpriority="high" loading="eager" decoding="async">
   </picture>
 </figure>
         <span class="rail-nom">ORBA</span>
@@ -309,7 +223,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <a href="/collection?modele=volute" data-libelle="Collection">
         <figure class="media rail-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/p-volute-1600.webp" srcset="/assets/images/p-volute-800.webp 800w, /assets/images/p-volute-1600.webp 1600w" sizes="(max-width: 760px) 72vw, 26vw" alt="VOLUTE" width="1600" height="1200" loading="lazy" decoding="async">
+    <img src="/assets/images/p-volute-1600.webp" srcset="/assets/images/p-volute-800.webp 800w, /assets/images/p-volute-1600.webp 1600w" sizes="(max-width: 760px) 72vw, 26vw" alt="VOLUTE" width="1600" height="1200" fetchpriority="high" loading="eager" decoding="async">
   </picture>
 </figure>
         <span class="rail-nom">VOLUTE</span>
@@ -367,13 +281,50 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       </a>
     </li>
   </ul></div>
-  <p class="conteneur collection-lien" data-anime><a href="/collection#collection" class="bouton" data-libelle="Collection">Voir la collection</a></p>
+  <p class="conteneur collection-lien" data-anime><a href="/collection#collection" class="bouton bouton--sombre" data-libelle="Collection">Voir la collection</a></p>
+</section>
+<section class="vec" id="eclatee" aria-labelledby="vec-titre">
+  <div class="vec__cadre conteneur">
+    <div class="vec__tete">
+      <p class="surtitre">Pièce par pièce</p>
+      <h2 class="vec__titre" id="vec-titre">Un chevalet, <em>sans rien cacher</em></h2>
+      <p class="vec__intro">Faites défiler : le chevalet se décompose, et chaque pièce dit ce qu’elle apporte.</p>
+    </div>
+    <div class="vec__scene">
+      <div class="vec__plan" data-effet="eclatee" data-visuel>
+        <svg class="vec__svg" viewBox="0 0 760 620" data-etiquettes="500" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="e-acier-dessus" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9dcde"/><stop offset=".55" stop-color="#9fa4a8"/><stop offset="1" stop-color="#c8cccf"/></linearGradient><linearGradient id="e-acier-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6f7478"/><stop offset=".55" stop-color="#565a5e"/><stop offset="1" stop-color="#3e4245"/></linearGradient><linearGradient id="e-acier-d" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a8f93"/><stop offset=".55" stop-color="#6c7175"/><stop offset="1" stop-color="#55595c"/></linearGradient>
+    <linearGradient id="e-laiton-dessus" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3dc9e"/><stop offset=".55" stop-color="#c9a45c"/><stop offset="1" stop-color="#a7843f"/></linearGradient><linearGradient id="e-laiton-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9c7a37"/><stop offset=".55" stop-color="#7d5f28"/><stop offset="1" stop-color="#5f471b"/></linearGradient><linearGradient id="e-laiton-d" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b8934b"/><stop offset=".55" stop-color="#93723a"/><stop offset="1" stop-color="#755a2c"/></linearGradient>
+    <radialGradient id="e-ombre"><stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g class="vec__piece mat-acier" data-piece="5" data-ancre="205 442"><path class="vec__tige" d="M284.2 237.7L284.2 281.9"/><ellipse class="vec__dessus" cx="284.2" cy="237.7" rx="11.7" ry="6.5"/><path class="vec__tige" d="M417.1 314.4L417.1 358.6"/><ellipse class="vec__dessus" cx="417.1" cy="314.4" rx="11.7" ry="6.5"/><path class="vec__tige" d="M72.6 359.9L72.6 404.1"/><ellipse class="vec__dessus" cx="72.6" cy="359.9" rx="11.7" ry="6.5"/><path class="vec__tige" d="M205.4 436.6L205.4 480.8"/><ellipse class="vec__dessus" cx="205.4" cy="436.6" rx="11.7" ry="6.5"/></g>
+  <g class="vec__piece mat-acier" data-piece="4" data-ancre="356 352"><polygon class="vec__ombre" points="297.7 227.3 471.1 327.4 209.9 478.2 36.6 378.1"/><polygon class="vec__flanc vec__flanc--g" points="41.1 349.5 209.9 447.0 209.9 436.6 41.1 339.1"/><polygon class="vec__flanc vec__flanc--d" points="468.9 297.5 209.9 447.0 209.9 436.6 468.9 287.1"/><polygon class="vec__dessus" points="300.0 189.6 468.9 287.1 209.9 436.6 41.1 339.1"/><polygon class="vec__flanc vec__flanc--g" points="291.0 194.8 459.9 292.3 459.9 255.9 291.0 158.4"/><polygon class="vec__flanc vec__flanc--d" points="468.9 287.1 459.9 292.3 459.9 255.9 468.9 250.7"/><polygon class="vec__dessus" points="300.0 153.2 468.9 250.7 459.9 255.9 291.0 158.4"/><polygon class="vec__creux" points="171.7 307.9 264.0 361.2 198.7 398.9 106.4 345.6"/><ellipse class="vec__creux" cx="284.2" cy="219.5" rx="7.9" ry="4.5"/><ellipse class="vec__creux" cx="417.1" cy="296.2" rx="7.9" ry="4.5"/><ellipse class="vec__creux" cx="72.6" cy="341.7" rx="7.9" ry="4.5"/><ellipse class="vec__creux" cx="205.4" cy="418.4" rx="7.9" ry="4.5"/><ellipse class="vec__creux" cx="324.8" cy="190.9" rx="4.8" ry="2.7"/><ellipse class="vec__creux" cx="379.9" cy="222.8" rx="4.8" ry="2.7"/><ellipse class="vec__creux" cx="435.1" cy="254.6" rx="4.8" ry="2.7"/><path class="vec__reflet" d="M50.1 338.8L209.9 431.1"/></g>
+  <g class="vec__piece mat-acier" data-piece="3" data-ancre="406 277"><path class="vec__tige" d="M327.0 194.8L252.7 237.7"/><path class="vec__ressort" d="M313.5 202.6L306.8 205.2L311.3 205.2L297.7 210.4L302.3 210.4L288.7 215.6L293.2 215.6L279.7 220.8L284.2 220.8L270.7 226.0L275.2 226.0L261.7 231.2"/><polygon class="vec__flanc vec__flanc--g" points="322.5 197.4 331.5 202.6 331.5 192.2 322.5 187.0"/><polygon class="vec__flanc vec__flanc--d" points="340.5 197.4 331.5 202.6 331.5 192.2 340.5 187.0"/><polygon class="vec__dessus" points="331.5 181.8 340.5 187.0 331.5 192.2 322.5 187.0"/><path class="vec__tige" d="M382.2 226.7L307.9 269.6"/><path class="vec__ressort" d="M368.7 234.4L361.9 237.1L366.4 237.1L352.9 242.3L357.4 242.3L343.9 247.4L348.4 247.4L334.9 252.7L339.4 252.7L325.9 257.9L330.4 257.9L316.9 263.1"/><polygon class="vec__flanc vec__flanc--g" points="377.7 229.3 386.7 234.4 386.7 224.1 377.7 218.8"/><polygon class="vec__flanc vec__flanc--d" points="395.7 229.3 386.7 234.4 386.7 224.1 395.7 218.8"/><polygon class="vec__dessus" points="386.7 213.7 395.7 218.8 386.7 224.1 377.7 218.8"/><path class="vec__tige" d="M437.3 258.5L363.0 301.4"/><path class="vec__ressort" d="M423.8 266.3L417.1 268.9L421.6 268.9L408.1 274.1L412.6 274.1L399.1 279.3L403.6 279.3L390.1 284.5L394.6 284.5L381.1 289.7L385.6 289.7L372.1 294.9"/><polygon class="vec__flanc vec__flanc--g" points="432.8 261.1 441.9 266.3 441.9 255.9 432.8 250.7"/><polygon class="vec__flanc vec__flanc--d" points="450.9 261.1 441.9 266.3 441.9 255.9 450.9 250.7"/><polygon class="vec__dessus" points="441.9 245.5 450.9 250.7 441.9 255.9 432.8 250.7"/></g>
+  <g class="vec__piece mat-laiton" data-piece="2" data-ancre="381 314"><polygon class="vec__flanc vec__flanc--g" points="212.2 242.9 261.7 271.5 261.7 250.7 212.2 222.1"/><polygon class="vec__flanc vec__flanc--d" points="282.0 259.8 261.7 271.5 261.7 250.7 282.0 239.0"/><polygon class="vec__dessus" points="232.5 210.4 282.0 239.0 261.7 250.7 212.2 222.1"/><path class="vec__detail" d="M224.6 217.6L269.6 243.6"/><path class="vec__detail vec__detail--tirets" d="M249.3 220.2L229.1 231.8"/><path class="vec__detail vec__detail--tirets" d="M265.1 229.3L244.8 240.9"/><polygon class="vec__flanc vec__flanc--g" points="267.4 271.5 316.9 300.1 316.9 279.3 267.4 250.7"/><polygon class="vec__flanc vec__flanc--d" points="337.2 288.4 316.9 300.1 316.9 279.3 337.2 267.6"/><polygon class="vec__dessus" points="287.6 239.0 337.2 267.6 316.9 279.3 267.4 250.7"/><path class="vec__detail" d="M279.7 246.2L324.8 272.1"/><path class="vec__detail vec__detail--tirets" d="M304.5 248.8L284.2 260.4"/><path class="vec__detail vec__detail--tirets" d="M320.3 257.9L300.0 269.6"/><polygon class="vec__flanc vec__flanc--g" points="322.5 306.6 372.1 335.2 372.1 314.4 322.5 285.8"/><polygon class="vec__flanc vec__flanc--d" points="392.3 323.5 372.1 335.2 372.1 314.4 392.3 302.7"/><polygon class="vec__dessus" points="342.8 274.1 392.3 302.7 372.1 314.4 322.5 285.8"/><path class="vec__detail" d="M334.9 281.3L379.9 307.3"/><path class="vec__detail vec__detail--tirets" d="M359.7 283.9L339.4 295.6"/><path class="vec__detail vec__detail--tirets" d="M375.4 292.9L355.2 304.6"/></g>
+  <g class="vec__piece mat-acier" data-piece="1" data-ancre="373 294"><polygon class="vec__flanc vec__flanc--g" points="229.1 224.1 234.7 227.3 234.7 218.2 229.1 214.9"/><polygon class="vec__flanc vec__flanc--d" points="241.5 223.4 234.7 227.3 234.7 218.2 241.5 214.3"/><polygon class="vec__dessus" points="235.8 211.1 241.5 214.3 234.7 218.2 229.1 214.9"/><polygon class="vec__flanc vec__flanc--g" points="253.8 238.3 259.5 241.6 259.5 232.5 253.8 229.3"/><polygon class="vec__flanc vec__flanc--d" points="266.2 237.7 259.5 241.6 259.5 232.5 266.2 228.6"/><polygon class="vec__dessus" points="260.6 225.3 266.2 228.6 259.5 232.5 253.8 229.3"/><polygon class="vec__flanc vec__flanc--g" points="284.2 252.7 289.9 255.9 289.9 246.8 284.2 243.6"/><polygon class="vec__flanc vec__flanc--d" points="296.6 252.0 289.9 255.9 289.9 246.8 296.6 242.9"/><polygon class="vec__dessus" points="291.0 239.7 296.6 242.9 289.9 246.8 284.2 243.6"/><polygon class="vec__flanc vec__flanc--g" points="309.0 266.9 314.6 270.2 314.6 261.1 309.0 257.9"/><polygon class="vec__flanc vec__flanc--d" points="321.4 266.3 314.6 270.2 314.6 261.1 321.4 257.2"/><polygon class="vec__dessus" points="315.8 253.9 321.4 257.2 314.6 261.1 309.0 257.9"/><polygon class="vec__flanc vec__flanc--g" points="339.4 287.8 345.0 291.0 345.0 281.9 339.4 278.6"/><polygon class="vec__flanc vec__flanc--d" points="351.8 287.1 345.0 291.0 345.0 281.9 351.8 278.0"/><polygon class="vec__dessus" points="346.2 274.8 351.8 278.0 345.0 281.9 339.4 278.6"/><polygon class="vec__flanc vec__flanc--g" points="364.2 302.1 369.8 305.3 369.8 296.2 364.2 292.9"/><polygon class="vec__flanc vec__flanc--d" points="376.6 301.4 369.8 305.3 369.8 296.2 376.6 292.3"/><polygon class="vec__dessus" points="370.9 289.1 376.6 292.3 369.8 296.2 364.2 292.9"/></g>
+</svg>
+        <p class="vec__mention">Schéma illustratif</p>
+      </div>
+    </div>
+    <div class="vec__pieces">
+      <p class="vec__liste-titre surtitre" id="vec-liste">Les pièces, de haut en bas</p>
+      <ol class="vec__liste" aria-labelledby="vec-liste">
+        <li><button type="button" class="vec__legende" data-piece="1" data-nom="Vis de réglage de hauteur" aria-pressed="false"><span class="vec__num">01</span><span class="vec__nom">Vis de réglage de hauteur<small>La plage de réglage reste entière</small></span></button></li><li><button type="button" class="vec__legende" data-piece="2" data-nom="Pontets True Radius™ appairés" aria-pressed="false"><span class="vec__num">02</span><span class="vec__nom">Pontets True Radius™ appairés<small>Compensés, pré-radiussés à 9,5″, appairés E/A, D/G, B/E</small></span></button></li><li><button type="button" class="vec__legende" data-piece="3" data-nom="Vis d’intonation et ressorts" aria-pressed="false"><span class="vec__num">03</span><span class="vec__nom">Vis d’intonation et ressorts<small>Intonation précise, rampes de guidage</small></span></button></li><li><button type="button" class="vec__legende" data-piece="4" data-nom="Plaque taillée dans la masse" aria-pressed="false"><span class="vec__num">04</span><span class="vec__nom">Plaque taillée dans la masse<small>Arêtes adoucies pour le palm mute</small></span></button></li><li><button type="button" class="vec__legende" data-piece="5" data-nom="Vis de fixation" aria-pressed="false"><span class="vec__num">05</span><span class="vec__nom">Vis de fixation<small>Repères de montage discrets</small></span></button></li>
+      </ol>
+      <ul class="technos-puces">
+        <li><a href="/atelier#true-axis" data-libelle="L’atelier">True Axis™</a></li>
+        <li><a href="/atelier#true-radius" data-libelle="L’atelier">True Radius™</a></li>
+        <li><a href="/atelier#true-load-path" data-libelle="L’atelier">True Load Path™</a></li>
+      </ul>
+    </div>
+  </div>
 </section>
 <section class="composeur" id="bouton">
   <div class="conteneur composeur-grille">
     <div class="composeur-texte">
       <p class="surtitre" data-anime>Boutons modulables</p>
-      <h2 class="titre-grand" data-anime="lignes">Le corps et le cœur se composent</h2>
+      <h2 class="titre-grand" data-anime="lignes">Le corps et le cœur <em>se composent</em></h2>
       <p data-anime>Tous nos boutons ont la même architecture : un corps et un cœur indépendants, reliés par une vis invisible. Combinez les matières et les finitions.</p>
       <form class="composeur-choix" data-composeur-choix data-anime>
         <fieldset><legend>Modèle</legend>
@@ -392,7 +343,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p class="composeur-mention" data-anime>Aperçu illustratif : toutes les matières et finitions se comparent au showroom.</p>
     </div>
     <div class="composeur-objet">
-      <div class="bouton-scene" data-effet="bouton" data-bouton role="slider" tabindex="0" aria-label="Position du bouton" aria-valuemin="0" aria-valuemax="10" aria-valuenow="5" aria-valuetext="5">
+      <div class="bouton-scene" data-effet="bouton" data-bouton data-grille="manipuler" role="slider" tabindex="0" aria-label="Position du bouton" aria-valuemin="0" aria-valuemax="10" aria-valuenow="5" aria-valuetext="5">
         <svg class="btn-svg" viewBox="-20 -20 440 440" data-modele="sentinel" aria-hidden="true" focusable="false">
   <defs><linearGradient id="m-laiton" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6f5428"/><stop offset=".48" stop-color="#f0d797"/><stop offset="1" stop-color="#9b7a3d"/></linearGradient><linearGradient id="m-acier" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4b4f52"/><stop offset=".48" stop-color="#d4d8da"/><stop offset="1" stop-color="#7b8083"/></linearGradient><linearGradient id="m-aluminium" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8d9193"/><stop offset=".48" stop-color="#f4f5f5"/><stop offset="1" stop-color="#b9bcbd"/></linearGradient><linearGradient id="m-laiton-vieilli" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3e2f17"/><stop offset=".48" stop-color="#a88a4c"/><stop offset="1" stop-color="#5d4826"/></linearGradient><linearGradient id="m-acier-vieilli" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2d3032"/><stop offset=".48" stop-color="#8e9294"/><stop offset="1" stop-color="#4c5052"/></linearGradient><linearGradient id="m-aluminium-vieilli" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5d6062"/><stop offset=".48" stop-color="#b8bbbc"/><stop offset="1" stop-color="#7d8082"/></linearGradient><radialGradient id="btn-ombre"><stop offset=".6" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient></defs>
   <circle cx="200" cy="208" r="168" fill="url(#btn-ombre)"/>
@@ -431,72 +382,73 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
   </div>
 </section>
-<section class="depuis" id="depuis-1956">
-  <figure class="media depuis-media" data-fx="parallaxe" style="--cadrage:55% 50%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/gravure-mobile-640.webp 640w, /assets/images/gravure-mobile-1080.webp 1080w" sizes="100vw">
-    <img src="/assets/images/gravure-1280.webp" srcset="/assets/images/gravure-640.webp 640w, /assets/images/gravure-1280.webp 1280w, /assets/images/gravure-1920.webp 1920w, /assets/images/gravure-2560.webp 2560w" sizes="100vw" alt="Fraise en action dans un bloc de laiton, copeaux en vol" width="1280" height="720" loading="lazy" decoding="async">
+<section class="esprit clair" id="esprit">
+  <div class="conteneur esprit-grille">
+    <div class="esprit-texte">
+      <p class="surtitre" data-anime>L’esprit FAUVE</p>
+      <h2 class="titre-grand" data-anime="mots">Nous ne cherchons pas à <em>réinventer</em> la guitare.</h2>
+      <p data-anime>L’accastillage mérite la même exigence que le reste de l’instrument. Chaque pièce répond à une fonction précise : le confort de jeu, la justesse, la tenue des réglages.</p>
+      <p class="phrase" data-anime="lignes">Le caractère d’un instrument se construit dans les détails.</p>
+    </div>
+    <figure class="media esprit-media" data-fx="parallaxe" style="--cadrage:48% 62%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/esprit-mobile-640.webp 640w, /assets/images/esprit-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 46vw">
+    <img src="/assets/images/esprit-1280.webp" srcset="/assets/images/esprit-640.webp 640w, /assets/images/esprit-1280.webp 1280w, /assets/images/esprit-1920.webp 1920w, /assets/images/esprit-2560.webp 2560w" sizes="(max-width: 760px) 100vw, 46vw" alt="Mécanique en laiton, boutons et copeaux sur béton sombre" width="1280" height="960" loading="lazy" decoding="async">
   </picture>
 </figure>
-  <div class="conteneur depuis-contenu">
-    <p class="surtitre" data-anime>Depuis 1956</p>
-    <h2 class="titre-grand" data-anime="lignes">Une histoire jeune pour une entreprise d’expérience</h2>
-    <p class="depuis-texte" data-anime>Avant la guitare, il y a eu plus de soixante ans de pièces de haute précision pour le médical, le spatial, l’aéronautique et la robotique. FAUVE met ce savoir-faire au service de la musique.</p>
+  </div>
+  <div class="conteneur esprit-histoire">
+    <div class="esprit-histoire-texte">
+      <p class="surtitre" data-anime>Depuis 1956</p>
+      <p data-anime>Avant la guitare, il y a eu plus de soixante ans de pièces de haute précision pour le médical, le spatial, l’aéronautique et la robotique. FAUVE met ce savoir-faire au service de la musique.</p>
+      <p data-anime><a href="/notre-histoire" class="lien-fleche" data-libelle="Notre histoire">Lire notre histoire</a></p>
+    </div>
     <ul class="chiffres" data-anime="cascade">
       <li><strong class="chiffre" data-compteur="1956">1956</strong><span>fondation de l’atelier d’usinage</span></li>
       <li><strong class="chiffre" data-compteur="4">4</strong><span>générations dans la famille</span></li>
       <li><strong class="chiffre" data-compteur="6">6</strong><span>décennies de haute précision, et plus</span></li>
-      <li><strong class="chiffre">0</strong><span>minimum de commande pour les pros</span></li>
+      <li><strong class="chiffre chiffre--mot">Sans</strong><span>minimum de commande pour les pros</span></li>
     </ul>
-    <p data-anime><a href="/notre-histoire" class="lien-fleche" data-libelle="Notre histoire">Lire notre histoire</a></p>
   </div>
 </section>
-<section class="luthiers" id="luthiers">
-  <div class="conteneur luthiers-grille">
-    <figure class="media luthiers-media" data-anime="rideau" style="--cadrage:42% 50%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/griffe-mobile-640.webp 640w" sizes="(max-width: 760px) 100vw, 44vw">
-    <img src="/assets/images/griffe-1280.webp" srcset="/assets/images/griffe-640.webp 640w, /assets/images/griffe-1280.webp 1280w, /assets/images/griffe-1920.webp 1920w" sizes="(max-width: 760px) 100vw, 44vw" alt="Guitare de type Telecaster équipée FAUVE" width="1280" height="720" loading="lazy" decoding="async">
+<section class="toucher" id="showroom">
+  <div class="conteneur">
+    <div class="toucher-tete">
+      <p class="surtitre" data-anime>Showroom et luthiers</p>
+      <h2 class="titre-grand" data-anime="lignes">Toucher <em>avant</em> de choisir</h2>
+    </div>
+    <div class="toucher-grille">
+      <article class="toucher-carte">
+        <figure class="media toucher-media" data-fx="zoom" style="--cadrage:55% 55%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/tiroir-mobile-640.webp 640w, /assets/images/tiroir-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 46vw">
+    <img src="/assets/images/tiroir-1280.webp" srcset="/assets/images/tiroir-640.webp 640w, /assets/images/tiroir-1280.webp 1280w, /assets/images/tiroir-1920.webp 1920w, /assets/images/tiroir-2560.webp 2560w" sizes="(max-width: 760px) 100vw, 46vw" alt="Tiroir du showroom rempli de chevalets dans toutes les finitions" width="1280" height="853" loading="lazy" decoding="async">
   </picture>
 </figure>
-    <div>
-      <p class="surtitre" data-anime>Synergie d’excellence</p>
-      <h2 class="titre-grand" data-anime="lignes">Nos luthiers partenaires</h2>
-      <p data-anime>Nous avons à cœur de nous entourer de partenaires qui partagent notre passion pour la musique et le souci du détail.</p>
-      <p class="encart" data-anime>Vous êtes guitariste ? Nos pièces se montent chez les luthiers. Écrivez-nous : nous vous orientons vers un professionnel proche de chez vous.</p>
-      <p data-anime><a href="/showroom-contact?sujet=luthier#contact" class="lien-fleche" data-libelle="Showroom et contact">Trouver un luthier</a></p>
+        <h3>Le showroom de Gières</h3>
+        <p>Touchez, voyez et comparez nos finitions : une immersion pour apprécier la qualité de chaque pièce.</p>
+        <p class="horaires">Showroom du lundi au vendredi, 10 h à 18 h, sur rendez-vous</p>
+        <p><a href="/showroom-contact#rendez-vous" class="bouton" data-libelle="Showroom et contact">Prendre rendez-vous</a></p>
+      </article>
+      <article class="toucher-carte" id="luthiers">
+        <ul class="logos" data-anime="cascade" aria-label="Logos des luthiers partenaires"><li><img src="/assets/images/partenaire-letourneau-240.webp" alt="Lutherie Letourneau" width="240" height="180" loading="lazy"></li><li><img src="/assets/images/partenaire-val-martins-240.webp" alt="Val Martins" width="240" height="180" loading="lazy"></li><li><img src="/assets/images/partenaire-jbro-240.webp" alt="J.Bro custom guitars" width="240" height="180" loading="lazy"></li><li><img src="/assets/images/partenaire-muller-240.webp" alt="Müller guitare" width="240" height="180" loading="lazy"></li><li><img src="/assets/images/partenaire-mantello-240.webp" alt="Lutherie Mantello" width="240" height="180" loading="lazy"></li><li><img src="/assets/images/partenaire-altis-240.webp" alt="Altis" width="240" height="180" loading="lazy"></li><li><img src="/assets/images/partenaire-boxis-240.webp" alt="Boxis Guitars" width="240" height="180" loading="lazy"></li></ul>
+        <h3>Nos luthiers partenaires</h3>
+        <p>Nous avons à cœur de nous entourer de partenaires qui partagent notre passion pour la musique et le souci du détail.</p>
+        <p class="encart">Vous êtes guitariste ? Nos pièces se montent chez les luthiers. Écrivez-nous : nous vous orientons vers un professionnel proche de chez vous.</p>
+        <p><a href="/showroom-contact?sujet=luthier#contact" class="lien-fleche" data-libelle="Showroom et contact">Trouver un luthier</a></p>
+      </article>
     </div>
-  </div>
-  <div class="ruban-section" role="region" aria-label="Logos des luthiers partenaires">
-    <div class="ruban" id="ruban-luthiers" data-boucle-css data-ruban>
-      <ul class="ruban-logos"><li><img src="/assets/images/partenaire-letourneau-240.webp" alt="Lutherie Letourneau" width="240" height="180" loading="lazy"></li><li><img src="/assets/images/partenaire-val-martins-240.webp" alt="Val Martins" width="240" height="180" loading="lazy"></li><li><img src="/assets/images/partenaire-jbro-240.webp" alt="J.Bro custom guitars" width="240" height="180" loading="lazy"></li><li><img src="/assets/images/partenaire-muller-240.webp" alt="Müller guitare" width="240" height="180" loading="lazy"></li><li><img src="/assets/images/partenaire-mantello-240.webp" alt="Lutherie Mantello" width="240" height="180" loading="lazy"></li><li><img src="/assets/images/partenaire-altis-240.webp" alt="Altis" width="240" height="180" loading="lazy"></li><li><img src="/assets/images/partenaire-boxis-240.webp" alt="Boxis Guitars" width="240" height="180" loading="lazy"></li><li aria-hidden="true"><img src="/assets/images/partenaire-letourneau-240.webp" alt="" width="240" height="180" loading="lazy"></li><li aria-hidden="true"><img src="/assets/images/partenaire-val-martins-240.webp" alt="" width="240" height="180" loading="lazy"></li><li aria-hidden="true"><img src="/assets/images/partenaire-jbro-240.webp" alt="" width="240" height="180" loading="lazy"></li><li aria-hidden="true"><img src="/assets/images/partenaire-muller-240.webp" alt="" width="240" height="180" loading="lazy"></li><li aria-hidden="true"><img src="/assets/images/partenaire-mantello-240.webp" alt="" width="240" height="180" loading="lazy"></li><li aria-hidden="true"><img src="/assets/images/partenaire-altis-240.webp" alt="" width="240" height="180" loading="lazy"></li><li aria-hidden="true"><img src="/assets/images/partenaire-boxis-240.webp" alt="" width="240" height="180" loading="lazy"></li></ul>
-    </div>
-    <button type="button" class="ruban-pause" data-pause-pour="ruban-luthiers" data-libelle-pause="Pause" data-libelle-lecture="Lecture"><span data-libelle-bouton>Pause</span></button>
-  </div>
-</section>
-<section class="showroom-bloc conteneur" id="showroom">
-  <figure class="media showroom-media" data-fx="zoom" style="--cadrage:55% 55%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/tiroir-mobile-640.webp 640w, /assets/images/tiroir-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 56vw">
-    <img src="/assets/images/tiroir-1280.webp" srcset="/assets/images/tiroir-640.webp 640w, /assets/images/tiroir-1280.webp 1280w, /assets/images/tiroir-1920.webp 1920w, /assets/images/tiroir-2560.webp 2560w" sizes="(max-width: 760px) 100vw, 56vw" alt="Tiroir du showroom rempli de chevalets dans toutes les finitions" width="1280" height="853" loading="lazy" decoding="async">
-  </picture>
-</figure>
-  <div class="showroom-texte">
-    <p class="surtitre" data-anime>Le showroom</p>
-    <h2 class="titre-grand" data-anime="lignes">Bien plus que des photos</h2>
-    <p data-anime>Touchez, voyez et comparez nos finitions : une immersion pour apprécier la qualité de chaque pièce.</p>
-    <p class="horaires" data-anime>Showroom du lundi au vendredi, 10 h à 18 h, sur rendez-vous</p>
-    <p data-anime><a href="/showroom-contact#rendez-vous" class="bouton" data-libelle="Showroom et contact">Prendre rendez-vous</a></p>
   </div>
 </section>
 <section class="fin" id="fin">
   <figure class="media fin-media" data-fx="parallaxe" style="--cadrage:50% 50%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/collection-mobile-640.webp 640w, /assets/images/collection-mobile-1080.webp 1080w" sizes="100vw">
-    <img src="/assets/images/collection-1280.webp" srcset="/assets/images/collection-640.webp 640w, /assets/images/collection-1280.webp 1280w, /assets/images/collection-1920.webp 1920w, /assets/images/collection-2560.webp 2560w" sizes="100vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  <picture>
+    <img src="/assets/images/pontets-cordes-1168.webp" srcset="/assets/images/pontets-cordes-1168.webp 1168w" sizes="100vw" alt="" width="1168" height="876" loading="lazy" decoding="async">
   </picture>
 </figure>
   <div class="conteneur fin-contenu">
-    <h2 class="titre-geant" data-anime="lignes">Équipez votre prochain instrument</h2>
+    <h2 class="titre-geant" data-anime="lignes">Équipez votre <em>prochain</em> instrument</h2>
     <p data-anime>Une pièce ou un accastillage complet : sans minimum de commande pour les professionnels.</p>
     <p class="fin-actions" data-anime>
-      <a href="/showroom-contact?sujet=devis#contact" class="bouton" data-libelle="Showroom et contact" data-survol="magnetique">Demander un devis</a>
+      <a class="bouton" href="/showroom-contact?sujet=devis" data-devis-ouvrir data-sans-transition data-survol="magnetique">Demander un devis</a>
       <a href="/collection#collection" class="bouton bouton--contour" data-libelle="Collection">Parcourir la collection</a>
     </p>
   </div>
@@ -534,8 +486,9 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </footer>
 <div data-barre-fixe>
   <a class="bouton bouton--contour" href="tel:+33482866980">Appeler</a>
-  <a class="bouton" href="/showroom-contact?sujet=devis#contact" data-libelle="Showroom et contact">Devis</a>
+  <a class="bouton barre-devis" href="/showroom-contact?sujet=devis" data-devis-ouvrir data-sans-transition>Devis <span class="entete-devis-compte" data-devis-compte hidden>0</span></a>
 </div>
+<button type="button" class="devis-pastille" data-devis-ouvrir data-devis-pastille data-grille="retour" aria-label="Ma demande de devis" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z M15 3v4h4 M9 12h7 M9 16h7"/></svg><span>Devis</span><span class="entete-devis-compte" data-devis-compte>0</span></button>
 <div class="devis" data-devis data-recouvrement hidden>
   <div class="devis-fond" data-devis-fermer></div>
   <section class="devis-panneau" role="dialog" aria-modal="true" aria-labelledby="devis-titre" tabindex="-1">
@@ -544,10 +497,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <button type="button" class="devis-x" data-devis-fermer aria-label="Fermer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
     </header>
     <div class="devis-etape" data-devis-etape="liste">
-      <p class="devis-vide" data-devis-vide>Votre demande est vide. Ajoutez des pièces depuis la collection. <a href="/collection#collection" class="lien-fleche" data-libelle="Collection">Parcourir la collection</a></p>
+      <p class="devis-vide" data-devis-vide>Ajoutez des pièces depuis la collection, ou décrivez directement votre projet. <a href="/collection#collection" class="lien-fleche" data-libelle="Collection">Parcourir la collection</a></p>
       <ul class="devis-lignes" data-devis-lignes></ul>
       <p class="devis-note">Pas de prix affiché : le devis tient compte des matières, des finitions et de votre compte professionnel.</p>
-      <p class="devis-pied"><span data-devis-total aria-live="polite"></span><button type="button" class="bouton" data-devis-suite>Mes coordonnées</button></p>
+      <p class="devis-pied"><span data-devis-total aria-live="polite"></span><button type="button" class="bouton" data-devis-suite data-texte-plein="Mes coordonnées" data-texte-vide="Décrire mon projet">Décrire mon projet</button></p>
     </div>
     <form class="devis-etape formulaire" data-devis-etape="coordonnees" data-devis-form novalidate hidden>
       <div class="champ"><label for="d-societe">Atelier ou société</label><input id="d-societe" name="societe" autocomplete="organization"></div>
@@ -555,7 +508,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <div class="champ"><label for="d-email">E-mail</label><input id="d-email" name="email" type="email" autocomplete="email" required></div>
       <div class="champ"><label for="d-tel">Téléphone</label><input id="d-tel" name="tel" type="tel" autocomplete="tel"></div>
       <div class="champ"><label for="d-profil">Vous êtes</label><select id="d-profil" name="profil"><option>Luthier ou atelier</option><option>Distributeur ou magasin</option><option>Guitariste</option></select></div>
-      <div class="champ"><label for="d-message">Matières, finitions, instrument</label><textarea id="d-message" name="message" rows="3"></textarea></div>
+      <div class="champ"><label for="d-message">Votre projet : instrument, pièces, matières, finitions</label><textarea id="d-message" name="message" rows="3"></textarea></div>
       <p class="mention-donnees">Vos données servent uniquement à vous répondre. <a href="#confidentialite">Politique de confidentialité</a> : à compléter.</p>
       <p class="devis-pied"><button type="button" class="bouton bouton--contour" data-devis-retour>Revenir à la sélection</button><button type="submit" class="bouton">Envoyer la demande</button></p>
     </form>

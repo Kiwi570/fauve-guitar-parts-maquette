@@ -38,11 +38,11 @@ export default (c) => {
 <section class="rdv clair" id="rendez-vous">
   <div class="conteneur rdv-grille">
     <div class="rdv-tete">
-      <h2 class="titre-grand" data-anime="lignes">${c.t('showroom.rdv.titre')}</h2>
+      <h2 class="titre-grand" data-anime="lignes">${c.tb('showroom.rdv.titre')}</h2>
       <p data-anime>${c.t('showroom.rdv.texte')}</p>
       ${c.media({ nom: 'tiroir', alt: c.s('showroom.rdv.alt'), classe: 'rdv-media', sizes: '(max-width: 760px) 100vw, 30vw', attrs: 'data-fx="zoom"' })}
     </div>
-    <form class="rdv-form formulaire" data-formulaire data-rdv novalidate data-anime>
+    <form class="rdv-form formulaire" data-formulaire data-rdv data-agenda="${c.s('showroom.rdv.agenda')}" novalidate data-anime>
       <fieldset class="rdv-jours">
         <legend>${c.t('showroom.rdv.jour')}</legend>
         <div class="rdv-semaine-nav"><button type="button" class="rond" data-rdv-prec aria-label="${c.s('showroom.rdv.precedent')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span data-rdv-mois aria-live="polite"></span><button type="button" class="rond" data-rdv-suiv aria-label="${c.s('showroom.rdv.suivant')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
@@ -71,7 +71,7 @@ export default (c) => {
 <section class="contact-sec clair" id="contact">
   <div class="conteneur contact-grille">
     <div class="contact-infos">
-      <h2 class="titre-grand" data-anime="lignes">${c.t('showroom.acces.titre')}</h2>
+      <h2 class="titre-grand" data-anime="lignes">${c.tb('showroom.acces.titre')}</h2>
       ${plan(c)}
       <dl class="coordonnees" data-anime>
         <div><dt>${c.t('showroom.acces.adresse')}</dt><dd>${k.adresse}</dd></div>
@@ -83,7 +83,7 @@ export default (c) => {
       <p data-anime><a class="lien-fleche" href="https://www.google.com/maps/dir/?api=1&amp;destination=52+rue+de+la+Lib%C3%A9ration+38610+Gi%C3%A8res" target="_blank" rel="noopener">${c.t('showroom.acces.itineraire')}<span class="visuellement-cache"> ${c.t('commun.nouvelOnglet')}</span></a></p>
     </div>
     <form data-formulaire class="formulaire contact-form" novalidate data-anime>
-      <h2 class="titre-moyen">${c.t('showroom.contact.titre')}</h2>
+      <h2 class="titre-moyen">${c.tb('showroom.contact.titre')}</h2>
       <p>${c.t('showroom.contact.texte')}</p>
       <div class="rdv-ligne">
         <div class="champ"><label for="f-prenom">${c.t('showroom.contact.prenom')}</label><input id="f-prenom" name="prenom" autocomplete="given-name" required></div>
@@ -104,7 +104,7 @@ export default (c) => {
 <section class="luthier conteneur" id="luthier">
   ${(() => { const n = grok('etabli-luthier', 'equipe'); return c.media({ nom: n, alt: n === 'equipe' ? c.s('histoire.frise.alt3') : c.s('showroom.luthier.alt'), classe: 'luthier-media', sizes: '(max-width: 760px) 100vw, 50vw', attrs: 'data-fx="parallaxe"' }); })()}
   <div>
-    <h2 class="titre-grand" data-anime="lignes">${c.t('showroom.luthier.titre')}</h2>
+    <h2 class="titre-grand" data-anime="lignes">${c.tb('showroom.luthier.titre')}</h2>
     <p data-anime>${c.t('showroom.luthier.texte')}</p>
     <ul class="luthier-logos" data-anime="cascade">${c.donnees.partenaires.map((p) => html`<li><img src="/assets/images/${p.image}-240.webp" alt="${p.nom}" width="240" height="180" loading="lazy"></li>`)}</ul>
     <p data-anime><a class="bouton" href="?sujet=luthier#contact">${c.t('showroom.luthier.action')}</a></p>

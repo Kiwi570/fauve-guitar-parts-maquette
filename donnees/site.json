@@ -2,11 +2,29 @@
   "nom": "FAUVE guitar parts",
   "adresse": "https://fauve-guitar-parts-maquette.vercel.app",
   "siteActuel": "www.fauveguitarparts.com",
-  "version": 1,
-  "langues": ["fr"],
-  "navigation": ["accueil", "atelier", "histoire", "catalogue", "showroom"],
-  "actionEntete": { "page": "showroom", "ancre": "contact", "params": "sujet=devis" },
-  "couleurs": { "fond": "#141311", "texte": "#F1EDE6", "voile": "#1F1D1A", "ouverture": "#141311", "menu": "#1A1916", "theme": "#141311" },
+  "version": 2,
+  "langues": [
+    "fr"
+  ],
+  "navigation": [
+    "accueil",
+    "atelier",
+    "histoire",
+    "catalogue",
+    "showroom"
+  ],
+  "actionEntete": {
+    "page": "showroom",
+    "params": "sujet=devis"
+  },
+  "couleurs": {
+    "fond": "#141311",
+    "texte": "#F1EDE6",
+    "voile": "#1F1D1A",
+    "ouverture": "#141311",
+    "menu": "#1A1916",
+    "theme": "#141311"
+  },
   "formeVoile": "rideau",
   "contact": {
     "telephone": "04 82 86 69 80",
@@ -17,7 +35,10 @@
     "facebook": "https://www.facebook.com/people/Fauve-Guitars-Parts/61565967218126/",
     "instagram": "https://www.instagram.com/fauve_guitar_parts/"
   },
-  "polices": ["/assets/polices/archivo.woff2", "/assets/polices/instrument-serif-italique.woff2"],
+  "polices": [
+    "/assets/polices/archivo.woff2",
+    "/assets/polices/instrument-serif-italique.woff2"
+  ],
   "imagePartage": "ouverture-orba-1280.webp",
   "curseur": false
 }

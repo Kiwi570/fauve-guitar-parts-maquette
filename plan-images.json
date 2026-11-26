@@ -583,5 +583,17 @@
   "consigne_scene": "A single small machined brass screw lying slightly rotated next to its own thin pencil outline on blank tracing paper over a dark concrete table, as if it does not fit its drawing, one small pencil mark circling the gap, warm spotlight",
   "alt": "Une vis de laiton à côté de son tracé au crayon",
   "beaute": null
+ },
+ {
+  "source": "recu/chevalets-recadre.jpg",
+  "nom": "famille-autres",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "cadrage": [
+   70,
+   45
+  ],
+  "beaute": 5,
+  "alt": "Mécanique, boutons et chevalets FAUVE sur ardoise"
  }
 ]

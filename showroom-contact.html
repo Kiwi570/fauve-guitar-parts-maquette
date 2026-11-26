@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/instrument-serif-italique.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#141311">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -83,7 +83,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </nav>
     <div class="entete-actions">
       <button type="button" class="entete-devis" data-devis-ouvrir aria-label="Ma demande de devis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z M15 3v4h4 M9 12h7 M9 16h7"/></svg><span class="entete-devis-texte">Devis</span><span class="entete-devis-compte" data-devis-compte hidden>0</span></button>
-      <a class="bouton" href="/showroom-contact?sujet=devis#contact" data-libelle="Showroom et contact">Demander un devis</a>
+      <a class="bouton" href="/showroom-contact?sujet=devis" data-devis-ouvrir data-sans-transition>Demander un devis</a>
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
     </div>
@@ -108,7 +108,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
   <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/atelier" class="menu-lien" data-libelle="L’atelier">L’atelier</a></li><li style="--i:2"><a href="/notre-histoire" class="menu-lien" data-libelle="Notre histoire">Notre histoire</a></li><li style="--i:3"><a href="/collection" class="menu-lien" data-libelle="Collection">Collection</a></li><li style="--i:4"><a href="/showroom-contact" class="menu-lien" data-libelle="Showroom et contact" aria-current="page">Showroom et contact</a></li></ul>
-  <p class="menu-actions"><a class="bouton" href="/showroom-contact?sujet=devis#contact" data-libelle="Showroom et contact">Demander un devis</a> <a class="bouton bouton--contour" href="tel:+33482866980">Appeler 04 82 86 69 80</a></p>
+  <p class="menu-actions"><a class="bouton" href="/showroom-contact?sujet=devis" data-devis-ouvrir data-sans-transition>Demander un devis</a> <a class="bouton bouton--contour" href="tel:+33482866980">Appeler 04 82 86 69 80</a></p>
   <p class="menu-horaires">Showroom du lundi au vendredi, 10 h à 18 h, sur rendez-vous</p>
 </div>
 <main id="contenu" tabindex="-1">
@@ -131,7 +131,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <section class="rdv clair" id="rendez-vous">
   <div class="conteneur rdv-grille">
     <div class="rdv-tete">
-      <h2 class="titre-grand" data-anime="lignes">Choisir un créneau</h2>
+      <h2 class="titre-grand" data-anime="lignes">Choisir <em>un créneau</em></h2>
       <p data-anime>Une immersion pour apprécier la qualité de nos pièces. Choisissez un jour et une heure : nous confirmons par e-mail.</p>
       <figure class="media rdv-media" data-fx="zoom" style="--cadrage:50% 50%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/tiroir-mobile-640.webp 640w, /assets/images/tiroir-mobile-1080.webp 1080w" sizes="(max-width: 760px) 100vw, 30vw">
@@ -139,7 +139,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
     </div>
-    <form class="rdv-form formulaire" data-formulaire data-rdv novalidate data-anime>
+    <form class="rdv-form formulaire" data-formulaire data-rdv data-agenda="Ajouter à mon agenda" novalidate data-anime>
       <fieldset class="rdv-jours">
         <legend>Jour</legend>
         <div class="rdv-semaine-nav"><button type="button" class="rond" data-rdv-prec aria-label="Semaine précédente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><span data-rdv-mois aria-live="polite"></span><button type="button" class="rond" data-rdv-suiv aria-label="Semaine suivante"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
@@ -167,7 +167,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <section class="contact-sec clair" id="contact">
   <div class="conteneur contact-grille">
     <div class="contact-infos">
-      <h2 class="titre-grand" data-anime="lignes">Venir à Gières</h2>
+      <h2 class="titre-grand" data-anime="lignes">Venir <em>à Gières</em></h2>
       <svg class="plan-acces" viewBox="0 0 400 260" role="img" aria-label="Plan d’accès schématique : Gières, à l’est de Grenoble" data-visuel>
   <rect width="400" height="260" rx="6" class="pa-fond"/>
   <path class="pa-riviere" d="M-10 200 C 80 190 120 150 200 160 S 330 210 410 190"/>
@@ -190,7 +190,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p data-anime><a class="lien-fleche" href="https://www.google.com/maps/dir/?api=1&amp;destination=52+rue+de+la+Lib%C3%A9ration+38610+Gi%C3%A8res" target="_blank" rel="noopener">Itinéraire<span class="visuellement-cache"> (nouvel onglet)</span></a></p>
     </div>
     <form data-formulaire class="formulaire contact-form" novalidate data-anime>
-      <h2 class="titre-moyen">Nous écrire</h2>
+      <h2 class="titre-moyen">Nous <em>écrire</em></h2>
       <p>Une question, un projet, une compatibilité à vérifier : remplissez le formulaire.</p>
       <div class="rdv-ligne">
         <div class="champ"><label for="f-prenom">Prénom</label><input id="f-prenom" name="prenom" autocomplete="given-name" required></div>
@@ -214,7 +214,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
   <div>
-    <h2 class="titre-grand" data-anime="lignes">Guitariste ? Passez par un luthier</h2>
+    <h2 class="titre-grand" data-anime="lignes">Guitariste ? <em>Passez par un luthier</em></h2>
     <p data-anime>La boutique est réservée aux professionnels. Nos luthiers partenaires montent nos pièces : écrivez-nous et nous vous orientons vers l’un d’eux, près de chez vous.</p>
     <ul class="luthier-logos" data-anime="cascade"><li><img src="/assets/images/partenaire-letourneau-240.webp" alt="Lutherie Letourneau" width="240" height="180" loading="lazy"></li><li><img src="/assets/images/partenaire-val-martins-240.webp" alt="Val Martins" width="240" height="180" loading="lazy"></li><li><img src="/assets/images/partenaire-jbro-240.webp" alt="J.Bro custom guitars" width="240" height="180" loading="lazy"></li><li><img src="/assets/images/partenaire-muller-240.webp" alt="Müller guitare" width="240" height="180" loading="lazy"></li><li><img src="/assets/images/partenaire-mantello-240.webp" alt="Lutherie Mantello" width="240" height="180" loading="lazy"></li><li><img src="/assets/images/partenaire-altis-240.webp" alt="Altis" width="240" height="180" loading="lazy"></li><li><img src="/assets/images/partenaire-boxis-240.webp" alt="Boxis Guitars" width="240" height="180" loading="lazy"></li></ul>
     <p data-anime><a class="bouton" href="?sujet=luthier#contact">Être orienté vers un luthier</a></p>
@@ -253,8 +253,9 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </footer>
 <div data-barre-fixe>
   <a class="bouton bouton--contour" href="tel:+33482866980">Appeler</a>
-  <a class="bouton" href="/showroom-contact?sujet=devis#contact" data-libelle="Showroom et contact">Devis</a>
+  <a class="bouton barre-devis" href="/showroom-contact?sujet=devis" data-devis-ouvrir data-sans-transition>Devis <span class="entete-devis-compte" data-devis-compte hidden>0</span></a>
 </div>
+<button type="button" class="devis-pastille" data-devis-ouvrir data-devis-pastille data-grille="retour" aria-label="Ma demande de devis" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z M15 3v4h4 M9 12h7 M9 16h7"/></svg><span>Devis</span><span class="entete-devis-compte" data-devis-compte>0</span></button>
 <div class="devis" data-devis data-recouvrement hidden>
   <div class="devis-fond" data-devis-fermer></div>
   <section class="devis-panneau" role="dialog" aria-modal="true" aria-labelledby="devis-titre" tabindex="-1">
@@ -263,10 +264,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <button type="button" class="devis-x" data-devis-fermer aria-label="Fermer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
     </header>
     <div class="devis-etape" data-devis-etape="liste">
-      <p class="devis-vide" data-devis-vide>Votre demande est vide. Ajoutez des pièces depuis la collection. <a href="/collection#collection" class="lien-fleche" data-libelle="Collection">Parcourir la collection</a></p>
+      <p class="devis-vide" data-devis-vide>Ajoutez des pièces depuis la collection, ou décrivez directement votre projet. <a href="/collection#collection" class="lien-fleche" data-libelle="Collection">Parcourir la collection</a></p>
       <ul class="devis-lignes" data-devis-lignes></ul>
       <p class="devis-note">Pas de prix affiché : le devis tient compte des matières, des finitions et de votre compte professionnel.</p>
-      <p class="devis-pied"><span data-devis-total aria-live="polite"></span><button type="button" class="bouton" data-devis-suite>Mes coordonnées</button></p>
+      <p class="devis-pied"><span data-devis-total aria-live="polite"></span><button type="button" class="bouton" data-devis-suite data-texte-plein="Mes coordonnées" data-texte-vide="Décrire mon projet">Décrire mon projet</button></p>
     </div>
     <form class="devis-etape formulaire" data-devis-etape="coordonnees" data-devis-form novalidate hidden>
       <div class="champ"><label for="d-societe">Atelier ou société</label><input id="d-societe" name="societe" autocomplete="organization"></div>
@@ -274,7 +275,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <div class="champ"><label for="d-email">E-mail</label><input id="d-email" name="email" type="email" autocomplete="email" required></div>
       <div class="champ"><label for="d-tel">Téléphone</label><input id="d-tel" name="tel" type="tel" autocomplete="tel"></div>
       <div class="champ"><label for="d-profil">Vous êtes</label><select id="d-profil" name="profil"><option>Luthier ou atelier</option><option>Distributeur ou magasin</option><option>Guitariste</option></select></div>
-      <div class="champ"><label for="d-message">Matières, finitions, instrument</label><textarea id="d-message" name="message" rows="3"></textarea></div>
+      <div class="champ"><label for="d-message">Votre projet : instrument, pièces, matières, finitions</label><textarea id="d-message" name="message" rows="3"></textarea></div>
       <p class="mention-donnees">Vos données servent uniquement à vous répondre. <a href="#confidentialite">Politique de confidentialité</a> : à compléter.</p>
       <p class="devis-pied"><button type="button" class="bouton bouton--contour" data-devis-retour>Revenir à la sélection</button><button type="submit" class="bouton">Envoyer la demande</button></p>
     </form>

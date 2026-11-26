@@ -1,78 +1,317 @@
 {
   "types": [
-    { "id": "telecaster", "nom": "Type Telecaster®" },
-    { "id": "tune-o-matic", "nom": "Type Tune-o-matic™" },
-    { "id": "hardtail", "nom": "Hardtail" },
-    { "id": "offset", "nom": "Offset, Wraparound" },
-    { "id": "potentiometre", "nom": "Potentiomètre" }
+    {
+      "id": "telecaster",
+      "nom": "Type Telecaster®"
+    },
+    {
+      "id": "tune-o-matic",
+      "nom": "Type Tune-o-matic™"
+    },
+    {
+      "id": "hardtail",
+      "nom": "Hardtail"
+    },
+    {
+      "id": "offset",
+      "nom": "Offset, Wraparound"
+    },
+    {
+      "id": "potentiometre",
+      "nom": "Potentiomètre"
+    }
   ],
   "familles": [
-    { "id": "chevalets", "nom": "Chevalets et cordiers", "court": "Chevalets", "image": "famille-chevalets", "texte": "Neuf modèles taillés dans la masse, du type Telecaster® à l’Offset." },
-    { "id": "boutons", "nom": "Boutons", "court": "Boutons", "image": "famille-boutons", "texte": "Cinq profils modulables : le corps et le cœur se composent." },
-    { "id": "mecaniques", "nom": "Mécaniques", "court": "Mécaniques", "image": "famille-mecaniques", "texte": "Mécaniques usinées pour accompagner chevalets et boutons." },
-    { "id": "accessoires", "nom": "Accessoires", "court": "Accessoires", "image": "", "texte": "Les pièces qui complètent un accastillage complet." }
+    {
+      "id": "chevalets",
+      "nom": "Chevalets et cordiers",
+      "court": "Chevalets",
+      "image": "famille-chevalets",
+      "texte": "Neuf modèles taillés dans la masse, du type Telecaster® à l’Offset."
+    },
+    {
+      "id": "boutons",
+      "nom": "Boutons",
+      "court": "Boutons",
+      "image": "famille-boutons",
+      "texte": "Cinq profils modulables : le corps et le cœur se composent."
+    },
+    {
+      "id": "autres",
+      "nom": "Mécaniques et accessoires",
+      "court": "Mécaniques et accessoires",
+      "image": "famille-autres",
+      "texte": "Pour un accastillage entièrement FAUVE, selon votre instrument."
+    }
   ],
   "produits": [
-    { "id": "ferox", "nom": "FEROX", "famille": "chevalets", "type": "telecaster", "techno": ["true-radius"], "image": "p-ferox", "plan": "plan-ferox",
+    {
+      "id": "ferox",
+      "nom": "FEROX",
+      "famille": "chevalets",
+      "type": "telecaster",
+      "techno": [
+        "true-radius"
+      ],
+      "image": "p-ferox",
+      "plan": "plan-ferox",
       "resume": "Les fondamentaux du chevalet de type Telecaster®, chaque détail repensé.",
-      "points": ["Cordes traversantes", "3 pontets compensés True Radius™, pré-radiussés à 9,5″, appairés E/A, D/G, B/E", "Rampes de guidage, arêtes adoucies pour le palm mute", "Repères de montage discrets", "Taillé dans la masse"],
-      "compat": "Guitares de type Telecaster®" },
-    { "id": "astral", "nom": "ASTRAL", "famille": "chevalets", "type": "telecaster", "techno": ["true-radius"], "image": "p-astral", "plan": "plan-astral",
+      "points": [
+        "Cordes traversantes",
+        "3 pontets compensés True Radius™, pré-radiussés à 9,5″, appairés E/A, D/G, B/E",
+        "Rampes de guidage, arêtes adoucies pour le palm mute",
+        "Repères de montage discrets",
+        "Taillé dans la masse"
+      ],
+      "compat": "Guitares de type Telecaster®"
+    },
+    {
+      "id": "astral",
+      "nom": "ASTRAL",
+      "famille": "chevalets",
+      "type": "telecaster",
+      "techno": [
+        "true-radius"
+      ],
+      "image": "p-astral",
+      "plan": "plan-astral",
       "resume": "Les lignes emblématiques du chevalet de type Telecaster® à plaque carrée.",
-      "points": ["Cordes traversantes", "3 pontets compensés True Radius™, pré-radiussés à 9,5″", "Rampes qui limitent les contraintes sur les cordes", "Repères de montage, surfaces de contact usinées", "Taillé dans la masse"],
-      "compat": "Guitares de type Telecaster®" },
-    { "id": "orba", "nom": "ORBA", "famille": "chevalets", "type": "telecaster", "techno": ["true-radius"], "image": "p-orba", "plan": "plan-orba",
+      "points": [
+        "Cordes traversantes",
+        "3 pontets compensés True Radius™, pré-radiussés à 9,5″",
+        "Rampes qui limitent les contraintes sur les cordes",
+        "Repères de montage, surfaces de contact usinées",
+        "Taillé dans la masse"
+      ],
+      "compat": "Guitares de type Telecaster®"
+    },
+    {
+      "id": "orba",
+      "nom": "ORBA",
+      "famille": "chevalets",
+      "type": "telecaster",
+      "techno": [
+        "true-radius"
+      ],
+      "image": "p-orba",
+      "plan": "plan-orba",
       "resume": "L’esprit du type Telecaster®, en lignes plus douces et plus fluides.",
-      "points": ["Cordes traversantes", "3 pontets compensés True Radius™, pré-radiussés à 9,5″", "Rayons généreux, transitions naturelles", "Arêtes adoucies pour le palm mute", "Taillé dans la masse"],
-      "compat": "Guitares de type Telecaster®" },
-    { "id": "volute", "nom": "VOLUTE", "famille": "chevalets", "type": "telecaster", "techno": ["true-radius"], "image": "p-volute", "plan": "",
+      "points": [
+        "Cordes traversantes",
+        "3 pontets compensés True Radius™, pré-radiussés à 9,5″",
+        "Rayons généreux, transitions naturelles",
+        "Arêtes adoucies pour le palm mute",
+        "Taillé dans la masse"
+      ],
+      "compat": "Guitares de type Telecaster®"
+    },
+    {
+      "id": "volute",
+      "nom": "VOLUTE",
+      "famille": "chevalets",
+      "type": "telecaster",
+      "techno": [
+        "true-radius"
+      ],
+      "image": "p-volute",
+      "plan": "",
       "resume": "Le type Telecaster® réinterprété par une architecture volontairement asymétrique.",
-      "points": ["Versions Top Load et Through Body", "3 pontets compensés True Radius™, pré-radiussés à 9,5″", "Rainures de guidage des pontets usinées dans le corps", "Rampes de ressorts intégrées", "Taillé dans la masse"],
-      "compat": "Guitares de type Telecaster®" },
-    { "id": "aeon-x", "nom": "AEON-X", "famille": "chevalets", "type": "tune-o-matic", "techno": ["true-axis"], "image": "p-aeon-x", "plan": "",
+      "points": [
+        "Versions Top Load et Through Body",
+        "3 pontets compensés True Radius™, pré-radiussés à 9,5″",
+        "Rainures de guidage des pontets usinées dans le corps",
+        "Rampes de ressorts intégrées",
+        "Taillé dans la masse"
+      ],
+      "compat": "Guitares de type Telecaster®"
+    },
+    {
+      "id": "aeon-x",
+      "nom": "AEON-X",
+      "famille": "chevalets",
+      "type": "tune-o-matic",
+      "techno": [
+        "true-axis"
+      ],
+      "image": "p-aeon-x",
+      "plan": "",
       "resume": "Le type Tune-o-matic™ repensé : orientation des pontets, maintien, réglages.",
-      "points": ["True Axis Technology™", "Pontets compensés appairés E-A-D-G-B-E, pré-radiussés à 12″", "Vis d’intonation FAUVE, vis de blocage latérales", "Réglage axial et angulaire par lumières oblongues", "Livré avec douilles et colonnes de fixation ; cordier vendu à part"],
-      "compat": "Guitares équipées d’un chevalet de type Tune-o-matic™" },
-    { "id": "cordier-aeon-x", "nom": "CORDIER AEON-X", "famille": "chevalets", "type": "tune-o-matic", "techno": [], "image": "p-cordier", "plan": "",
+      "points": [
+        "True Axis Technology™",
+        "Pontets compensés appairés E-A-D-G-B-E, pré-radiussés à 12″",
+        "Vis d’intonation FAUVE, vis de blocage latérales",
+        "Réglage axial et angulaire par lumières oblongues",
+        "Livré avec douilles et colonnes de fixation ; cordier vendu à part"
+      ],
+      "compat": "Guitares équipées d’un chevalet de type Tune-o-matic™"
+    },
+    {
+      "id": "cordier-aeon-x",
+      "nom": "CORDIER AEON-X",
+      "famille": "chevalets",
+      "type": "tune-o-matic",
+      "techno": [],
+      "image": "p-cordier",
+      "plan": "",
       "resume": "Le stopbar éprouvé, affiné autour du passage des cordes.",
-      "points": ["Six logements de boules usinés dans le corps", "Passages de cordes arrondis", "Deux vis de blocage latérales, même cordes retirées", "Livré avec douilles et colonnes de fixation", "Taillé dans la masse"],
-      "compat": "Chevalet AEON-X (vendu à part)" },
-    { "id": "rogue", "nom": "ROGUE", "famille": "chevalets", "type": "offset", "techno": ["true-load-path", "true-radius"], "image": "p-rogue", "plan": "",
+      "points": [
+        "Six logements de boules usinés dans le corps",
+        "Passages de cordes arrondis",
+        "Deux vis de blocage latérales, même cordes retirées",
+        "Livré avec douilles et colonnes de fixation",
+        "Taillé dans la masse"
+      ],
+      "compat": "Chevalet AEON-X (vendu à part)"
+    },
+    {
+      "id": "rogue",
+      "nom": "ROGUE",
+      "famille": "chevalets",
+      "type": "offset",
+      "techno": [
+        "true-load-path",
+        "true-radius"
+      ],
+      "image": "p-rogue",
+      "plan": "",
       "resume": "L’Offset à deux ancrages : classique, ou Wraparound avec les boules cachées.",
-      "points": ["Entraxe de type Jazzmaster™", "True Load Path Technology™ en Wraparound", "3 pontets True Radius™, pré-radiussés à 9,5″", "Logements de ressorts usinés dans chaque pontet", "Livré avec douilles et colonnes de fixation"],
-      "compat": "Guitares de type Offset" },
-    { "id": "orion-top-load", "nom": "ORION Top Load", "famille": "chevalets", "type": "hardtail", "techno": [], "image": "p-orion-top", "plan": "",
+      "points": [
+        "Entraxe de type Jazzmaster™",
+        "True Load Path Technology™ en Wraparound",
+        "3 pontets True Radius™, pré-radiussés à 9,5″",
+        "Logements de ressorts usinés dans chaque pontet",
+        "Livré avec douilles et colonnes de fixation"
+      ],
+      "compat": "Guitares de type Offset"
+    },
+    {
+      "id": "orion-top-load",
+      "nom": "ORION Top Load",
+      "famille": "chevalets",
+      "type": "hardtail",
+      "techno": [],
+      "image": "p-orion-top",
+      "plan": "",
       "resume": "Un hardtail compact où cordes, pontets et ressorts forment un seul système.",
-      "points": ["6 pontets indépendants, hauteur et intonation", "Boules logées dans des lamages usinés", "Précharge des ressorts constante", "Pontets guidés par rainures", "Taillé dans la masse"],
-      "compat": "Guitares à chevalet fixe (hardtail)" },
-    { "id": "orion-through-body", "nom": "ORION Through Body", "famille": "chevalets", "type": "hardtail", "techno": [], "image": "p-orion-through", "plan": "",
+      "points": [
+        "6 pontets indépendants, hauteur et intonation",
+        "Boules logées dans des lamages usinés",
+        "Précharge des ressorts constante",
+        "Pontets guidés par rainures",
+        "Taillé dans la masse"
+      ],
+      "compat": "Guitares à chevalet fixe (hardtail)"
+    },
+    {
+      "id": "orion-through-body",
+      "nom": "ORION Through Body",
+      "famille": "chevalets",
+      "type": "hardtail",
+      "techno": [],
+      "image": "p-orion-through",
+      "plan": "",
       "resume": "L’ORION en version cordes traversantes.",
-      "points": ["Cordes traversantes", "6 pontets indépendants", "Logements de ressorts à profondeur réglée par position", "Taillé dans la masse"],
-      "compat": "Guitares à chevalet fixe (hardtail), cordes traversantes" },
-    { "id": "sentinel-small", "nom": "SENTINEL SMALL", "famille": "boutons", "type": "potentiometre", "techno": [], "image": "p-sentinel-small", "plan": "",
+      "points": [
+        "Cordes traversantes",
+        "6 pontets indépendants",
+        "Logements de ressorts à profondeur réglée par position",
+        "Taillé dans la masse"
+      ],
+      "compat": "Guitares à chevalet fixe (hardtail), cordes traversantes"
+    },
+    {
+      "id": "sentinel-small",
+      "nom": "SENTINEL SMALL",
+      "famille": "boutons",
+      "type": "potentiometre",
+      "techno": [],
+      "image": "p-sentinel-small",
+      "plan": "",
       "resume": "Le profil SENTINEL en hauteur courte.",
-      "points": ["Architecture modulaire : corps et cœur indépendants", "Vis invisible", "Gravure personnalisée sur demande"],
-      "compat": "Potentiomètres : à préciser à la demande" },
-    { "id": "sentinel-tall", "nom": "SENTINEL TALL", "famille": "boutons", "type": "potentiometre", "techno": [], "image": "p-sentinel-tall", "plan": "",
+      "points": [
+        "Architecture modulaire : corps et cœur indépendants",
+        "Vis invisible",
+        "Gravure personnalisée sur demande"
+      ],
+      "compat": "Potentiomètres : à préciser à la demande"
+    },
+    {
+      "id": "sentinel-tall",
+      "nom": "SENTINEL TALL",
+      "famille": "boutons",
+      "type": "potentiometre",
+      "techno": [],
+      "image": "p-sentinel-tall",
+      "plan": "",
       "resume": "Le profil SENTINEL en hauteur haute.",
-      "points": ["Architecture modulaire : corps et cœur indépendants", "Vis invisible", "Gravure personnalisée sur demande"],
-      "compat": "Potentiomètres : à préciser à la demande" },
-    { "id": "legacy", "nom": "LEGACY", "famille": "boutons", "type": "potentiometre", "techno": [], "image": "p-legacy", "plan": "",
+      "points": [
+        "Architecture modulaire : corps et cœur indépendants",
+        "Vis invisible",
+        "Gravure personnalisée sur demande"
+      ],
+      "compat": "Potentiomètres : à préciser à la demande"
+    },
+    {
+      "id": "legacy",
+      "nom": "LEGACY",
+      "famille": "boutons",
+      "type": "potentiometre",
+      "techno": [],
+      "image": "p-legacy",
+      "plan": "",
       "resume": "Courbes élancées, profil évasé : une prise naturelle et légère.",
-      "points": ["Architecture modulaire : corps et cœur indépendants", "Vis invisible", "Gravure personnalisée sur demande"],
-      "compat": "Potentiomètres au standard métrique" },
-    { "id": "crown", "nom": "CROWN", "famille": "boutons", "type": "potentiometre", "techno": [], "image": "p-crown", "plan": "",
+      "points": [
+        "Architecture modulaire : corps et cœur indépendants",
+        "Vis invisible",
+        "Gravure personnalisée sur demande"
+      ],
+      "compat": "Potentiomètres au standard métrique"
+    },
+    {
+      "id": "crown",
+      "nom": "CROWN",
+      "famille": "boutons",
+      "type": "potentiometre",
+      "techno": [],
+      "image": "p-crown",
+      "plan": "",
       "resume": "Flancs droits striés, accroche franche pour les jeux rapides ou puissants.",
-      "points": ["Architecture modulaire : corps et cœur indépendants", "Vis invisible", "Gravure personnalisée sur demande"],
-      "compat": "Potentiomètres au standard US" },
-    { "id": "classic", "nom": "CLASSIC", "famille": "boutons", "type": "potentiometre", "techno": [], "image": "p-classic", "plan": "",
+      "points": [
+        "Architecture modulaire : corps et cœur indépendants",
+        "Vis invisible",
+        "Gravure personnalisée sur demande"
+      ],
+      "compat": "Potentiomètres au standard US"
+    },
+    {
+      "id": "classic",
+      "nom": "CLASSIC",
+      "famille": "boutons",
+      "type": "potentiometre",
+      "techno": [],
+      "image": "p-classic",
+      "plan": "",
       "resume": "Le bouton classique, en version FAUVE.",
-      "points": ["Architecture modulaire : corps et cœur indépendants", "Vis invisible", "Gravure personnalisée sur demande"],
-      "compat": "Potentiomètres : à préciser à la demande" }
+      "points": [
+        "Architecture modulaire : corps et cœur indépendants",
+        "Vis invisible",
+        "Gravure personnalisée sur demande"
+      ],
+      "compat": "Potentiomètres : à préciser à la demande"
+    }
   ],
   "technos": [
-    { "id": "true-axis", "nom": "True Axis™" },
-    { "id": "true-radius", "nom": "True Radius™" },
-    { "id": "true-load-path", "nom": "True Load Path™" }
+    {
+      "id": "true-axis",
+      "nom": "True Axis™"
+    },
+    {
+      "id": "true-radius",
+      "nom": "True Radius™"
+    },
+    {
+      "id": "true-load-path",
+      "nom": "True Load Path™"
+    }
   ]
 }

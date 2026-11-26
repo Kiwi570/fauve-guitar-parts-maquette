@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/polices/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/polices/instrument-serif-italique.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#141311">
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -83,7 +83,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </nav>
     <div class="entete-actions">
       <button type="button" class="entete-devis" data-devis-ouvrir aria-label="Ma demande de devis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z M15 3v4h4 M9 12h7 M9 16h7"/></svg><span class="entete-devis-texte">Devis</span><span class="entete-devis-compte" data-devis-compte hidden>0</span></button>
-      <a class="bouton" href="/showroom-contact?sujet=devis#contact" data-libelle="Showroom et contact">Demander un devis</a>
+      <a class="bouton" href="/showroom-contact?sujet=devis" data-devis-ouvrir data-sans-transition>Demander un devis</a>
       <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
       <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
     </div>
@@ -108,7 +108,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
   <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/atelier" class="menu-lien" data-libelle="L’atelier">L’atelier</a></li><li style="--i:2"><a href="/notre-histoire" class="menu-lien" data-libelle="Notre histoire">Notre histoire</a></li><li style="--i:3"><a href="/collection" class="menu-lien" data-libelle="Collection" aria-current="page">Collection</a></li><li style="--i:4"><a href="/showroom-contact" class="menu-lien" data-libelle="Showroom et contact">Showroom et contact</a></li></ul>
-  <p class="menu-actions"><a class="bouton" href="/showroom-contact?sujet=devis#contact" data-libelle="Showroom et contact">Demander un devis</a> <a class="bouton bouton--contour" href="tel:+33482866980">Appeler 04 82 86 69 80</a></p>
+  <p class="menu-actions"><a class="bouton" href="/showroom-contact?sujet=devis" data-devis-ouvrir data-sans-transition>Demander un devis</a> <a class="bouton bouton--contour" href="tel:+33482866980">Appeler 04 82 86 69 80</a></p>
   <p class="menu-horaires">Showroom du lundi au vendredi, 10 h à 18 h, sur rendez-vous</p>
 </div>
 <main id="contenu" tabindex="-1">
@@ -130,8 +130,8 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <img src="/assets/images/p-aeon-x-1600.webp" srcset="/assets/images/p-aeon-x-800.webp 800w, /assets/images/p-aeon-x-1600.webp 1600w" sizes="100vw" alt="Chevalets AEON-X dans plusieurs finitions" width="1600" height="1200" fetchpriority="high" loading="eager" decoding="async">
   </picture>
 </figure>
-    <ul class="onglets" data-effet="tiroirs">
-      <li data-anime="gsap"><a href="?famille=chevalets#collection" data-sans-transition data-onglet="chevalets"><span class="onglet-nom">Chevalets</span><span class="onglet-n">09</span></a></li><li data-anime="gsap"><a href="?famille=boutons#collection" data-sans-transition data-onglet="boutons"><span class="onglet-nom">Boutons</span><span class="onglet-n">05</span></a></li><li data-anime="gsap"><a href="?famille=mecaniques#collection" data-sans-transition data-onglet="mecaniques"><span class="onglet-nom">Mécaniques</span><span class="onglet-n">—</span></a></li><li data-anime="gsap"><a href="?famille=accessoires#collection" data-sans-transition data-onglet="accessoires"><span class="onglet-nom">Accessoires</span><span class="onglet-n">—</span></a></li>
+    <ul class="onglets" data-masque-barre data-effet="tiroirs">
+      <li data-anime="gsap"><a href="?famille=chevalets#collection" data-sans-transition data-onglet="chevalets"><span class="onglet-nom">Chevalets</span><span class="onglet-n">09</span></a></li><li data-anime="gsap"><a href="?famille=boutons#collection" data-sans-transition data-onglet="boutons"><span class="onglet-nom">Boutons</span><span class="onglet-n">05</span></a></li><li data-anime="gsap"><a href="?famille=autres#collection" data-sans-transition data-onglet="autres"><span class="onglet-nom">Mécaniques et accessoires</span><span class="onglet-n">—</span></a></li>
     </ul>
   </div>
 </section>
@@ -153,23 +153,17 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <section class="catalogue clair" id="collection">
   <div class="conteneur">
     <div class="catalogue-tete">
-      <h2 class="titre-grand" data-anime="lignes">Toutes les pièces</h2>
-      <p class="catalogue-compte" data-compte aria-live="polite">14 pièces</p>
+      <h2 class="titre-grand" data-anime="lignes">Toutes <em>les pièces</em></h2>
     </div>
-    <form class="filtres" data-filtres role="search" data-anime>
-      <fieldset class="filtres-groupe"><legend>Famille</legend>
+    <form class="filtres" data-filtres role="search">
+      <fieldset class="filtres-groupe filtres-familles"><legend class="visuellement-cache">Famille</legend>
         <label class="puce"><input type="radio" name="famille" value="" checked><span>Toutes</span></label>
-        <label class="puce"><input type="radio" name="famille" value="chevalets"><span>Chevalets</span></label><label class="puce"><input type="radio" name="famille" value="boutons"><span>Boutons</span></label><label class="puce puce--vide"><input type="radio" name="famille" value="mecaniques"><span>Mécaniques</span></label><label class="puce puce--vide"><input type="radio" name="famille" value="accessoires"><span>Accessoires</span></label>
+        <label class="puce"><input type="radio" name="famille" value="chevalets"><span>Chevalets</span></label><label class="puce"><input type="radio" name="famille" value="boutons"><span>Boutons</span></label><label class="puce puce--vide"><input type="radio" name="famille" value="autres"><span>Mécaniques et accessoires</span></label>
       </fieldset>
-      <fieldset class="filtres-groupe"><legend>Type</legend>
-        <label class="puce"><input type="radio" name="type" value="" checked><span>Tous</span></label>
-        <label class="puce"><input type="radio" name="type" value="telecaster"><span>Type Telecaster®</span></label><label class="puce"><input type="radio" name="type" value="tune-o-matic"><span>Type Tune-o-matic™</span></label><label class="puce"><input type="radio" name="type" value="hardtail"><span>Hardtail</span></label><label class="puce"><input type="radio" name="type" value="offset"><span>Offset, Wraparound</span></label><label class="puce"><input type="radio" name="type" value="potentiometre"><span>Potentiomètre</span></label>
-      </fieldset>
-      <fieldset class="filtres-groupe"><legend>Technologie</legend>
-        <label class="puce"><input type="radio" name="techno" value="" checked><span>Toutes</span></label>
-        <label class="puce"><input type="radio" name="techno" value="true-axis"><span>True Axis™</span></label><label class="puce"><input type="radio" name="techno" value="true-radius"><span>True Radius™</span></label><label class="puce"><input type="radio" name="techno" value="true-load-path"><span>True Load Path™</span></label>
-      </fieldset>
-      <div class="champ filtres-recherche"><label for="recherche">Rechercher un modèle</label><input id="recherche" name="q" type="search" placeholder="FEROX, Telecaster, 9,5…" autocomplete="off"></div>
+      <div class="champ champ--compact"><label for="f-type">Type</label><select id="f-type" name="type"><option value="">Tous</option><option value="telecaster">Type Telecaster®</option><option value="tune-o-matic">Type Tune-o-matic™</option><option value="hardtail">Hardtail</option><option value="offset">Offset, Wraparound</option><option value="potentiometre">Potentiomètre</option></select></div>
+      <div class="champ champ--compact"><label for="f-techno">Technologie</label><select id="f-techno" name="techno"><option value="">Toutes</option><option value="true-axis">True Axis™</option><option value="true-radius">True Radius™</option><option value="true-load-path">True Load Path™</option></select></div>
+      <div class="champ champ--compact filtres-recherche"><label for="recherche">Rechercher un modèle</label><input id="recherche" name="q" type="search" placeholder="FEROX, Telecaster, 9,5…" autocomplete="off"></div>
+      <p class="filtres-compte" data-compte data-sur-demande="Sur demande" aria-live="polite">14 pièces</p>
     </form>
     <ul class="produits" data-produits data-anime="cascade">
       <li class="produit" id="modele-ferox" data-produit="ferox" data-famille="chevalets" data-type="telecaster" data-techno="true-radius" data-cherche="FEROX Type Telecaster® Les fondamentaux du chevalet de type Telecaster®, chaque détail repensé. Guitares de type Telecaster® True Radius™">
@@ -180,13 +174,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
           <span class="produit-type">Type Telecaster®</span>
-          <span class="produit-nom">FEROX</span>
+          <span class="produit-nom"><span class="insecable">FEROX</span></span>
           <span class="produit-resume">Les fondamentaux du chevalet de type Telecaster®, chaque détail repensé.</span>
           <span class="produit-technos"><span>True Radius™</span></span>
         </a>
         <p class="produit-actions">
           <a class="lien-fleche" href="?modele=ferox" data-fiche="ferox" data-sans-transition>Voir la fiche<span class="visuellement-cache"> FEROX</span></a>
-          <button type="button" class="bouton bouton--petit" data-devis-ajouter="ferox" data-devis-nom="FEROX" data-devis-image="p-ferox"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : FEROX</span></button>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="ferox" data-devis-nom="FEROX" data-devis-image="p-ferox"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-court" aria-hidden="true">+ Devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : FEROX</span></button>
         </p>
       </li><li class="produit" id="modele-astral" data-produit="astral" data-famille="chevalets" data-type="telecaster" data-techno="true-radius" data-cherche="ASTRAL Type Telecaster® Les lignes emblématiques du chevalet de type Telecaster® à plaque carrée. Guitares de type Telecaster® True Radius™">
         <a class="produit-lien" href="?modele=astral" data-fiche="astral" data-sans-transition>
@@ -196,13 +190,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
           <span class="produit-type">Type Telecaster®</span>
-          <span class="produit-nom">ASTRAL</span>
+          <span class="produit-nom"><span class="insecable">ASTRAL</span></span>
           <span class="produit-resume">Les lignes emblématiques du chevalet de type Telecaster® à plaque carrée.</span>
           <span class="produit-technos"><span>True Radius™</span></span>
         </a>
         <p class="produit-actions">
           <a class="lien-fleche" href="?modele=astral" data-fiche="astral" data-sans-transition>Voir la fiche<span class="visuellement-cache"> ASTRAL</span></a>
-          <button type="button" class="bouton bouton--petit" data-devis-ajouter="astral" data-devis-nom="ASTRAL" data-devis-image="p-astral"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : ASTRAL</span></button>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="astral" data-devis-nom="ASTRAL" data-devis-image="p-astral"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-court" aria-hidden="true">+ Devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : ASTRAL</span></button>
         </p>
       </li><li class="produit" id="modele-orba" data-produit="orba" data-famille="chevalets" data-type="telecaster" data-techno="true-radius" data-cherche="ORBA Type Telecaster® L’esprit du type Telecaster®, en lignes plus douces et plus fluides. Guitares de type Telecaster® True Radius™">
         <a class="produit-lien" href="?modele=orba" data-fiche="orba" data-sans-transition>
@@ -212,13 +206,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
           <span class="produit-type">Type Telecaster®</span>
-          <span class="produit-nom">ORBA</span>
+          <span class="produit-nom"><span class="insecable">ORBA</span></span>
           <span class="produit-resume">L’esprit du type Telecaster®, en lignes plus douces et plus fluides.</span>
           <span class="produit-technos"><span>True Radius™</span></span>
         </a>
         <p class="produit-actions">
           <a class="lien-fleche" href="?modele=orba" data-fiche="orba" data-sans-transition>Voir la fiche<span class="visuellement-cache"> ORBA</span></a>
-          <button type="button" class="bouton bouton--petit" data-devis-ajouter="orba" data-devis-nom="ORBA" data-devis-image="p-orba"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : ORBA</span></button>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="orba" data-devis-nom="ORBA" data-devis-image="p-orba"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-court" aria-hidden="true">+ Devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : ORBA</span></button>
         </p>
       </li><li class="produit" id="modele-volute" data-produit="volute" data-famille="chevalets" data-type="telecaster" data-techno="true-radius" data-cherche="VOLUTE Type Telecaster® Le type Telecaster® réinterprété par une architecture volontairement asymétrique. Guitares de type Telecaster® True Radius™">
         <a class="produit-lien" href="?modele=volute" data-fiche="volute" data-sans-transition>
@@ -228,13 +222,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
           <span class="produit-type">Type Telecaster®</span>
-          <span class="produit-nom">VOLUTE</span>
+          <span class="produit-nom"><span class="insecable">VOLUTE</span></span>
           <span class="produit-resume">Le type Telecaster® réinterprété par une architecture volontairement asymétrique.</span>
           <span class="produit-technos"><span>True Radius™</span></span>
         </a>
         <p class="produit-actions">
           <a class="lien-fleche" href="?modele=volute" data-fiche="volute" data-sans-transition>Voir la fiche<span class="visuellement-cache"> VOLUTE</span></a>
-          <button type="button" class="bouton bouton--petit" data-devis-ajouter="volute" data-devis-nom="VOLUTE" data-devis-image="p-volute"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : VOLUTE</span></button>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="volute" data-devis-nom="VOLUTE" data-devis-image="p-volute"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-court" aria-hidden="true">+ Devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : VOLUTE</span></button>
         </p>
       </li><li class="produit" id="modele-aeon-x" data-produit="aeon-x" data-famille="chevalets" data-type="tune-o-matic" data-techno="true-axis" data-cherche="AEON-X Type Tune-o-matic™ Le type Tune-o-matic™ repensé : orientation des pontets, maintien, réglages. Guitares équipées d’un chevalet de type Tune-o-matic™ True Axis™">
         <a class="produit-lien" href="?modele=aeon-x" data-fiche="aeon-x" data-sans-transition>
@@ -244,13 +238,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
           <span class="produit-type">Type Tune-o-matic™</span>
-          <span class="produit-nom">AEON-X</span>
+          <span class="produit-nom"><span class="insecable">AEON-X</span></span>
           <span class="produit-resume">Le type Tune-o-matic™ repensé : orientation des pontets, maintien, réglages.</span>
           <span class="produit-technos"><span>True Axis™</span></span>
         </a>
         <p class="produit-actions">
           <a class="lien-fleche" href="?modele=aeon-x" data-fiche="aeon-x" data-sans-transition>Voir la fiche<span class="visuellement-cache"> AEON-X</span></a>
-          <button type="button" class="bouton bouton--petit" data-devis-ajouter="aeon-x" data-devis-nom="AEON-X" data-devis-image="p-aeon-x"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : AEON-X</span></button>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="aeon-x" data-devis-nom="AEON-X" data-devis-image="p-aeon-x"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-court" aria-hidden="true">+ Devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : AEON-X</span></button>
         </p>
       </li><li class="produit" id="modele-cordier-aeon-x" data-produit="cordier-aeon-x" data-famille="chevalets" data-type="tune-o-matic" data-techno="" data-cherche="CORDIER AEON-X Type Tune-o-matic™ Le stopbar éprouvé, affiné autour du passage des cordes. Chevalet AEON-X (vendu à part)">
         <a class="produit-lien" href="?modele=cordier-aeon-x" data-fiche="cordier-aeon-x" data-sans-transition>
@@ -260,12 +254,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
           <span class="produit-type">Type Tune-o-matic™</span>
-          <span class="produit-nom">CORDIER AEON-X</span>
+          <span class="produit-nom"><span class="insecable">CORDIER</span> <span class="insecable">AEON-X</span></span>
           <span class="produit-resume">Le stopbar éprouvé, affiné autour du passage des cordes.</span>
         </a>
         <p class="produit-actions">
           <a class="lien-fleche" href="?modele=cordier-aeon-x" data-fiche="cordier-aeon-x" data-sans-transition>Voir la fiche<span class="visuellement-cache"> CORDIER AEON-X</span></a>
-          <button type="button" class="bouton bouton--petit" data-devis-ajouter="cordier-aeon-x" data-devis-nom="CORDIER AEON-X" data-devis-image="p-cordier"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : CORDIER AEON-X</span></button>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="cordier-aeon-x" data-devis-nom="CORDIER AEON-X" data-devis-image="p-cordier"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-court" aria-hidden="true">+ Devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : CORDIER AEON-X</span></button>
         </p>
       </li><li class="produit" id="modele-rogue" data-produit="rogue" data-famille="chevalets" data-type="offset" data-techno="true-load-path true-radius" data-cherche="ROGUE Offset, Wraparound L’Offset à deux ancrages : classique, ou Wraparound avec les boules cachées. Guitares de type Offset True Load Path™ True Radius™">
         <a class="produit-lien" href="?modele=rogue" data-fiche="rogue" data-sans-transition>
@@ -275,13 +269,13 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
           <span class="produit-type">Offset, Wraparound</span>
-          <span class="produit-nom">ROGUE</span>
+          <span class="produit-nom"><span class="insecable">ROGUE</span></span>
           <span class="produit-resume">L’Offset à deux ancrages : classique, ou Wraparound avec les boules cachées.</span>
           <span class="produit-technos"><span>True Load Path™</span><span>True Radius™</span></span>
         </a>
         <p class="produit-actions">
           <a class="lien-fleche" href="?modele=rogue" data-fiche="rogue" data-sans-transition>Voir la fiche<span class="visuellement-cache"> ROGUE</span></a>
-          <button type="button" class="bouton bouton--petit" data-devis-ajouter="rogue" data-devis-nom="ROGUE" data-devis-image="p-rogue"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : ROGUE</span></button>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="rogue" data-devis-nom="ROGUE" data-devis-image="p-rogue"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-court" aria-hidden="true">+ Devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : ROGUE</span></button>
         </p>
       </li><li class="produit" id="modele-orion-top-load" data-produit="orion-top-load" data-famille="chevalets" data-type="hardtail" data-techno="" data-cherche="ORION Top Load Hardtail Un hardtail compact où cordes, pontets et ressorts forment un seul système. Guitares à chevalet fixe (hardtail)">
         <a class="produit-lien" href="?modele=orion-top-load" data-fiche="orion-top-load" data-sans-transition>
@@ -291,12 +285,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
           <span class="produit-type">Hardtail</span>
-          <span class="produit-nom">ORION Top Load</span>
+          <span class="produit-nom"><span class="insecable">ORION</span> <span class="insecable">Top</span> <span class="insecable">Load</span></span>
           <span class="produit-resume">Un hardtail compact où cordes, pontets et ressorts forment un seul système.</span>
         </a>
         <p class="produit-actions">
           <a class="lien-fleche" href="?modele=orion-top-load" data-fiche="orion-top-load" data-sans-transition>Voir la fiche<span class="visuellement-cache"> ORION Top Load</span></a>
-          <button type="button" class="bouton bouton--petit" data-devis-ajouter="orion-top-load" data-devis-nom="ORION Top Load" data-devis-image="p-orion-top"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : ORION Top Load</span></button>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="orion-top-load" data-devis-nom="ORION Top Load" data-devis-image="p-orion-top"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-court" aria-hidden="true">+ Devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : ORION Top Load</span></button>
         </p>
       </li><li class="produit" id="modele-orion-through-body" data-produit="orion-through-body" data-famille="chevalets" data-type="hardtail" data-techno="" data-cherche="ORION Through Body Hardtail L’ORION en version cordes traversantes. Guitares à chevalet fixe (hardtail), cordes traversantes">
         <a class="produit-lien" href="?modele=orion-through-body" data-fiche="orion-through-body" data-sans-transition>
@@ -306,12 +300,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
           <span class="produit-type">Hardtail</span>
-          <span class="produit-nom">ORION Through Body</span>
+          <span class="produit-nom"><span class="insecable">ORION</span> <span class="insecable">Through</span> <span class="insecable">Body</span></span>
           <span class="produit-resume">L’ORION en version cordes traversantes.</span>
         </a>
         <p class="produit-actions">
           <a class="lien-fleche" href="?modele=orion-through-body" data-fiche="orion-through-body" data-sans-transition>Voir la fiche<span class="visuellement-cache"> ORION Through Body</span></a>
-          <button type="button" class="bouton bouton--petit" data-devis-ajouter="orion-through-body" data-devis-nom="ORION Through Body" data-devis-image="p-orion-through"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : ORION Through Body</span></button>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="orion-through-body" data-devis-nom="ORION Through Body" data-devis-image="p-orion-through"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-court" aria-hidden="true">+ Devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : ORION Through Body</span></button>
         </p>
       </li><li class="produit" id="modele-sentinel-small" data-produit="sentinel-small" data-famille="boutons" data-type="potentiometre" data-techno="" data-cherche="SENTINEL SMALL Potentiomètre Le profil SENTINEL en hauteur courte. Potentiomètres : à préciser à la demande">
         <a class="produit-lien" href="?modele=sentinel-small" data-fiche="sentinel-small" data-sans-transition>
@@ -321,12 +315,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
           <span class="produit-type">Potentiomètre</span>
-          <span class="produit-nom">SENTINEL SMALL</span>
+          <span class="produit-nom"><span class="insecable">SENTINEL</span> <span class="insecable">SMALL</span></span>
           <span class="produit-resume">Le profil SENTINEL en hauteur courte.</span>
         </a>
         <p class="produit-actions">
           <a class="lien-fleche" href="?modele=sentinel-small" data-fiche="sentinel-small" data-sans-transition>Voir la fiche<span class="visuellement-cache"> SENTINEL SMALL</span></a>
-          <button type="button" class="bouton bouton--petit" data-devis-ajouter="sentinel-small" data-devis-nom="SENTINEL SMALL" data-devis-image="p-sentinel-small"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : SENTINEL SMALL</span></button>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="sentinel-small" data-devis-nom="SENTINEL SMALL" data-devis-image="p-sentinel-small"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-court" aria-hidden="true">+ Devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : SENTINEL SMALL</span></button>
         </p>
       </li><li class="produit" id="modele-sentinel-tall" data-produit="sentinel-tall" data-famille="boutons" data-type="potentiometre" data-techno="" data-cherche="SENTINEL TALL Potentiomètre Le profil SENTINEL en hauteur haute. Potentiomètres : à préciser à la demande">
         <a class="produit-lien" href="?modele=sentinel-tall" data-fiche="sentinel-tall" data-sans-transition>
@@ -336,12 +330,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
           <span class="produit-type">Potentiomètre</span>
-          <span class="produit-nom">SENTINEL TALL</span>
+          <span class="produit-nom"><span class="insecable">SENTINEL</span> <span class="insecable">TALL</span></span>
           <span class="produit-resume">Le profil SENTINEL en hauteur haute.</span>
         </a>
         <p class="produit-actions">
           <a class="lien-fleche" href="?modele=sentinel-tall" data-fiche="sentinel-tall" data-sans-transition>Voir la fiche<span class="visuellement-cache"> SENTINEL TALL</span></a>
-          <button type="button" class="bouton bouton--petit" data-devis-ajouter="sentinel-tall" data-devis-nom="SENTINEL TALL" data-devis-image="p-sentinel-tall"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : SENTINEL TALL</span></button>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="sentinel-tall" data-devis-nom="SENTINEL TALL" data-devis-image="p-sentinel-tall"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-court" aria-hidden="true">+ Devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : SENTINEL TALL</span></button>
         </p>
       </li><li class="produit" id="modele-legacy" data-produit="legacy" data-famille="boutons" data-type="potentiometre" data-techno="" data-cherche="LEGACY Potentiomètre Courbes élancées, profil évasé : une prise naturelle et légère. Potentiomètres au standard métrique">
         <a class="produit-lien" href="?modele=legacy" data-fiche="legacy" data-sans-transition>
@@ -351,12 +345,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
           <span class="produit-type">Potentiomètre</span>
-          <span class="produit-nom">LEGACY</span>
+          <span class="produit-nom"><span class="insecable">LEGACY</span></span>
           <span class="produit-resume">Courbes élancées, profil évasé : une prise naturelle et légère.</span>
         </a>
         <p class="produit-actions">
           <a class="lien-fleche" href="?modele=legacy" data-fiche="legacy" data-sans-transition>Voir la fiche<span class="visuellement-cache"> LEGACY</span></a>
-          <button type="button" class="bouton bouton--petit" data-devis-ajouter="legacy" data-devis-nom="LEGACY" data-devis-image="p-legacy"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : LEGACY</span></button>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="legacy" data-devis-nom="LEGACY" data-devis-image="p-legacy"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-court" aria-hidden="true">+ Devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : LEGACY</span></button>
         </p>
       </li><li class="produit" id="modele-crown" data-produit="crown" data-famille="boutons" data-type="potentiometre" data-techno="" data-cherche="CROWN Potentiomètre Flancs droits striés, accroche franche pour les jeux rapides ou puissants. Potentiomètres au standard US">
         <a class="produit-lien" href="?modele=crown" data-fiche="crown" data-sans-transition>
@@ -366,12 +360,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
           <span class="produit-type">Potentiomètre</span>
-          <span class="produit-nom">CROWN</span>
+          <span class="produit-nom"><span class="insecable">CROWN</span></span>
           <span class="produit-resume">Flancs droits striés, accroche franche pour les jeux rapides ou puissants.</span>
         </a>
         <p class="produit-actions">
           <a class="lien-fleche" href="?modele=crown" data-fiche="crown" data-sans-transition>Voir la fiche<span class="visuellement-cache"> CROWN</span></a>
-          <button type="button" class="bouton bouton--petit" data-devis-ajouter="crown" data-devis-nom="CROWN" data-devis-image="p-crown"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : CROWN</span></button>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="crown" data-devis-nom="CROWN" data-devis-image="p-crown"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-court" aria-hidden="true">+ Devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : CROWN</span></button>
         </p>
       </li><li class="produit" id="modele-classic" data-produit="classic" data-famille="boutons" data-type="potentiometre" data-techno="" data-cherche="CLASSIC Potentiomètre Le bouton classique, en version FAUVE. Potentiomètres : à préciser à la demande">
         <a class="produit-lien" href="?modele=classic" data-fiche="classic" data-sans-transition>
@@ -381,12 +375,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
           <span class="produit-type">Potentiomètre</span>
-          <span class="produit-nom">CLASSIC</span>
+          <span class="produit-nom"><span class="insecable">CLASSIC</span></span>
           <span class="produit-resume">Le bouton classique, en version FAUVE.</span>
         </a>
         <p class="produit-actions">
           <a class="lien-fleche" href="?modele=classic" data-fiche="classic" data-sans-transition>Voir la fiche<span class="visuellement-cache"> CLASSIC</span></a>
-          <button type="button" class="bouton bouton--petit" data-devis-ajouter="classic" data-devis-nom="CLASSIC" data-devis-image="p-classic"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : CLASSIC</span></button>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="classic" data-devis-nom="CLASSIC" data-devis-image="p-classic"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-court" aria-hidden="true">+ Devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : CLASSIC</span></button>
         </p>
       </li>
     </ul>
@@ -398,9 +392,9 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture>
 </figure>
       <div>
-        <h3 class="titre-moyen" data-anime="lignes">Mécaniques et accessoires</h3>
+        <h3 class="titre-moyen" data-anime="lignes">Mécaniques <em>et accessoires</em></h3>
         <p data-anime>Les mécaniques et accessoires complètent chevalets et boutons pour un accastillage entièrement FAUVE. Dites-nous votre instrument : nous vous présentons les pièces adaptées.</p>
-        <p data-anime><a href="/showroom-contact?sujet=devis#contact" class="bouton" data-libelle="Showroom et contact">Équiper toute ma guitare</a></p>
+        <p data-anime><a class="bouton" href="/showroom-contact?sujet=devis" data-devis-ouvrir data-sans-transition>Équiper toute ma guitare</a></p>
       </div>
     </div>
   </div>
@@ -711,7 +705,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </div>
 <section class="faq conteneur" id="faq">
   <div class="faq-tete">
-    <h2 class="titre-grand" data-anime="lignes">Questions des professionnels</h2>
+    <h2 class="titre-moyen faq-titre" data-anime="lignes">Questions <em>des pros</em></h2>
     <figure class="media faq-media" data-fx="parallaxe" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/pontets-cordes-1168.webp" srcset="/assets/images/pontets-cordes-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 34vw" alt="Pontets compensés en laiton, gros plan" width="1168" height="876" loading="lazy" decoding="async">
@@ -724,12 +718,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </section>
 <section class="fin fin--court" id="fin">
   <figure class="media fin-media" data-fx="parallaxe" style="--cadrage:50% 50%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/collection-mobile-640.webp 640w, /assets/images/collection-mobile-1080.webp 1080w" sizes="100vw">
-    <img src="/assets/images/collection-1280.webp" srcset="/assets/images/collection-640.webp 640w, /assets/images/collection-1280.webp 1280w, /assets/images/collection-1920.webp 1920w, /assets/images/collection-2560.webp 2560w" sizes="100vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/tiroir-mobile-640.webp 640w, /assets/images/tiroir-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/tiroir-1280.webp" srcset="/assets/images/tiroir-640.webp 640w, /assets/images/tiroir-1280.webp 1280w, /assets/images/tiroir-1920.webp 1920w, /assets/images/tiroir-2560.webp 2560w" sizes="100vw" alt="" width="1280" height="853" loading="lazy" decoding="async">
   </picture>
 </figure>
   <div class="conteneur fin-contenu">
-    <h2 class="titre-geant" data-anime="lignes">Une pièce ou un accastillage complet</h2>
+    <h2 class="titre-geant" data-anime="lignes">Une pièce ou <em>tout l’accastillage</em></h2>
     <p data-anime>Sans minimum de commande. Ajoutez vos pièces au devis, ou décrivez-nous votre projet.</p>
     <p class="fin-actions" data-anime>
       <button type="button" class="bouton" data-devis-ouvrir>Ouvrir ma demande de devis</button>
@@ -770,8 +764,9 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </footer>
 <div data-barre-fixe>
   <a class="bouton bouton--contour" href="tel:+33482866980">Appeler</a>
-  <a class="bouton" href="/showroom-contact?sujet=devis#contact" data-libelle="Showroom et contact">Devis</a>
+  <a class="bouton barre-devis" href="/showroom-contact?sujet=devis" data-devis-ouvrir data-sans-transition>Devis <span class="entete-devis-compte" data-devis-compte hidden>0</span></a>
 </div>
+<button type="button" class="devis-pastille" data-devis-ouvrir data-devis-pastille data-grille="retour" aria-label="Ma demande de devis" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z M15 3v4h4 M9 12h7 M9 16h7"/></svg><span>Devis</span><span class="entete-devis-compte" data-devis-compte>0</span></button>
 <div class="devis" data-devis data-recouvrement hidden>
   <div class="devis-fond" data-devis-fermer></div>
   <section class="devis-panneau" role="dialog" aria-modal="true" aria-labelledby="devis-titre" tabindex="-1">
@@ -780,10 +775,10 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <button type="button" class="devis-x" data-devis-fermer aria-label="Fermer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
     </header>
     <div class="devis-etape" data-devis-etape="liste">
-      <p class="devis-vide" data-devis-vide>Votre demande est vide. Ajoutez des pièces depuis la collection. <a href="/collection#collection" class="lien-fleche" data-libelle="Collection">Parcourir la collection</a></p>
+      <p class="devis-vide" data-devis-vide>Ajoutez des pièces depuis la collection, ou décrivez directement votre projet. <a href="/collection#collection" class="lien-fleche" data-libelle="Collection">Parcourir la collection</a></p>
       <ul class="devis-lignes" data-devis-lignes></ul>
       <p class="devis-note">Pas de prix affiché : le devis tient compte des matières, des finitions et de votre compte professionnel.</p>
-      <p class="devis-pied"><span data-devis-total aria-live="polite"></span><button type="button" class="bouton" data-devis-suite>Mes coordonnées</button></p>
+      <p class="devis-pied"><span data-devis-total aria-live="polite"></span><button type="button" class="bouton" data-devis-suite data-texte-plein="Mes coordonnées" data-texte-vide="Décrire mon projet">Décrire mon projet</button></p>
     </div>
     <form class="devis-etape formulaire" data-devis-etape="coordonnees" data-devis-form novalidate hidden>
       <div class="champ"><label for="d-societe">Atelier ou société</label><input id="d-societe" name="societe" autocomplete="organization"></div>
@@ -791,7 +786,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <div class="champ"><label for="d-email">E-mail</label><input id="d-email" name="email" type="email" autocomplete="email" required></div>
       <div class="champ"><label for="d-tel">Téléphone</label><input id="d-tel" name="tel" type="tel" autocomplete="tel"></div>
       <div class="champ"><label for="d-profil">Vous êtes</label><select id="d-profil" name="profil"><option>Luthier ou atelier</option><option>Distributeur ou magasin</option><option>Guitariste</option></select></div>
-      <div class="champ"><label for="d-message">Matières, finitions, instrument</label><textarea id="d-message" name="message" rows="3"></textarea></div>
+      <div class="champ"><label for="d-message">Votre projet : instrument, pièces, matières, finitions</label><textarea id="d-message" name="message" rows="3"></textarea></div>
       <p class="mention-donnees">Vos données servent uniquement à vous répondre. <a href="#confidentialite">Politique de confidentialité</a> : à compléter.</p>
       <p class="devis-pied"><button type="button" class="bouton bouton--contour" data-devis-retour>Revenir à la sélection</button><button type="submit" class="bouton">Envoyer la demande</button></p>
     </form>

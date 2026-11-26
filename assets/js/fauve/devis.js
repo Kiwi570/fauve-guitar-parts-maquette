@@ -1,7 +1,7 @@
 /* Demande de devis en tiroir : une seule source (localStorage), la même dans tous les onglets (événement storage),
    donnée abîmée nettoyée au chargement, boutons « Ajouter au devis » déclarés en HTML (data-devis-ajouter),
    coordonnées puis envoi simulé avec référence, tiroir vidé après l'envoi. Aucun prix : FAUVE chiffre chaque demande. */
-import { suivre, lacher, bloquerDefilement, debloquerDefilement } from '../socle/index.js?v=1';
+import { suivre, lacher, bloquerDefilement, debloquerDefilement } from '../socle/index.js?v=2';
 
 const CLE = 'fauve:devis';
 const lire = () => {
@@ -28,6 +28,7 @@ export function initDevis() {
   const merci = racine.querySelector('[data-devis-merci]');
   const annonce = racine.querySelector('[data-devis-annonce]');
   const compteurs = document.querySelectorAll('[data-devis-compte]');
+  const pastille = document.querySelector('[data-devis-pastille]');
   let v = lire(), retour = null, dernier = null;
 
   const nombre = () => v.reduce((s, l) => s + l.qte, 0);
@@ -52,9 +53,11 @@ export function initDevis() {
       lignes.appendChild(li);
     }
     const n = nombre();
-    vide.hidden = n > 0; suite.hidden = n === 0;
+    vide.hidden = n > 0;
+    suite.textContent = n ? suite.dataset.textePlein : suite.dataset.texteVide;
+    if (pastille) pastille.hidden = n === 0;
     total.textContent = n ? libelle(n) : '';
-    compteurs.forEach((c) => { c.textContent = n; c.hidden = n === 0; });
+    compteurs.forEach((c) => { c.textContent = n; c.hidden = n === 0 && !c.closest('[data-devis-pastille]'); });
     document.querySelectorAll('[data-devis-ajouter]').forEach((b) => b.classList.toggle('dans-devis', v.some((l) => l.id === b.dataset.devisAjouter)));
   }
   function maj() { ecrire(v); rendre(); }
@@ -113,13 +116,32 @@ export function initDevis() {
     }, 500);
   });
 
+  /* Envol : la photo de la pièce part vers la demande de devis visible (pastille, barre du téléphone ou en-tête). */
+  function cibleVisible() {
+    const l = [pastille, document.querySelector('[data-barre-fixe] [data-devis-ouvrir]'), document.querySelector('.entete-devis')];
+    for (const el of l) { if (!el || el.hidden) continue; const r = el.getBoundingClientRect(); if (r.width && r.bottom > 0 && r.top < innerHeight && getComputedStyle(el).display !== 'none' && getComputedStyle(el.closest('[data-barre-fixe]') || el).visibility !== 'hidden') return el; }
+    return null;
+  }
+  function envol(bouton) {
+    const gsap = window.gsap;
+    const img = bouton?.closest('.produit, .fiche, .composeur-objet, .rail-carte')?.querySelector('img');
+    const cible = cibleVisible();
+    if (!gsap || !img || !cible) return;
+    const a = img.getBoundingClientRect(), b = cible.getBoundingClientRect();
+    if (!a.width) return;
+    const v = document.createElement('div');
+    v.className = 'devis-envol'; v.setAttribute('aria-hidden', 'true');
+    v.style.backgroundImage = `url('${img.currentSrc || img.src}')`;
+    Object.assign(v.style, { left: a.left + 'px', top: a.top + 'px', width: a.width + 'px', height: a.height + 'px' });
+    document.body.appendChild(v);
+    gsap.to(v, { x: b.left + b.width / 2 - (a.left + a.width / 2), y: b.top + b.height / 2 - (a.top + a.height / 2), scale: 40 / Math.max(a.width, 40), borderRadius: '50%', opacity: .2, duration: .75, ease: 'power3.in', onComplete: () => { v.remove(); cible.classList.remove('sursaut'); void cible.offsetWidth; cible.classList.add('sursaut'); } });
+  }
   function ajouter(item, bouton) {
     const l = v.find((x) => x.id === item.id);
     if (l) l.qte = Math.min(99, l.qte + 1); else v.push({ id: item.id, nom: item.nom, image: item.image || '', qte: 1 });
     maj();
     dire((T.ajoute || '').replace('{nom}', item.nom));
-    const cible = document.querySelector('.entete-devis');
-    if (cible) { document.documentElement.classList.remove('entete-cache'); cible.classList.remove('sursaut'); void cible.offsetWidth; cible.classList.add('sursaut'); }
+    envol(bouton);
   }
   document.addEventListener('click', (e) => {
     const b = e.target.closest('[data-devis-ajouter]');
