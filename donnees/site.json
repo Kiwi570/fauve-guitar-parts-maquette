@@ -1,0 +1,23 @@
+{
+  "nom": "FAUVE guitar parts",
+  "adresse": "https://fauve-guitar-parts-maquette.vercel.app",
+  "siteActuel": "www.fauveguitarparts.com",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "atelier", "histoire", "catalogue", "showroom"],
+  "actionEntete": { "page": "showroom", "ancre": "contact", "params": "sujet=devis" },
+  "couleurs": { "fond": "#141311", "texte": "#F1EDE6", "voile": "#1F1D1A", "ouverture": "#141311", "menu": "#1A1916", "theme": "#141311" },
+  "formeVoile": "rideau",
+  "contact": {
+    "telephone": "04 82 86 69 80",
+    "telephoneLien": "+33482866980",
+    "email": "contact@fauveguitarparts.com",
+    "adresse": "52 rue de la Libération, 38610 Gières",
+    "horaires": "Showroom du lundi au vendredi, 10 h à 18 h, sur rendez-vous",
+    "facebook": "https://www.facebook.com/people/Fauve-Guitars-Parts/61565967218126/",
+    "instagram": "https://www.instagram.com/fauve_guitar_parts/"
+  },
+  "polices": ["/assets/polices/archivo.woff2", "/assets/polices/instrument-serif-italique.woff2"],
+  "imagePartage": "ouverture-orba-1280.webp",
+  "curseur": false
+}

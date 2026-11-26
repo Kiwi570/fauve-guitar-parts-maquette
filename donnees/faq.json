@@ -1,0 +1,12 @@
+[
+  { "q": "Je suis un particulier, comment me procurer des pièces FAUVE ?", "r": "La boutique en ligne est réservée aux professionnels. Vous pouvez passer par l’un de nos luthiers partenaires, ou nous écrire : nous vous orientons vers un professionnel proche de chez vous." },
+  { "q": "Comment obtenir un compte professionnel ?", "r": "Créez votre compte sur le site. Une fois votre activité professionnelle vérifiée, le compte donne accès aux conditions professionnelles." },
+  { "q": "Y a-t-il un minimum de commande pour les professionnels ?", "r": "Non. Vous pouvez commander une seule pièce comme un accastillage complet." },
+  { "q": "Comment savoir si un chevalet est compatible avec ma guitare ?", "r": "Les dimensions et caractéristiques techniques sont sur chaque fiche. En cas de doute, envoyez-nous les informations ou le plan de votre instrument : nous vérifions la compatibilité." },
+  { "q": "Puis-je remplacer mon accastillage par du FAUVE sans modifier ma guitare ?", "r": "Nos pièces reprennent les cotes standard pour faciliter le remplacement, et chaque fiche a ses plans cotés. La compatibilité peut varier selon la marque et le modèle : vérifions-la ensemble." },
+  { "q": "Pouvez-vous réaliser une pièce sur mesure ?", "r": "Nous étudions les projets spécifiques selon leur faisabilité technique. Écrivez-nous avec vos besoins, vos cotes ou votre plan." },
+  { "q": "Puis-je commander une finition vue sur vos réseaux sociaux ?", "r": "Certaines finitions spéciales ou combinaisons sont possibles sur demande. Contactez-nous avant de commander." },
+  { "q": "Quelle matière choisir ?", "r": "Aucune n’est meilleure dans l’absolu. Le choix dépend du poids, de la rigidité, de la résistance, du toucher, de l’aspect, de la fonction de la pièce et de vos préférences." },
+  { "q": "Vos finitions évoluent-elles avec le temps ?", "r": "Oui. La manipulation, les frottements, la transpiration et le vieillissement font évoluer l’aspect d’une finition, surtout brute ou vieillie. C’est le caractère de chaque pièce." },
+  { "q": "Pouvez-vous m’aider à équiper toute ma guitare en FAUVE ?", "r": "Oui : chevalet, mécaniques, boutons et accessoires. Envoyez-nous les caractéristiques de l’instrument, des photos et vos envies de finition." }
+]

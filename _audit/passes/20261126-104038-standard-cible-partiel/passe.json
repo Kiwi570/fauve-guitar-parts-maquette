@@ -1,0 +1,17 @@
+{
+ "id": "20261126-104038-standard-cible-partiel",
+ "date": "2026-11-26T10:44:49.668Z",
+ "niveau": "standard",
+ "pages": "/,/404,/atelier,/collection,/notre-histoire,/showroom-contact",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "mouvement"
+ ],
+ "version": "1",
+ "echecs": 2,
+ "aRegarder": 10,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

@@ -1,0 +1,2783 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/logo-clair.png",
+    "role": "logo",
+    "alt": "FAUVE guitar parts",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "1233bf10bd2bf43d",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 2970,
+      "logo-480.webp": 6294
+    },
+    "media": "c.media({ nom: 'logo', alt: \"FAUVE guitar parts\", sizes: '240px' })"
+  },
+  "ouverture-orba": {
+    "nom": "ouverture-orba",
+    "source": "recu/orba.png",
+    "role": "section-fond",
+    "alt": "Chevalet ORBA en acier et laiton posé sur une ardoise sombre",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "18bfda14a8b0af83",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 40%"
+    },
+    "cadrage": "48% 47%",
+    "sujet": {
+      "x": 33.3,
+      "y": 29.2,
+      "l": 36.5,
+      "h": 60.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.74,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.68,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.66,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.62,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1331
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "ouverture-orba-640.webp",
+      "ouverture-orba-1280.webp",
+      "ouverture-orba-1920.webp",
+      "ouverture-orba-2560.webp",
+      "ouverture-orba-mobile-640.webp",
+      "ouverture-orba-mobile-1080.webp"
+    ],
+    "poids": {
+      "ouverture-orba-640.webp": 25646,
+      "ouverture-orba-1280.webp": 85934,
+      "ouverture-orba-1920.webp": 148766,
+      "ouverture-orba-2560.webp": 205404,
+      "ouverture-orba-mobile-640.webp": 54250,
+      "ouverture-orba-mobile-1080.webp": 101672
+    },
+    "media": "c.media({ nom: 'ouverture-orba', alt: \"Chevalet ORBA en acier et laiton posé sur une ardoise sombre\", cadrage: '48% 47%', cadrageMobile: '50% 40%', sizes: '100vw' })"
+  },
+  "esprit": {
+    "nom": "esprit",
+    "source": "recu/esprit-fauve.png",
+    "role": "section-fond",
+    "alt": "Mécanique en laiton, boutons et copeaux sur béton sombre",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "0454acf25f0d6c44",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 62%"
+    },
+    "cadrage": "50% 62%",
+    "sujet": {
+      "x": 23.1,
+      "y": 49.7,
+      "l": 58.4,
+      "h": 33.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.67,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 8,
+      "top": 0,
+      "width": 1905,
+      "height": 1429,
+      "source": [
+        2000,
+        1429
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,34 fois (source de 1905 px après recadrage)"
+    ],
+    "fichiers": [
+      "esprit-640.webp",
+      "esprit-1280.webp",
+      "esprit-1920.webp",
+      "esprit-2560.webp",
+      "esprit-mobile-640.webp",
+      "esprit-mobile-1080.webp"
+    ],
+    "poids": {
+      "esprit-640.webp": 34594,
+      "esprit-1280.webp": 91382,
+      "esprit-1920.webp": 151342,
+      "esprit-2560.webp": 212278,
+      "esprit-mobile-640.webp": 48810,
+      "esprit-mobile-1080.webp": 92830
+    },
+    "media": "c.media({ nom: 'esprit', alt: \"Mécanique en laiton, boutons et copeaux sur béton sombre\", cadrage: '50% 62%', cadrageMobile: '50% 62%', sizes: '100vw' })"
+  },
+  "famille-mecaniques": {
+    "nom": "famille-mecaniques",
+    "source": "recu/esprit-fauve.png",
+    "role": "carte-service",
+    "alt": "Mécanique FAUVE en laiton",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "c37e56790ecf6ec0",
+    "ratio": "4:5",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 65%",
+    "sujet": {
+      "x": 1.7,
+      "y": 49.7,
+      "l": 97.3,
+      "h": 33.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.67,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 429,
+      "top": 0,
+      "width": 1143,
+      "height": 1429,
+      "source": [
+        2000,
+        1429
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "famille-mecaniques-1168.webp"
+    ],
+    "poids": {
+      "famille-mecaniques-1168.webp": 94216
+    },
+    "media": "c.media({ nom: 'famille-mecaniques', alt: \"Mécanique FAUVE en laiton\", cadrage: '50% 65%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "gravure": {
+    "nom": "gravure",
+    "source": "recu/matiere-est-choix.jpg",
+    "role": "section-fond",
+    "alt": "Plaque de chevalet en laiton, gravure FAUVE",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "7b06b875e46fd965",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "56% 55%"
+    },
+    "cadrage": "52% 52%",
+    "sujet": {
+      "x": 22,
+      "y": 0,
+      "l": 52.2,
+      "h": 78.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.3,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.23,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 145,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "gravure-640.webp",
+      "gravure-1280.webp",
+      "gravure-1920.webp",
+      "gravure-2560.webp",
+      "gravure-mobile-640.webp",
+      "gravure-mobile-1080.webp"
+    ],
+    "poids": {
+      "gravure-640.webp": 35424,
+      "gravure-1280.webp": 114194,
+      "gravure-1920.webp": 207090,
+      "gravure-2560.webp": 283076,
+      "gravure-mobile-640.webp": 61696,
+      "gravure-mobile-1080.webp": 128600
+    },
+    "media": "c.media({ nom: 'gravure', alt: \"Plaque de chevalet en laiton, gravure FAUVE\", cadrage: '52% 52%', cadrageMobile: '56% 55%', sizes: '100vw' })"
+  },
+  "pontets-cordes": {
+    "nom": "pontets-cordes",
+    "source": "recu/matiere-est-choix-2.jpg",
+    "role": "carte-service",
+    "alt": "Pontets en laiton et cordes, gros plan",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "049199fc171ea85a",
+    "ratio": "4:3",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "57% 55%",
+    "sujet": {
+      "x": 36.9,
+      "y": 42.9,
+      "l": 31.3,
+      "h": 41.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 223,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "pontets-cordes-1168.webp"
+    ],
+    "poids": {
+      "pontets-cordes-1168.webp": 85218
+    },
+    "media": "c.media({ nom: 'pontets-cordes', alt: \"Pontets en laiton et cordes, gros plan\", cadrage: '57% 55%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "true-axis": {
+    "nom": "true-axis",
+    "source": "recu/true-axis-technology.jpg",
+    "role": "carte-service",
+    "alt": "Pontets compensés en laiton, gros plan",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "c5b8eabee6660379",
+    "ratio": "4:3",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "51% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 10.6,
+      "l": 96.3,
+      "h": 75.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "true-axis-1168.webp"
+    ],
+    "poids": {
+      "true-axis-1168.webp": 120934
+    },
+    "media": "c.media({ nom: 'true-axis', alt: \"Pontets compensés en laiton, gros plan\", cadrage: '51% 45%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "rogue": {
+    "nom": "rogue",
+    "source": "recu/rogue.jpg",
+    "role": "produit",
+    "alt": "Chevalet ROGUE noir sur bois",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a116d6e5a4892d30",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 13.2,
+      "y": 28.7,
+      "l": 67.3,
+      "h": 58.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.7,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.61,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.55,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.52,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 274,
+      "top": 0,
+      "width": 1533,
+      "height": 1150,
+      "source": [
+        2000,
+        1150
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "rogue-800.webp",
+      "rogue-1600.webp"
+    ],
+    "poids": {
+      "rogue-800.webp": 39590,
+      "rogue-1600.webp": 99342
+    },
+    "media": "c.media({ nom: 'rogue', alt: \"Chevalet ROGUE noir sur bois\", cadrage: '50% 52%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "rogue-finitions": {
+    "nom": "rogue-finitions",
+    "source": "recu/rogue-2.jpg",
+    "role": "carte-service",
+    "alt": "Chevalets ROGUE dans plusieurs finitions",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "b68b357045174628",
+    "ratio": "16:9",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 13.3,
+      "l": 100,
+      "h": 81
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 142,
+      "top": 0,
+      "width": 1716,
+      "height": 965,
+      "source": [
+        2000,
+        965
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "rogue-finitions-1168.webp"
+    ],
+    "poids": {
+      "rogue-finitions-1168.webp": 96496
+    },
+    "media": "c.media({ nom: 'rogue-finitions', alt: \"Chevalets ROGUE dans plusieurs finitions\", cadrage: '50% 55%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '16 / 9' })"
+  },
+  "famille-chevalets": {
+    "nom": "famille-chevalets",
+    "source": "recu/volute.jpg",
+    "role": "carte-service",
+    "alt": "Chevalets de type Telecaster en plusieurs finitions",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "7d61c8224cc98c2c",
+    "ratio": "4:5",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 55%",
+    "sujet": {
+      "x": 0,
+      "y": 24.9,
+      "l": 100,
+      "h": 67.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.51,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 433,
+      "top": 0,
+      "width": 1214,
+      "height": 1518,
+      "source": [
+        2000,
+        1518
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "famille-chevalets-1168.webp"
+    ],
+    "poids": {
+      "famille-chevalets-1168.webp": 153036
+    },
+    "media": "c.media({ nom: 'famille-chevalets', alt: \"Chevalets de type Telecaster en plusieurs finitions\", cadrage: '50% 55%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "famille-boutons": {
+    "nom": "famille-boutons",
+    "source": "recu/boutons.jpg",
+    "role": "carte-service",
+    "alt": "Boutons FAUVE en laiton montés sur une guitare",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "bd59ecc14f4f3b41",
+    "ratio": "4:5",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 60%",
+    "sujet": {
+      "x": 0,
+      "y": 47.8,
+      "l": 100,
+      "h": 41
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.96,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.35,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 827,
+      "top": 0,
+      "width": 1066,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,1 fois (source de 1066 px après recadrage)"
+    ],
+    "fichiers": [
+      "famille-boutons-1168.webp"
+    ],
+    "poids": {
+      "famille-boutons-1168.webp": 60456
+    },
+    "media": "c.media({ nom: 'famille-boutons', alt: \"Boutons FAUVE en laiton montés sur une guitare\", cadrage: '50% 60%', sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "collection": {
+    "nom": "collection",
+    "source": "recu/chevalets-recadre.jpg",
+    "role": "section-fond",
+    "alt": "Chevalets, mécanique et boutons FAUVE sur ardoise, copeaux de laiton",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "22ec5153dca6e99f",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 50%"
+    },
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 12.5,
+      "y": 17.7,
+      "l": 71.9,
+      "h": 69.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.26,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.15,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 91,
+      "width": 1766,
+      "height": 993,
+      "source": [
+        1766,
+        1175
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,45 fois (source de 1766 px après recadrage)"
+    ],
+    "fichiers": [
+      "collection-640.webp",
+      "collection-1280.webp",
+      "collection-1920.webp",
+      "collection-2560.webp",
+      "collection-mobile-640.webp",
+      "collection-mobile-1080.webp"
+    ],
+    "poids": {
+      "collection-640.webp": 48272,
+      "collection-1280.webp": 174222,
+      "collection-1920.webp": 301758,
+      "collection-2560.webp": 280264,
+      "collection-mobile-640.webp": 109358,
+      "collection-mobile-1080.webp": 232484
+    },
+    "media": "c.media({ nom: 'collection', alt: \"Chevalets, mécanique et boutons FAUVE sur ardoise, copeaux de laiton\", cadrageMobile: '50% 50%', sizes: '100vw' })"
+  },
+  "p-ferox": {
+    "nom": "p-ferox",
+    "source": "recu/ferox.jpg",
+    "role": "produit",
+    "alt": "Chevalet FEROX sur une planche de bois brut",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "5e7c29c4c26f89ad",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 28.1,
+      "y": 21.9,
+      "l": 47.2,
+      "h": 57.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 112,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "p-ferox-800.webp",
+      "p-ferox-1600.webp"
+    ],
+    "poids": {
+      "p-ferox-800.webp": 115796,
+      "p-ferox-1600.webp": 288412
+    },
+    "media": "c.media({ nom: 'p-ferox', alt: \"Chevalet FEROX sur une planche de bois brut\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "p-astral": {
+    "nom": "p-astral",
+    "source": "recu/astral-2.jpg",
+    "role": "produit",
+    "alt": "Chevalet ASTRAL en laiton",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "65e8c08ba6ba8943",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 18,
+      "y": 17.5,
+      "l": 54.7,
+      "h": 71.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.46,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.32,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.3,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 152,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "p-astral-800.webp",
+      "p-astral-1600.webp"
+    ],
+    "poids": {
+      "p-astral-800.webp": 79320,
+      "p-astral-1600.webp": 256216
+    },
+    "media": "c.media({ nom: 'p-astral', alt: \"Chevalet ASTRAL en laiton\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "p-orba": {
+    "nom": "p-orba",
+    "source": "recu/orba-2.jpg",
+    "role": "produit",
+    "alt": "Chevalet ORBA en laiton",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "ff238b34f7eb1a3d",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 11.7,
+      "y": 11.3,
+      "l": 71.2,
+      "h": 78.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.44,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.4,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.34,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.34,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 152,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "p-orba-800.webp",
+      "p-orba-1600.webp"
+    ],
+    "poids": {
+      "p-orba-800.webp": 112912,
+      "p-orba-1600.webp": 301826
+    },
+    "media": "c.media({ nom: 'p-orba', alt: \"Chevalet ORBA en laiton\", cadrage: '50% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "p-volute": {
+    "nom": "p-volute",
+    "source": "recu/volute-2.jpg",
+    "role": "produit",
+    "alt": "Chevalet VOLUTE monté sur une guitare",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "21d4e6380bed87f7",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 24.8,
+      "y": 17,
+      "l": 42.5,
+      "h": 63.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 72,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "p-volute-800.webp",
+      "p-volute-1600.webp"
+    ],
+    "poids": {
+      "p-volute-800.webp": 99846,
+      "p-volute-1600.webp": 237754
+    },
+    "media": "c.media({ nom: 'p-volute', alt: \"Chevalet VOLUTE monté sur une guitare\", cadrage: '50% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "p-aeon-x": {
+    "nom": "p-aeon-x",
+    "source": "recu/aeon-x.jpg",
+    "role": "produit",
+    "alt": "Chevalets AEON-X dans plusieurs finitions",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "3b9cdaf18687dc3b",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 1.7,
+      "y": 19.9,
+      "l": 98.1,
+      "h": 61.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.49,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.45,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.42,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 150,
+      "top": 0,
+      "width": 1501,
+      "height": 1126,
+      "source": [
+        2000,
+        1126
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1501 px après recadrage)"
+    ],
+    "fichiers": [
+      "p-aeon-x-800.webp",
+      "p-aeon-x-1600.webp"
+    ],
+    "poids": {
+      "p-aeon-x-800.webp": 61396,
+      "p-aeon-x-1600.webp": 167774
+    },
+    "media": "c.media({ nom: 'p-aeon-x', alt: \"Chevalets AEON-X dans plusieurs finitions\", cadrage: '50% 52%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "p-cordier": {
+    "nom": "p-cordier",
+    "source": "recu/cordier-aeon-x-2.png",
+    "role": "produit",
+    "alt": "Cordier AEON-X en laiton",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "05d337e0af61d926",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 48%",
+    "sujet": {
+      "x": 32.7,
+      "y": 22.4,
+      "l": 33.8,
+      "h": 51.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.82,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.74,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.7,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.66,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 173,
+      "top": 0,
+      "width": 1775,
+      "height": 1331,
+      "source": [
+        2000,
+        1331
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "p-cordier-800.webp",
+      "p-cordier-1600.webp"
+    ],
+    "poids": {
+      "p-cordier-800.webp": 47896,
+      "p-cordier-1600.webp": 138318
+    },
+    "media": "c.media({ nom: 'p-cordier', alt: \"Cordier AEON-X en laiton\", cadrage: '50% 48%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "p-rogue": {
+    "nom": "p-rogue",
+    "source": "recu/rogue.jpg",
+    "role": "produit",
+    "alt": "Chevalet ROGUE noir",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "cc9b72ae787016c0",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 52%",
+    "sujet": {
+      "x": 13.2,
+      "y": 28.7,
+      "l": 67.3,
+      "h": 58.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.7,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.61,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.55,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.52,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 274,
+      "top": 0,
+      "width": 1533,
+      "height": 1150,
+      "source": [
+        2000,
+        1150
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "p-rogue-800.webp",
+      "p-rogue-1600.webp"
+    ],
+    "poids": {
+      "p-rogue-800.webp": 39590,
+      "p-rogue-1600.webp": 99342
+    },
+    "media": "c.media({ nom: 'p-rogue', alt: \"Chevalet ROGUE noir\", cadrage: '50% 52%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "p-orion-top": {
+    "nom": "p-orion-top",
+    "source": "recu/orion-top-load-3.jpg",
+    "role": "produit",
+    "alt": "Chevalet ORION Top Load monté",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "d6e0d62dd7a95526",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 11.6,
+      "y": 7.1,
+      "l": 76.8,
+      "h": 88.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.14,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 152,
+      "top": 0,
+      "width": 1777,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "p-orion-top-800.webp",
+      "p-orion-top-1600.webp"
+    ],
+    "poids": {
+      "p-orion-top-800.webp": 95374,
+      "p-orion-top-1600.webp": 257636
+    },
+    "media": "c.media({ nom: 'p-orion-top', alt: \"Chevalet ORION Top Load monté\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "p-orion-through": {
+    "nom": "p-orion-through",
+    "source": "recu/orion-through-body-2.png",
+    "role": "produit",
+    "alt": "Chevalet ORION Through Body",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "9eed4930e5e58338",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 34,
+      "y": 29.3,
+      "l": 41,
+      "h": 45.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.69,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.65,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.62,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.54,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 87,
+      "top": 0,
+      "width": 1364,
+      "height": 1023,
+      "source": [
+        1537,
+        1023
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,17 fois (source de 1364 px après recadrage)"
+    ],
+    "fichiers": [
+      "p-orion-through-800.webp",
+      "p-orion-through-1600.webp"
+    ],
+    "poids": {
+      "p-orion-through-800.webp": 98090,
+      "p-orion-through-1600.webp": 255974
+    },
+    "media": "c.media({ nom: 'p-orion-through', alt: \"Chevalet ORION Through Body\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "p-legacy": {
+    "nom": "p-legacy",
+    "source": "recu/legacy-3.jpg",
+    "role": "produit",
+    "alt": "Boutons LEGACY",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "dae45b2b4a3d22c6",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 18,
+      "y": 19.9,
+      "l": 62,
+      "h": 50.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.7,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.69,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.64,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.64,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 128,
+      "top": 0,
+      "width": 1824,
+      "height": 1368,
+      "source": [
+        2000,
+        1368
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "p-legacy-800.webp",
+      "p-legacy-1600.webp"
+    ],
+    "poids": {
+      "p-legacy-800.webp": 46136,
+      "p-legacy-1600.webp": 125720
+    },
+    "media": "c.media({ nom: 'p-legacy', alt: \"Boutons LEGACY\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "p-crown": {
+    "nom": "p-crown",
+    "source": "recu/crown.jpg",
+    "role": "produit",
+    "alt": "Boutons CROWN sur une guitare rouge",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "a95d1ef88851fa04",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "40% 61%",
+    "sujet": {
+      "x": 10.3,
+      "y": 43.9,
+      "l": 57.3,
+      "h": 56
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.63,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.57,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.57,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.46,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 23,
+      "width": 1582,
+      "height": 1187,
+      "source": [
+        1582,
+        1210
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "p-crown-800.webp",
+      "p-crown-1600.webp"
+    ],
+    "poids": {
+      "p-crown-800.webp": 19954,
+      "p-crown-1600.webp": 47770
+    },
+    "media": "c.media({ nom: 'p-crown', alt: \"Boutons CROWN sur une guitare rouge\", cadrage: '40% 61%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "p-classic": {
+    "nom": "p-classic",
+    "source": "recu/classic-2.jpg",
+    "role": "produit",
+    "alt": "Boutons CLASSIC en trois finitions",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e4084c60e7eb15e4",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 26.1,
+      "y": 33.1,
+      "l": 37.6,
+      "h": 37.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.75,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.67,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.64,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.63,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 93,
+      "top": 0,
+      "width": 1615,
+      "height": 1211,
+      "source": [
+        2000,
+        1211
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "p-classic-800.webp",
+      "p-classic-1600.webp"
+    ],
+    "poids": {
+      "p-classic-800.webp": 67320,
+      "p-classic-1600.webp": 212106
+    },
+    "media": "c.media({ nom: 'p-classic', alt: \"Boutons CLASSIC en trois finitions\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "p-sentinel-small": {
+    "nom": "p-sentinel-small",
+    "source": "recu/sentinel-small-2.png",
+    "role": "produit",
+    "alt": "Bouton SENTINEL SMALL",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e47cd6341c585bd1",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 10,
+      "y": 28.4,
+      "l": 46.7,
+      "h": 59.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.58,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.39,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 143,
+      "width": 1271,
+      "height": 953,
+      "source": [
+        1271,
+        1238
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1271 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,26 fois (source de 1271 px après recadrage)"
+    ],
+    "fichiers": [
+      "p-sentinel-small-800.webp",
+      "p-sentinel-small-1600.webp"
+    ],
+    "poids": {
+      "p-sentinel-small-800.webp": 38194,
+      "p-sentinel-small-1600.webp": 90780
+    },
+    "media": "c.media({ nom: 'p-sentinel-small', alt: \"Bouton SENTINEL SMALL\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "p-sentinel-tall": {
+    "nom": "p-sentinel-tall",
+    "source": "recu/sentinel-tall.png",
+    "role": "produit",
+    "alt": "Bouton SENTINEL TALL",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "b4870bfff8ec9b41",
+    "ratio": "4:3",
+    "largeurs": [
+      800,
+      1600
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 14.8,
+      "y": 22.5,
+      "l": 50.9,
+      "h": 69.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.52,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.43,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.28,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 169,
+      "width": 1268,
+      "height": 951,
+      "source": [
+        1268,
+        1240
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1268 px de large"
+    ],
+    "avertissements": [
+      "agrandie 1,26 fois (source de 1268 px après recadrage)"
+    ],
+    "fichiers": [
+      "p-sentinel-tall-800.webp",
+      "p-sentinel-tall-1600.webp"
+    ],
+    "poids": {
+      "p-sentinel-tall-800.webp": 34374,
+      "p-sentinel-tall-1600.webp": 82028
+    },
+    "media": "c.media({ nom: 'p-sentinel-tall', alt: \"Bouton SENTINEL TALL\", sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "details": {
+    "nom": "details",
+    "source": "recu/details-faconnent-caractere.jpg",
+    "role": "carte-service",
+    "alt": "Chevalet de type Tune-o-matic en aluminium sur bois sombre",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "0cf03fa3fd07309e",
+    "ratio": "4:5",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 4.4,
+      "y": 23.3,
+      "l": 92,
+      "h": 48.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.64,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.59,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.39,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 200,
+      "top": 0,
+      "width": 1600,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "details-1168.webp"
+    ],
+    "poids": {
+      "details-1168.webp": 74586
+    },
+    "media": "c.media({ nom: 'details', alt: \"Chevalet de type Tune-o-matic en aluminium sur bois sombre\", sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 5' })"
+  },
+  "astral-cuivre": {
+    "nom": "astral-cuivre",
+    "source": "recu/astral-3.jpg",
+    "role": "carte-service",
+    "alt": "Chevalet ASTRAL monté, pontets et ressorts",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "d91c8bc9d2807c99",
+    "ratio": "4:3",
+    "largeurs": [
+      1168
+    ],
+    "mobile": null,
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 4.4,
+      "y": 15.6,
+      "l": 84.1,
+      "h": 67.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.06,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 140,
+      "top": 0,
+      "width": 1173,
+      "height": 880,
+      "source": [
+        1320,
+        880
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "astral-cuivre-1168.webp"
+    ],
+    "poids": {
+      "astral-cuivre-1168.webp": 144268
+    },
+    "media": "c.media({ nom: 'astral-cuivre', alt: \"Chevalet ASTRAL monté, pontets et ressorts\", sizes: '(max-width: 760px) 100vw, 33vw', ratio: '4 / 3' })"
+  },
+  "equipe": {
+    "nom": "equipe",
+    "source": "recu/decennies-savoir-faire-eternite.jpg",
+    "role": "section-fond",
+    "alt": "L’équipe FAUVE autour d’une guitare au showroom",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "9fe676f37296ec65",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "79% 45%"
+    },
+    "cadrage": "55% 45%",
+    "sujet": {
+      "x": 12.8,
+      "y": 21.4,
+      "l": 47.7,
+      "h": 77.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.6,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.53,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.27,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.12,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "equipe-640.webp",
+      "equipe-1280.webp",
+      "equipe-1920.webp",
+      "equipe-2560.webp",
+      "equipe-mobile-640.webp",
+      "equipe-mobile-1080.webp"
+    ],
+    "poids": {
+      "equipe-640.webp": 31034,
+      "equipe-1280.webp": 94626,
+      "equipe-1920.webp": 172110,
+      "equipe-2560.webp": 234224,
+      "equipe-mobile-640.webp": 31304,
+      "equipe-mobile-1080.webp": 64990
+    },
+    "media": "c.media({ nom: 'equipe', alt: \"L’équipe FAUVE autour d’une guitare au showroom\", cadrage: '55% 45%', cadrageMobile: '79% 45%', sizes: '100vw' })"
+  },
+  "griffe": {
+    "nom": "griffe",
+    "source": "recu/sous-griffe-fauve.jpg",
+    "role": "section-fond",
+    "alt": "Guitare de type Telecaster équipée FAUVE",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e59ea431804fdd58",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 50%"
+    },
+    "cadrage": "50% 50%",
+    "sujet": {
+      "x": 7.1,
+      "y": 6.3,
+      "l": 92.9,
+      "h": 85.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 41,
+      "top": 0,
+      "width": 1598,
+      "height": 899,
+      "source": [
+        2000,
+        899
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "largeurs retirées (source trop petite) : 2560"
+    ],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,2 fois (source de 1598 px après recadrage)"
+    ],
+    "fichiers": [
+      "griffe-640.webp",
+      "griffe-1280.webp",
+      "griffe-1920.webp",
+      "griffe-mobile-640.webp"
+    ],
+    "poids": {
+      "griffe-640.webp": 65232,
+      "griffe-1280.webp": 202006,
+      "griffe-1920.webp": 265948,
+      "griffe-mobile-640.webp": 94644
+    },
+    "media": "c.media({ nom: 'griffe', alt: \"Guitare de type Telecaster équipée FAUVE\", cadrageMobile: '50% 50%', sizes: '100vw' })"
+  },
+  "reglage": {
+    "nom": "reglage",
+    "source": "recu/histoire-jeune-entreprise-experience.jpg",
+    "role": "vignette",
+    "alt": "Réglage d’un chevalet sur une guitare",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "6d4a3cad994fac71",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "50% 32%",
+    "sujet": {
+      "x": 1.8,
+      "y": 9,
+      "l": 83.5,
+      "h": 91
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.17,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.17,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 274,
+      "width": 1334,
+      "height": 1668,
+      "source": [
+        1334,
+        2000
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "floue"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "reglage-640.webp",
+      "reglage-800.webp"
+    ],
+    "poids": {
+      "reglage-640.webp": 19832,
+      "reglage-800.webp": 26262
+    },
+    "media": "c.media({ nom: 'reglage', alt: \"Réglage d’un chevalet sur une guitare\", cadrage: '50% 32%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 5' })"
+  },
+  "showroom": {
+    "nom": "showroom",
+    "source": "recu/showroom-fauve-guitar-parts.jpg",
+    "role": "section-fond",
+    "alt": "Le showroom FAUVE à Gières, meuble de finitions et guitares",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "ad969d9f5951cc63",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 62%"
+    },
+    "cadrage": "48% 55%",
+    "sujet": {
+      "x": 28.5,
+      "y": 22.9,
+      "l": 44.2,
+      "h": 53.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.6,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 208,
+      "width": 2000,
+      "height": 1125,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "showroom-640.webp",
+      "showroom-1280.webp",
+      "showroom-1920.webp",
+      "showroom-2560.webp",
+      "showroom-mobile-640.webp",
+      "showroom-mobile-1080.webp"
+    ],
+    "poids": {
+      "showroom-640.webp": 30636,
+      "showroom-1280.webp": 102864,
+      "showroom-1920.webp": 199780,
+      "showroom-2560.webp": 271244,
+      "showroom-mobile-640.webp": 65426,
+      "showroom-mobile-1080.webp": 126534
+    },
+    "media": "c.media({ nom: 'showroom', alt: \"Le showroom FAUVE à Gières, meuble de finitions et guitares\", cadrage: '48% 55%', cadrageMobile: '50% 62%', sizes: '100vw' })"
+  },
+  "tiroir": {
+    "nom": "tiroir",
+    "source": "recu/contact-fauve-guitar-parts.jpg",
+    "role": "section-fond",
+    "alt": "Tiroir du showroom rempli de chevalets dans toutes les finitions",
+    "grok": false,
+    "mention": null,
+    "beaute": 5,
+    "empreinte": "4f263b2f583fcca0",
+    "ratio": "3:2",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 55%"
+    },
+    "cadrage": "55% 55%",
+    "sujet": {
+      "x": 15.1,
+      "y": 31.4,
+      "l": 58.8,
+      "h": 63.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.13,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.06,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1333,
+      "source": [
+        2000,
+        1333
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,28 fois (source de 2000 px après recadrage)"
+    ],
+    "fichiers": [
+      "tiroir-640.webp",
+      "tiroir-1280.webp",
+      "tiroir-1920.webp",
+      "tiroir-2560.webp",
+      "tiroir-mobile-640.webp",
+      "tiroir-mobile-1080.webp"
+    ],
+    "poids": {
+      "tiroir-640.webp": 37858,
+      "tiroir-1280.webp": 104176,
+      "tiroir-1920.webp": 224218,
+      "tiroir-2560.webp": 237962,
+      "tiroir-mobile-640.webp": 52496,
+      "tiroir-mobile-1080.webp": 122450
+    },
+    "media": "c.media({ nom: 'tiroir', alt: \"Tiroir du showroom rempli de chevalets dans toutes les finitions\", cadrage: '55% 55%', cadrageMobile: '50% 55%', sizes: '100vw' })"
+  },
+  "plan-ferox": {
+    "nom": "plan-ferox",
+    "source": "recu/ferox-3.jpg",
+    "role": "vignette",
+    "alt": "Plan coté du chevalet FEROX",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "1457d0a0e0ae0184",
+    "ratio": "1.42",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "45% 42%",
+    "sujet": {
+      "x": 6.8,
+      "y": 15.4,
+      "l": 88.1,
+      "h": 73.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.55,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.48,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1412,
+      "source": [
+        2000,
+        1412
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "plan-ferox-640.webp",
+      "plan-ferox-800.webp"
+    ],
+    "poids": {
+      "plan-ferox-640.webp": 19194,
+      "plan-ferox-800.webp": 26754
+    },
+    "media": "c.media({ nom: 'plan-ferox', alt: \"Plan coté du chevalet FEROX\", cadrage: '45% 42%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1.42' })"
+  },
+  "plan-astral": {
+    "nom": "plan-astral",
+    "source": "recu/astral-4.png",
+    "role": "vignette",
+    "alt": "Plan coté du chevalet ASTRAL",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "119e68dc6f1b485b",
+    "ratio": "1.5",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "44% 44%",
+    "sujet": {
+      "x": 23.7,
+      "y": 20.5,
+      "l": 59.1,
+      "h": 61.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.51,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.5,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.45,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.43,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1007,
+      "height": 674,
+      "source": [
+        1007,
+        674
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1007 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "plan-astral-640.webp",
+      "plan-astral-800.webp"
+    ],
+    "poids": {
+      "plan-astral-640.webp": 20138,
+      "plan-astral-800.webp": 28090
+    },
+    "media": "c.media({ nom: 'plan-astral', alt: \"Plan coté du chevalet ASTRAL\", cadrage: '44% 44%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1.5' })"
+  },
+  "plan-orba": {
+    "nom": "plan-orba",
+    "source": "recu/orba-3.jpg",
+    "role": "vignette",
+    "alt": "Plan coté du chevalet ORBA",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "8861872244ab7b3b",
+    "ratio": "1.4",
+    "largeurs": [
+      640,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "55% 57%",
+    "sujet": {
+      "x": 24.5,
+      "y": 41.5,
+      "l": 63.5,
+      "h": 46.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.73,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.62,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.45,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.39,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1424,
+      "source": [
+        2000,
+        1424
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "plan-orba-640.webp",
+      "plan-orba-800.webp"
+    ],
+    "poids": {
+      "plan-orba-640.webp": 18162,
+      "plan-orba-800.webp": 24934
+    },
+    "media": "c.media({ nom: 'plan-orba', alt: \"Plan coté du chevalet ORBA\", cadrage: '55% 57%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '1.4' })"
+  },
+  "partenaire-letourneau": {
+    "nom": "partenaire-letourneau",
+    "source": "recu/logo-sombre.jpg",
+    "role": "logo",
+    "alt": "Lutherie Letourneau",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "a8310883cbc0754a",
+    "ratio": null,
+    "largeurs": [
+      240
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "partenaire-letourneau-240.webp"
+    ],
+    "poids": {
+      "partenaire-letourneau-240.webp": 2308
+    },
+    "media": "c.media({ nom: 'partenaire-letourneau', alt: \"Lutherie Letourneau\", sizes: '240px' })"
+  },
+  "partenaire-val-martins": {
+    "nom": "partenaire-val-martins",
+    "source": "recu/partenaires.png",
+    "role": "logo",
+    "alt": "Val Martins",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "a7803f97446c7b0a",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "partenaire-val-martins-240.webp",
+      "partenaire-val-martins-480.webp"
+    ],
+    "poids": {
+      "partenaire-val-martins-240.webp": 2274,
+      "partenaire-val-martins-480.webp": 4154
+    },
+    "media": "c.media({ nom: 'partenaire-val-martins', alt: \"Val Martins\", sizes: '240px' })"
+  },
+  "partenaire-jbro": {
+    "nom": "partenaire-jbro",
+    "source": "recu/partenaires-2.png",
+    "role": "logo",
+    "alt": "J.Bro custom guitars",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "659ca6d38a71f1b0",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "partenaire-jbro-240.webp",
+      "partenaire-jbro-480.webp"
+    ],
+    "poids": {
+      "partenaire-jbro-240.webp": 2768,
+      "partenaire-jbro-480.webp": 5514
+    },
+    "media": "c.media({ nom: 'partenaire-jbro', alt: \"J.Bro custom guitars\", sizes: '240px' })"
+  },
+  "partenaire-muller": {
+    "nom": "partenaire-muller",
+    "source": "recu/partenaires-3.png",
+    "role": "logo",
+    "alt": "Müller guitare",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "3b67d531cf08115e",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "partenaire-muller-240.webp",
+      "partenaire-muller-480.webp"
+    ],
+    "poids": {
+      "partenaire-muller-240.webp": 1846,
+      "partenaire-muller-480.webp": 4894
+    },
+    "media": "c.media({ nom: 'partenaire-muller', alt: \"Müller guitare\", sizes: '240px' })"
+  },
+  "partenaire-mantello": {
+    "nom": "partenaire-mantello",
+    "source": "recu/partenaires-4.png",
+    "role": "logo",
+    "alt": "Lutherie Mantello",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "9eb79b1aae272b0b",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "partenaire-mantello-240.webp",
+      "partenaire-mantello-480.webp"
+    ],
+    "poids": {
+      "partenaire-mantello-240.webp": 3448,
+      "partenaire-mantello-480.webp": 7498
+    },
+    "media": "c.media({ nom: 'partenaire-mantello', alt: \"Lutherie Mantello\", sizes: '240px' })"
+  },
+  "partenaire-altis": {
+    "nom": "partenaire-altis",
+    "source": "recu/partenaires-5.png",
+    "role": "logo",
+    "alt": "Altis",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "2629b1709d958c3f",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "partenaire-altis-240.webp",
+      "partenaire-altis-480.webp"
+    ],
+    "poids": {
+      "partenaire-altis-240.webp": 2834,
+      "partenaire-altis-480.webp": 6232
+    },
+    "media": "c.media({ nom: 'partenaire-altis', alt: \"Altis\", sizes: '240px' })"
+  },
+  "partenaire-boxis": {
+    "nom": "partenaire-boxis",
+    "source": "recu/partenaires-7.png",
+    "role": "logo",
+    "alt": "Boxis Guitars",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "b744434aed68254f",
+    "ratio": null,
+    "largeurs": [
+      240
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "partenaire-boxis-240.webp"
+    ],
+    "poids": {
+      "partenaire-boxis-240.webp": 2168
+    },
+    "media": "c.media({ nom: 'partenaire-boxis', alt: \"Boxis Guitars\", sizes: '240px' })"
+  }
+}

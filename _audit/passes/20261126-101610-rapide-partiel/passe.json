@@ -1,0 +1,18 @@
+{
+ "id": "20261126-101610-rapide-partiel",
+ "date": "2026-11-26T10:19:07.528Z",
+ "niveau": "rapide",
+ "pages": "toutes",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "films",
+  "parcours"
+ ],
+ "version": "1",
+ "echecs": 5,
+ "aRegarder": 6,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "échecs"
+}

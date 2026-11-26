@@ -1,0 +1,11 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "FAUVE guitar parts",
+  "url": "https://fauve-guitar-parts-maquette.vercel.app/",
+  "telephone": "+33482866980",
+  "email": "contact@fauveguitarparts.com",
+  "address": { "@type": "PostalAddress", "streetAddress": "52 rue de la Libération", "postalCode": "38610", "addressLocality": "Gières", "addressCountry": "FR" },
+  "description": "Accastillage pour guitare électrique conçu et fabriqué en France, près de Grenoble : chevalets, mécaniques, boutons et accessoires taillés dans la masse.",
+  "sameAs": ["https://www.facebook.com/people/Fauve-Guitars-Parts/61565967218126/", "https://www.instagram.com/fauve_guitar_parts/"]
+}

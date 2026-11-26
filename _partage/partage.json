@@ -1,0 +1,198 @@
+{
+  "avertissements": [],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "ouverture-orba-1280.webp",
+      "poids": 78747,
+      "sujet": {
+        "x": 697,
+        "y": 184,
+        "l": 409,
+        "h": 384
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 202,
+          "l": 480,
+          "h": 258
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 88,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "atelier",
+      "langue": "fr",
+      "fichier": "assets/partage/atelier-fr.jpg",
+      "gabarit": "droite",
+      "image": "true-axis-1168.webp",
+      "poids": 86329,
+      "sujet": {
+        "x": 600,
+        "y": 67,
+        "l": 600,
+        "h": 475
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "catalogue",
+      "langue": "fr",
+      "fichier": "assets/partage/catalogue-fr.jpg",
+      "gabarit": "droite",
+      "image": "p-aeon-x-1600.webp",
+      "poids": 86720,
+      "sujet": {
+        "x": 600,
+        "y": 125,
+        "l": 600,
+        "h": 389
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "histoire",
+      "langue": "fr",
+      "fichier": "assets/partage/histoire-fr.jpg",
+      "gabarit": "droite",
+      "image": "equipe-1280.webp",
+      "poids": 58004,
+      "sujet": {
+        "x": 676,
+        "y": 135,
+        "l": 451,
+        "h": 488
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 67,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "showroom",
+      "langue": "fr",
+      "fichier": "assets/partage/showroom-fr.jpg",
+      "gabarit": "droite",
+      "image": "showroom-1280.webp",
+      "poids": 75015,
+      "sujet": {
+        "x": 654,
+        "y": 144,
+        "l": 495,
+        "h": 335
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 44,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

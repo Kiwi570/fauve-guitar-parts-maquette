@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La collection FAUVE : chevalets, boutons, mécaniques</title>
+<meta name="description" content="Les chevalets et boutons FAUVE, leurs caractéristiques et leurs compatibilités. Demande de devis pour les professionnels.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://fauve-guitar-parts-maquette.vercel.app/collection">
+<style>:root{--fond:#141311;--texte:#F1EDE6;--voile-fond:#1F1D1A;--ouverture-fond:#141311;--menu-fond:#1A1916}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/polices/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/polices/instrument-serif-italique.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#141311">
+<link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="FAUVE guitar parts">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="La collection FAUVE : chevalets, boutons, mécaniques">
+<meta property="og:description" content="Les chevalets et boutons FAUVE, leurs caractéristiques et leurs compatibilités. Demande de devis pour les professionnels.">
+<meta property="og:url" content="https://fauve-guitar-parts-maquette.vercel.app/collection">
+<meta property="og:image" content="https://fauve-guitar-parts-maquette.vercel.app/assets/partage/catalogue-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chevalets AEON-X dans plusieurs finitions">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"FAUVE guitar parts","url":"https://fauve-guitar-parts-maquette.vercel.app/","telephone":"+33482866980","email":"contact@fauveguitarparts.com","address":{"@type":"PostalAddress","streetAddress":"52 rue de la Libération","postalCode":"38610","addressLocality":"Gières","addressCountry":"FR"},"description":"Accastillage pour guitare électrique conçu et fabriqué en France, près de Grenoble : chevalets, mécaniques, boutons et accessoires taillés dans la masse.","sameAs":["https://www.facebook.com/people/Fauve-Guitars-Parts/61565967218126/","https://www.instagram.com/fauve_guitar_parts/"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="rideau" aria-hidden="true"><div class="voile-contenu"><span class="voile-logo"></span><span data-voile-libelle>Collection</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true">
+  <div class="ouverture-bloc">
+    <svg class="ouverture-svg" viewBox="0 0 400 240" aria-hidden="true">
+      <rect class="ouv-bloc" x="20" y="20" width="360" height="200" rx="6" pathLength="1"/>
+      <path class="ouv-outil" pathLength="1" d="M40 44H360V68H40V92H360V116H40V140H360V164H40V188H360"/>
+      <path class="ouv-cote" pathLength="1" d="M20 232H380M20 226V238M380 226V238"/>
+    </svg>
+    <span class="ouverture-logo" data-ouverture-objet></span>
+  </div>
+  <p class="ouverture-ligne">Accastillage taillé dans la masse</p>
+</div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="FAUVE guitar parts, accueil">
+      <img src="/assets/images/logo-fauve.png" alt="" width="913" height="380">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/atelier" data-libelle="L’atelier">L’atelier</a></li><li><a href="/notre-histoire" data-libelle="Notre histoire">Notre histoire</a></li><li><a href="/collection" data-libelle="Collection" aria-current="page">Collection</a></li><li><a href="/showroom-contact" data-libelle="Showroom et contact">Showroom et contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <button type="button" class="entete-devis" data-devis-ouvrir aria-label="Ma demande de devis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z M15 3v4h4 M9 12h7 M9 16h7"/></svg><span class="entete-devis-texte">Devis</span><span class="entete-devis-compte" data-devis-compte hidden>0</span></button>
+      <a class="bouton" href="/showroom-contact?sujet=devis#contact" data-libelle="Showroom et contact">Demander un devis</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/atelier" class="menu-lien" data-libelle="L’atelier">L’atelier</a></li><li style="--i:2"><a href="/notre-histoire" class="menu-lien" data-libelle="Notre histoire">Notre histoire</a></li><li style="--i:3"><a href="/collection" class="menu-lien" data-libelle="Collection" aria-current="page">Collection</a></li><li style="--i:4"><a href="/showroom-contact" class="menu-lien" data-libelle="Showroom et contact">Showroom et contact</a></li></ul>
+  <p class="menu-actions"><a class="bouton" href="/showroom-contact?sujet=devis#contact" data-libelle="Showroom et contact">Demander un devis</a> <a class="bouton bouton--contour" href="tel:+33482866980">Appeler 04 82 86 69 80</a></p>
+  <p class="menu-horaires">Showroom du lundi au vendredi, 10 h à 18 h, sur rendez-vous</p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="ouv-catalogue" id="debut">
+  <div class="conteneur ouv-catalogue-tete">
+    <div>
+      <p class="surtitre" data-anime="gsap" data-ouv>Collection</p>
+      <h1 class="titre-geant"><span class="ligne-masque"><span class="ouv-ligne" data-anime="gsap">La collection, pièce par pièce</span></span></h1>
+    </div>
+    <div class="ouv-catalogue-cote">
+      <p class="masque-ecran-tres-bas" data-anime="gsap" data-ouv>Chaque pièce est taillée dans la masse et disponible dans plusieurs matières et finitions.</p>
+      <p class="hero-actions" data-anime="gsap" data-ouv><a class="bouton" href="?famille=chevalets#collection" data-action-principale data-sans-transition>Voir les chevalets</a></p>
+      <p class="hero-info" data-info-cle data-anime="gsap" data-ouv>Boutique réservée aux professionnels · sans minimum de commande</p>
+    </div>
+  </div>
+  <div class="ouv-catalogue-bandeau">
+    <figure class="media bandeau-media" data-iris-centre data-fx="parallaxe" style="--cadrage:45% 52%">
+  <picture>
+    <img src="/assets/images/p-aeon-x-1600.webp" srcset="/assets/images/p-aeon-x-800.webp 800w, /assets/images/p-aeon-x-1600.webp 1600w" sizes="100vw" alt="Chevalets AEON-X dans plusieurs finitions" width="1600" height="1200" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+    <ul class="onglets" data-effet="tiroirs">
+      <li data-anime="gsap"><a href="?famille=chevalets#collection" data-sans-transition data-onglet="chevalets"><span class="onglet-nom">Chevalets</span><span class="onglet-n">09</span></a></li><li data-anime="gsap"><a href="?famille=boutons#collection" data-sans-transition data-onglet="boutons"><span class="onglet-nom">Boutons</span><span class="onglet-n">05</span></a></li><li data-anime="gsap"><a href="?famille=mecaniques#collection" data-sans-transition data-onglet="mecaniques"><span class="onglet-nom">Mécaniques</span><span class="onglet-n">—</span></a></li><li data-anime="gsap"><a href="?famille=accessoires#collection" data-sans-transition data-onglet="accessoires"><span class="onglet-nom">Accessoires</span><span class="onglet-n">—</span></a></li>
+    </ul>
+  </div>
+</section>
+<section class="pro conteneur" id="pro" data-anime="cascade">
+  <h2 class="visuellement-cache">Professionnel ou particulier ?</h2>
+  <div class="pro-carte">
+    <svg class="pro-icone" viewBox="0 0 48 48" aria-hidden="true" data-visuel><rect x="6" y="14" width="36" height="26" rx="3"/><path d="M17 14V9h14v5M6 24h36"/></svg>
+    <h3>Luthiers, ateliers, distributeurs</h3>
+    <p>Ajoutez les pièces à votre demande de devis. Avec un compte professionnel, vous accédez aux conditions professionnelles une fois votre activité vérifiée.</p>
+    <p><a href="/showroom-contact?sujet=compte#contact" class="bouton" data-libelle="Showroom et contact">Créer un compte pro</a></p>
+  </div>
+  <div class="pro-carte pro-carte--part">
+    <svg class="pro-icone" viewBox="0 0 48 48" aria-hidden="true" data-visuel><circle cx="24" cy="24" r="16"/><circle cx="24" cy="24" r="5"/><path d="M24 8v6M24 34v6"/></svg>
+    <h3>Guitaristes</h3>
+    <p>Nos pièces se montent chez les luthiers partenaires. Nous vous orientons vers un professionnel proche de chez vous.</p>
+    <p><a href="/showroom-contact?sujet=luthier#contact" class="bouton bouton--contour" data-libelle="Showroom et contact">Être orienté</a></p>
+  </div>
+</section>
+<section class="catalogue clair" id="collection">
+  <div class="conteneur">
+    <div class="catalogue-tete">
+      <h2 class="titre-grand" data-anime="lignes">Toutes les pièces</h2>
+      <p class="catalogue-compte" data-compte aria-live="polite">14 pièces</p>
+    </div>
+    <form class="filtres" data-filtres role="search" data-anime>
+      <fieldset class="filtres-groupe"><legend>Famille</legend>
+        <label class="puce"><input type="radio" name="famille" value="" checked><span>Toutes</span></label>
+        <label class="puce"><input type="radio" name="famille" value="chevalets"><span>Chevalets</span></label><label class="puce"><input type="radio" name="famille" value="boutons"><span>Boutons</span></label><label class="puce puce--vide"><input type="radio" name="famille" value="mecaniques"><span>Mécaniques</span></label><label class="puce puce--vide"><input type="radio" name="famille" value="accessoires"><span>Accessoires</span></label>
+      </fieldset>
+      <fieldset class="filtres-groupe"><legend>Type</legend>
+        <label class="puce"><input type="radio" name="type" value="" checked><span>Tous</span></label>
+        <label class="puce"><input type="radio" name="type" value="telecaster"><span>Type Telecaster®</span></label><label class="puce"><input type="radio" name="type" value="tune-o-matic"><span>Type Tune-o-matic™</span></label><label class="puce"><input type="radio" name="type" value="hardtail"><span>Hardtail</span></label><label class="puce"><input type="radio" name="type" value="offset"><span>Offset, Wraparound</span></label><label class="puce"><input type="radio" name="type" value="potentiometre"><span>Potentiomètre</span></label>
+      </fieldset>
+      <fieldset class="filtres-groupe"><legend>Technologie</legend>
+        <label class="puce"><input type="radio" name="techno" value="" checked><span>Toutes</span></label>
+        <label class="puce"><input type="radio" name="techno" value="true-axis"><span>True Axis™</span></label><label class="puce"><input type="radio" name="techno" value="true-radius"><span>True Radius™</span></label><label class="puce"><input type="radio" name="techno" value="true-load-path"><span>True Load Path™</span></label>
+      </fieldset>
+      <div class="champ filtres-recherche"><label for="recherche">Rechercher un modèle</label><input id="recherche" name="q" type="search" placeholder="FEROX, Telecaster, 9,5…" autocomplete="off"></div>
+    </form>
+    <ul class="produits" data-produits data-anime="cascade">
+      <li class="produit" id="modele-ferox" data-produit="ferox" data-famille="chevalets" data-type="telecaster" data-techno="true-radius" data-cherche="FEROX Type Telecaster® Les fondamentaux du chevalet de type Telecaster®, chaque détail repensé. Guitares de type Telecaster® True Radius™">
+        <a class="produit-lien" href="?modele=ferox" data-fiche="ferox" data-sans-transition>
+          <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-ferox-1600.webp" srcset="/assets/images/p-ferox-800.webp 800w, /assets/images/p-ferox-1600.webp 1600w" sizes="(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 30vw" alt="FEROX" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="produit-type">Type Telecaster®</span>
+          <span class="produit-nom">FEROX</span>
+          <span class="produit-resume">Les fondamentaux du chevalet de type Telecaster®, chaque détail repensé.</span>
+          <span class="produit-technos"><span>True Radius™</span></span>
+        </a>
+        <p class="produit-actions">
+          <a class="lien-fleche" href="?modele=ferox" data-fiche="ferox" data-sans-transition>Voir la fiche<span class="visuellement-cache"> FEROX</span></a>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="ferox" data-devis-nom="FEROX" data-devis-image="p-ferox"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : FEROX</span></button>
+        </p>
+      </li><li class="produit" id="modele-astral" data-produit="astral" data-famille="chevalets" data-type="telecaster" data-techno="true-radius" data-cherche="ASTRAL Type Telecaster® Les lignes emblématiques du chevalet de type Telecaster® à plaque carrée. Guitares de type Telecaster® True Radius™">
+        <a class="produit-lien" href="?modele=astral" data-fiche="astral" data-sans-transition>
+          <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-astral-1600.webp" srcset="/assets/images/p-astral-800.webp 800w, /assets/images/p-astral-1600.webp 1600w" sizes="(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 30vw" alt="ASTRAL" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="produit-type">Type Telecaster®</span>
+          <span class="produit-nom">ASTRAL</span>
+          <span class="produit-resume">Les lignes emblématiques du chevalet de type Telecaster® à plaque carrée.</span>
+          <span class="produit-technos"><span>True Radius™</span></span>
+        </a>
+        <p class="produit-actions">
+          <a class="lien-fleche" href="?modele=astral" data-fiche="astral" data-sans-transition>Voir la fiche<span class="visuellement-cache"> ASTRAL</span></a>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="astral" data-devis-nom="ASTRAL" data-devis-image="p-astral"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : ASTRAL</span></button>
+        </p>
+      </li><li class="produit" id="modele-orba" data-produit="orba" data-famille="chevalets" data-type="telecaster" data-techno="true-radius" data-cherche="ORBA Type Telecaster® L’esprit du type Telecaster®, en lignes plus douces et plus fluides. Guitares de type Telecaster® True Radius™">
+        <a class="produit-lien" href="?modele=orba" data-fiche="orba" data-sans-transition>
+          <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-orba-1600.webp" srcset="/assets/images/p-orba-800.webp 800w, /assets/images/p-orba-1600.webp 1600w" sizes="(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 30vw" alt="ORBA" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="produit-type">Type Telecaster®</span>
+          <span class="produit-nom">ORBA</span>
+          <span class="produit-resume">L’esprit du type Telecaster®, en lignes plus douces et plus fluides.</span>
+          <span class="produit-technos"><span>True Radius™</span></span>
+        </a>
+        <p class="produit-actions">
+          <a class="lien-fleche" href="?modele=orba" data-fiche="orba" data-sans-transition>Voir la fiche<span class="visuellement-cache"> ORBA</span></a>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="orba" data-devis-nom="ORBA" data-devis-image="p-orba"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : ORBA</span></button>
+        </p>
+      </li><li class="produit" id="modele-volute" data-produit="volute" data-famille="chevalets" data-type="telecaster" data-techno="true-radius" data-cherche="VOLUTE Type Telecaster® Le type Telecaster® réinterprété par une architecture volontairement asymétrique. Guitares de type Telecaster® True Radius™">
+        <a class="produit-lien" href="?modele=volute" data-fiche="volute" data-sans-transition>
+          <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-volute-1600.webp" srcset="/assets/images/p-volute-800.webp 800w, /assets/images/p-volute-1600.webp 1600w" sizes="(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 30vw" alt="VOLUTE" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="produit-type">Type Telecaster®</span>
+          <span class="produit-nom">VOLUTE</span>
+          <span class="produit-resume">Le type Telecaster® réinterprété par une architecture volontairement asymétrique.</span>
+          <span class="produit-technos"><span>True Radius™</span></span>
+        </a>
+        <p class="produit-actions">
+          <a class="lien-fleche" href="?modele=volute" data-fiche="volute" data-sans-transition>Voir la fiche<span class="visuellement-cache"> VOLUTE</span></a>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="volute" data-devis-nom="VOLUTE" data-devis-image="p-volute"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : VOLUTE</span></button>
+        </p>
+      </li><li class="produit" id="modele-aeon-x" data-produit="aeon-x" data-famille="chevalets" data-type="tune-o-matic" data-techno="true-axis" data-cherche="AEON-X Type Tune-o-matic™ Le type Tune-o-matic™ repensé : orientation des pontets, maintien, réglages. Guitares équipées d’un chevalet de type Tune-o-matic™ True Axis™">
+        <a class="produit-lien" href="?modele=aeon-x" data-fiche="aeon-x" data-sans-transition>
+          <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-aeon-x-1600.webp" srcset="/assets/images/p-aeon-x-800.webp 800w, /assets/images/p-aeon-x-1600.webp 1600w" sizes="(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 30vw" alt="AEON-X" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="produit-type">Type Tune-o-matic™</span>
+          <span class="produit-nom">AEON-X</span>
+          <span class="produit-resume">Le type Tune-o-matic™ repensé : orientation des pontets, maintien, réglages.</span>
+          <span class="produit-technos"><span>True Axis™</span></span>
+        </a>
+        <p class="produit-actions">
+          <a class="lien-fleche" href="?modele=aeon-x" data-fiche="aeon-x" data-sans-transition>Voir la fiche<span class="visuellement-cache"> AEON-X</span></a>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="aeon-x" data-devis-nom="AEON-X" data-devis-image="p-aeon-x"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : AEON-X</span></button>
+        </p>
+      </li><li class="produit" id="modele-cordier-aeon-x" data-produit="cordier-aeon-x" data-famille="chevalets" data-type="tune-o-matic" data-techno="" data-cherche="CORDIER AEON-X Type Tune-o-matic™ Le stopbar éprouvé, affiné autour du passage des cordes. Chevalet AEON-X (vendu à part)">
+        <a class="produit-lien" href="?modele=cordier-aeon-x" data-fiche="cordier-aeon-x" data-sans-transition>
+          <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-cordier-1600.webp" srcset="/assets/images/p-cordier-800.webp 800w, /assets/images/p-cordier-1600.webp 1600w" sizes="(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 30vw" alt="CORDIER AEON-X" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="produit-type">Type Tune-o-matic™</span>
+          <span class="produit-nom">CORDIER AEON-X</span>
+          <span class="produit-resume">Le stopbar éprouvé, affiné autour du passage des cordes.</span>
+        </a>
+        <p class="produit-actions">
+          <a class="lien-fleche" href="?modele=cordier-aeon-x" data-fiche="cordier-aeon-x" data-sans-transition>Voir la fiche<span class="visuellement-cache"> CORDIER AEON-X</span></a>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="cordier-aeon-x" data-devis-nom="CORDIER AEON-X" data-devis-image="p-cordier"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : CORDIER AEON-X</span></button>
+        </p>
+      </li><li class="produit" id="modele-rogue" data-produit="rogue" data-famille="chevalets" data-type="offset" data-techno="true-load-path true-radius" data-cherche="ROGUE Offset, Wraparound L’Offset à deux ancrages : classique, ou Wraparound avec les boules cachées. Guitares de type Offset True Load Path™ True Radius™">
+        <a class="produit-lien" href="?modele=rogue" data-fiche="rogue" data-sans-transition>
+          <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-rogue-1600.webp" srcset="/assets/images/p-rogue-800.webp 800w, /assets/images/p-rogue-1600.webp 1600w" sizes="(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 30vw" alt="ROGUE" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="produit-type">Offset, Wraparound</span>
+          <span class="produit-nom">ROGUE</span>
+          <span class="produit-resume">L’Offset à deux ancrages : classique, ou Wraparound avec les boules cachées.</span>
+          <span class="produit-technos"><span>True Load Path™</span><span>True Radius™</span></span>
+        </a>
+        <p class="produit-actions">
+          <a class="lien-fleche" href="?modele=rogue" data-fiche="rogue" data-sans-transition>Voir la fiche<span class="visuellement-cache"> ROGUE</span></a>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="rogue" data-devis-nom="ROGUE" data-devis-image="p-rogue"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : ROGUE</span></button>
+        </p>
+      </li><li class="produit" id="modele-orion-top-load" data-produit="orion-top-load" data-famille="chevalets" data-type="hardtail" data-techno="" data-cherche="ORION Top Load Hardtail Un hardtail compact où cordes, pontets et ressorts forment un seul système. Guitares à chevalet fixe (hardtail)">
+        <a class="produit-lien" href="?modele=orion-top-load" data-fiche="orion-top-load" data-sans-transition>
+          <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-orion-top-1600.webp" srcset="/assets/images/p-orion-top-800.webp 800w, /assets/images/p-orion-top-1600.webp 1600w" sizes="(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 30vw" alt="ORION Top Load" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="produit-type">Hardtail</span>
+          <span class="produit-nom">ORION Top Load</span>
+          <span class="produit-resume">Un hardtail compact où cordes, pontets et ressorts forment un seul système.</span>
+        </a>
+        <p class="produit-actions">
+          <a class="lien-fleche" href="?modele=orion-top-load" data-fiche="orion-top-load" data-sans-transition>Voir la fiche<span class="visuellement-cache"> ORION Top Load</span></a>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="orion-top-load" data-devis-nom="ORION Top Load" data-devis-image="p-orion-top"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : ORION Top Load</span></button>
+        </p>
+      </li><li class="produit" id="modele-orion-through-body" data-produit="orion-through-body" data-famille="chevalets" data-type="hardtail" data-techno="" data-cherche="ORION Through Body Hardtail L’ORION en version cordes traversantes. Guitares à chevalet fixe (hardtail), cordes traversantes">
+        <a class="produit-lien" href="?modele=orion-through-body" data-fiche="orion-through-body" data-sans-transition>
+          <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-orion-through-1600.webp" srcset="/assets/images/p-orion-through-800.webp 800w, /assets/images/p-orion-through-1600.webp 1600w" sizes="(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 30vw" alt="ORION Through Body" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="produit-type">Hardtail</span>
+          <span class="produit-nom">ORION Through Body</span>
+          <span class="produit-resume">L’ORION en version cordes traversantes.</span>
+        </a>
+        <p class="produit-actions">
+          <a class="lien-fleche" href="?modele=orion-through-body" data-fiche="orion-through-body" data-sans-transition>Voir la fiche<span class="visuellement-cache"> ORION Through Body</span></a>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="orion-through-body" data-devis-nom="ORION Through Body" data-devis-image="p-orion-through"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : ORION Through Body</span></button>
+        </p>
+      </li><li class="produit" id="modele-sentinel-small" data-produit="sentinel-small" data-famille="boutons" data-type="potentiometre" data-techno="" data-cherche="SENTINEL SMALL Potentiomètre Le profil SENTINEL en hauteur courte. Potentiomètres : à préciser à la demande">
+        <a class="produit-lien" href="?modele=sentinel-small" data-fiche="sentinel-small" data-sans-transition>
+          <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-sentinel-small-1600.webp" srcset="/assets/images/p-sentinel-small-800.webp 800w, /assets/images/p-sentinel-small-1600.webp 1600w" sizes="(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 30vw" alt="SENTINEL SMALL" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="produit-type">Potentiomètre</span>
+          <span class="produit-nom">SENTINEL SMALL</span>
+          <span class="produit-resume">Le profil SENTINEL en hauteur courte.</span>
+        </a>
+        <p class="produit-actions">
+          <a class="lien-fleche" href="?modele=sentinel-small" data-fiche="sentinel-small" data-sans-transition>Voir la fiche<span class="visuellement-cache"> SENTINEL SMALL</span></a>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="sentinel-small" data-devis-nom="SENTINEL SMALL" data-devis-image="p-sentinel-small"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : SENTINEL SMALL</span></button>
+        </p>
+      </li><li class="produit" id="modele-sentinel-tall" data-produit="sentinel-tall" data-famille="boutons" data-type="potentiometre" data-techno="" data-cherche="SENTINEL TALL Potentiomètre Le profil SENTINEL en hauteur haute. Potentiomètres : à préciser à la demande">
+        <a class="produit-lien" href="?modele=sentinel-tall" data-fiche="sentinel-tall" data-sans-transition>
+          <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-sentinel-tall-1600.webp" srcset="/assets/images/p-sentinel-tall-800.webp 800w, /assets/images/p-sentinel-tall-1600.webp 1600w" sizes="(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 30vw" alt="SENTINEL TALL" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="produit-type">Potentiomètre</span>
+          <span class="produit-nom">SENTINEL TALL</span>
+          <span class="produit-resume">Le profil SENTINEL en hauteur haute.</span>
+        </a>
+        <p class="produit-actions">
+          <a class="lien-fleche" href="?modele=sentinel-tall" data-fiche="sentinel-tall" data-sans-transition>Voir la fiche<span class="visuellement-cache"> SENTINEL TALL</span></a>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="sentinel-tall" data-devis-nom="SENTINEL TALL" data-devis-image="p-sentinel-tall"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : SENTINEL TALL</span></button>
+        </p>
+      </li><li class="produit" id="modele-legacy" data-produit="legacy" data-famille="boutons" data-type="potentiometre" data-techno="" data-cherche="LEGACY Potentiomètre Courbes élancées, profil évasé : une prise naturelle et légère. Potentiomètres au standard métrique">
+        <a class="produit-lien" href="?modele=legacy" data-fiche="legacy" data-sans-transition>
+          <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-legacy-1600.webp" srcset="/assets/images/p-legacy-800.webp 800w, /assets/images/p-legacy-1600.webp 1600w" sizes="(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 30vw" alt="LEGACY" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="produit-type">Potentiomètre</span>
+          <span class="produit-nom">LEGACY</span>
+          <span class="produit-resume">Courbes élancées, profil évasé : une prise naturelle et légère.</span>
+        </a>
+        <p class="produit-actions">
+          <a class="lien-fleche" href="?modele=legacy" data-fiche="legacy" data-sans-transition>Voir la fiche<span class="visuellement-cache"> LEGACY</span></a>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="legacy" data-devis-nom="LEGACY" data-devis-image="p-legacy"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : LEGACY</span></button>
+        </p>
+      </li><li class="produit" id="modele-crown" data-produit="crown" data-famille="boutons" data-type="potentiometre" data-techno="" data-cherche="CROWN Potentiomètre Flancs droits striés, accroche franche pour les jeux rapides ou puissants. Potentiomètres au standard US">
+        <a class="produit-lien" href="?modele=crown" data-fiche="crown" data-sans-transition>
+          <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-crown-1600.webp" srcset="/assets/images/p-crown-800.webp 800w, /assets/images/p-crown-1600.webp 1600w" sizes="(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 30vw" alt="CROWN" width="1600" height="1201" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="produit-type">Potentiomètre</span>
+          <span class="produit-nom">CROWN</span>
+          <span class="produit-resume">Flancs droits striés, accroche franche pour les jeux rapides ou puissants.</span>
+        </a>
+        <p class="produit-actions">
+          <a class="lien-fleche" href="?modele=crown" data-fiche="crown" data-sans-transition>Voir la fiche<span class="visuellement-cache"> CROWN</span></a>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="crown" data-devis-nom="CROWN" data-devis-image="p-crown"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : CROWN</span></button>
+        </p>
+      </li><li class="produit" id="modele-classic" data-produit="classic" data-famille="boutons" data-type="potentiometre" data-techno="" data-cherche="CLASSIC Potentiomètre Le bouton classique, en version FAUVE. Potentiomètres : à préciser à la demande">
+        <a class="produit-lien" href="?modele=classic" data-fiche="classic" data-sans-transition>
+          <figure class="media produit-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-classic-1600.webp" srcset="/assets/images/p-classic-800.webp 800w, /assets/images/p-classic-1600.webp 1600w" sizes="(max-width: 760px) 90vw, (max-width: 1100px) 45vw, 30vw" alt="CLASSIC" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+          <span class="produit-type">Potentiomètre</span>
+          <span class="produit-nom">CLASSIC</span>
+          <span class="produit-resume">Le bouton classique, en version FAUVE.</span>
+        </a>
+        <p class="produit-actions">
+          <a class="lien-fleche" href="?modele=classic" data-fiche="classic" data-sans-transition>Voir la fiche<span class="visuellement-cache"> CLASSIC</span></a>
+          <button type="button" class="bouton bouton--petit" data-devis-ajouter="classic" data-devis-nom="CLASSIC" data-devis-image="p-classic"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span><span class="visuellement-cache"> : CLASSIC</span></button>
+        </p>
+      </li>
+    </ul>
+    <p class="produits-aucun" data-aucun hidden>Aucune pièce ne correspond. Essayez un autre filtre, ou écrivez-nous. <button type="button" class="lien-fleche" data-effacer>Effacer les filtres</button></p>
+    <div class="autres" id="mecaniques" data-autres>
+      <figure class="media autres-media" data-anime="rideau" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/famille-mecaniques-1168.webp" srcset="/assets/images/famille-mecaniques-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 32vw" alt="Mécanique FAUVE en laiton" width="1168" height="1460" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <div>
+        <h3 class="titre-moyen" data-anime="lignes">Mécaniques et accessoires</h3>
+        <p data-anime>Les mécaniques et accessoires complètent chevalets et boutons pour un accastillage entièrement FAUVE. Dites-nous votre instrument : nous vous présentons les pièces adaptées.</p>
+        <p data-anime><a href="/showroom-contact?sujet=devis#contact" class="bouton" data-libelle="Showroom et contact">Équiper toute ma guitare</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="fiches conteneur" id="fiches" data-fiches>
+  <article class="fiche" id="fiche-ferox" data-fiche-contenu="ferox" aria-labelledby="fiche-titre-ferox">
+    <figure class="media fiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-ferox-1600.webp" srcset="/assets/images/p-ferox-800.webp 800w, /assets/images/p-ferox-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="FEROX" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="fiche-texte">
+      <p class="surtitre">Type Telecaster®</p>
+      <h2 class="titre-moyen" id="fiche-titre-ferox">FEROX</h2>
+      <p class="fiche-resume">Les fondamentaux du chevalet de type Telecaster®, chaque détail repensé.</p>
+      <h3>Caractéristiques</h3>
+      <ul class="fiche-points"><li>Cordes traversantes</li><li>3 pontets compensés True Radius™, pré-radiussés à 9,5″, appairés E/A, D/G, B/E</li><li>Rampes de guidage, arêtes adoucies pour le palm mute</li><li>Repères de montage discrets</li><li>Taillé dans la masse</li></ul>
+      <h3>Compatibilité</h3>
+      <p>Guitares de type Telecaster®</p>
+      <h3>À choisir avec nous</h3>
+      <p class="fiche-doux">Matière et finition de la plaque et des pontets, inserts ou gravure selon le modèle. Les finitions se patinent avec le temps : aucune n’est jamais exactement la même.</p>
+      <p class="fiche-doux">Version gaucher bientôt disponible.</p>
+      <div><a class="plan-lien" href="/assets/images/plan-ferox-800.webp" data-visionneuse aria-label="Plan coté FEROX"><figure class="media plan-mini" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/plan-ferox-800.webp" srcset="/assets/images/plan-ferox-640.webp 640w, /assets/images/plan-ferox-800.webp 800w" sizes="160px" alt="Plan coté FEROX" width="800" height="565" loading="lazy" decoding="async">
+  </picture>
+</figure><span>Plan coté</span></a></div>
+      <p class="fiche-actions"><button type="button" class="bouton" data-devis-ajouter="ferox" data-devis-nom="FEROX" data-devis-image="p-ferox"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span></button></p>
+      <p class="fiche-mention">Photo non contractuelle : l’aspect varie selon la matière et la finition.</p>
+    </div>
+  </article><article class="fiche" id="fiche-astral" data-fiche-contenu="astral" aria-labelledby="fiche-titre-astral">
+    <figure class="media fiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-astral-1600.webp" srcset="/assets/images/p-astral-800.webp 800w, /assets/images/p-astral-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="ASTRAL" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="fiche-texte">
+      <p class="surtitre">Type Telecaster®</p>
+      <h2 class="titre-moyen" id="fiche-titre-astral">ASTRAL</h2>
+      <p class="fiche-resume">Les lignes emblématiques du chevalet de type Telecaster® à plaque carrée.</p>
+      <h3>Caractéristiques</h3>
+      <ul class="fiche-points"><li>Cordes traversantes</li><li>3 pontets compensés True Radius™, pré-radiussés à 9,5″</li><li>Rampes qui limitent les contraintes sur les cordes</li><li>Repères de montage, surfaces de contact usinées</li><li>Taillé dans la masse</li></ul>
+      <h3>Compatibilité</h3>
+      <p>Guitares de type Telecaster®</p>
+      <h3>À choisir avec nous</h3>
+      <p class="fiche-doux">Matière et finition de la plaque et des pontets, inserts ou gravure selon le modèle. Les finitions se patinent avec le temps : aucune n’est jamais exactement la même.</p>
+      <p class="fiche-doux">Version gaucher bientôt disponible.</p>
+      <div><a class="plan-lien" href="/assets/images/plan-astral-800.webp" data-visionneuse aria-label="Plan coté ASTRAL"><figure class="media plan-mini" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/plan-astral-800.webp" srcset="/assets/images/plan-astral-640.webp 640w, /assets/images/plan-astral-800.webp 800w" sizes="160px" alt="Plan coté ASTRAL" width="800" height="535" loading="lazy" decoding="async">
+  </picture>
+</figure><span>Plan coté</span></a></div>
+      <p class="fiche-actions"><button type="button" class="bouton" data-devis-ajouter="astral" data-devis-nom="ASTRAL" data-devis-image="p-astral"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span></button></p>
+      <p class="fiche-mention">Photo non contractuelle : l’aspect varie selon la matière et la finition.</p>
+    </div>
+  </article><article class="fiche" id="fiche-orba" data-fiche-contenu="orba" aria-labelledby="fiche-titre-orba">
+    <figure class="media fiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-orba-1600.webp" srcset="/assets/images/p-orba-800.webp 800w, /assets/images/p-orba-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="ORBA" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="fiche-texte">
+      <p class="surtitre">Type Telecaster®</p>
+      <h2 class="titre-moyen" id="fiche-titre-orba">ORBA</h2>
+      <p class="fiche-resume">L’esprit du type Telecaster®, en lignes plus douces et plus fluides.</p>
+      <h3>Caractéristiques</h3>
+      <ul class="fiche-points"><li>Cordes traversantes</li><li>3 pontets compensés True Radius™, pré-radiussés à 9,5″</li><li>Rayons généreux, transitions naturelles</li><li>Arêtes adoucies pour le palm mute</li><li>Taillé dans la masse</li></ul>
+      <h3>Compatibilité</h3>
+      <p>Guitares de type Telecaster®</p>
+      <h3>À choisir avec nous</h3>
+      <p class="fiche-doux">Matière et finition de la plaque et des pontets, inserts ou gravure selon le modèle. Les finitions se patinent avec le temps : aucune n’est jamais exactement la même.</p>
+      <p class="fiche-doux">Version gaucher bientôt disponible.</p>
+      <div><a class="plan-lien" href="/assets/images/plan-orba-800.webp" data-visionneuse aria-label="Plan coté ORBA"><figure class="media plan-mini" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/plan-orba-800.webp" srcset="/assets/images/plan-orba-640.webp 640w, /assets/images/plan-orba-800.webp 800w" sizes="160px" alt="Plan coté ORBA" width="800" height="570" loading="lazy" decoding="async">
+  </picture>
+</figure><span>Plan coté</span></a></div>
+      <p class="fiche-actions"><button type="button" class="bouton" data-devis-ajouter="orba" data-devis-nom="ORBA" data-devis-image="p-orba"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span></button></p>
+      <p class="fiche-mention">Photo non contractuelle : l’aspect varie selon la matière et la finition.</p>
+    </div>
+  </article><article class="fiche" id="fiche-volute" data-fiche-contenu="volute" aria-labelledby="fiche-titre-volute">
+    <figure class="media fiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-volute-1600.webp" srcset="/assets/images/p-volute-800.webp 800w, /assets/images/p-volute-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="VOLUTE" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="fiche-texte">
+      <p class="surtitre">Type Telecaster®</p>
+      <h2 class="titre-moyen" id="fiche-titre-volute">VOLUTE</h2>
+      <p class="fiche-resume">Le type Telecaster® réinterprété par une architecture volontairement asymétrique.</p>
+      <h3>Caractéristiques</h3>
+      <ul class="fiche-points"><li>Versions Top Load et Through Body</li><li>3 pontets compensés True Radius™, pré-radiussés à 9,5″</li><li>Rainures de guidage des pontets usinées dans le corps</li><li>Rampes de ressorts intégrées</li><li>Taillé dans la masse</li></ul>
+      <h3>Compatibilité</h3>
+      <p>Guitares de type Telecaster®</p>
+      <h3>À choisir avec nous</h3>
+      <p class="fiche-doux">Matière et finition de la plaque et des pontets, inserts ou gravure selon le modèle. Les finitions se patinent avec le temps : aucune n’est jamais exactement la même.</p>
+      <p class="fiche-doux">Version gaucher bientôt disponible.</p>
+      <p class="fiche-actions"><button type="button" class="bouton" data-devis-ajouter="volute" data-devis-nom="VOLUTE" data-devis-image="p-volute"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span></button></p>
+      <p class="fiche-mention">Photo non contractuelle : l’aspect varie selon la matière et la finition.</p>
+    </div>
+  </article><article class="fiche" id="fiche-aeon-x" data-fiche-contenu="aeon-x" aria-labelledby="fiche-titre-aeon-x">
+    <figure class="media fiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-aeon-x-1600.webp" srcset="/assets/images/p-aeon-x-800.webp 800w, /assets/images/p-aeon-x-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="AEON-X" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="fiche-texte">
+      <p class="surtitre">Type Tune-o-matic™</p>
+      <h2 class="titre-moyen" id="fiche-titre-aeon-x">AEON-X</h2>
+      <p class="fiche-resume">Le type Tune-o-matic™ repensé : orientation des pontets, maintien, réglages.</p>
+      <h3>Caractéristiques</h3>
+      <ul class="fiche-points"><li>True Axis Technology™</li><li>Pontets compensés appairés E-A-D-G-B-E, pré-radiussés à 12″</li><li>Vis d’intonation FAUVE, vis de blocage latérales</li><li>Réglage axial et angulaire par lumières oblongues</li><li>Livré avec douilles et colonnes de fixation ; cordier vendu à part</li></ul>
+      <h3>Compatibilité</h3>
+      <p>Guitares équipées d’un chevalet de type Tune-o-matic™</p>
+      <h3>À choisir avec nous</h3>
+      <p class="fiche-doux">Matière et finition de la plaque et des pontets, inserts ou gravure selon le modèle. Les finitions se patinent avec le temps : aucune n’est jamais exactement la même.</p>
+      <p class="fiche-doux">Version gaucher bientôt disponible.</p>
+      <p class="fiche-actions"><button type="button" class="bouton" data-devis-ajouter="aeon-x" data-devis-nom="AEON-X" data-devis-image="p-aeon-x"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span></button></p>
+      <p class="fiche-mention">Photo non contractuelle : l’aspect varie selon la matière et la finition.</p>
+    </div>
+  </article><article class="fiche" id="fiche-cordier-aeon-x" data-fiche-contenu="cordier-aeon-x" aria-labelledby="fiche-titre-cordier-aeon-x">
+    <figure class="media fiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-cordier-1600.webp" srcset="/assets/images/p-cordier-800.webp 800w, /assets/images/p-cordier-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="CORDIER AEON-X" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="fiche-texte">
+      <p class="surtitre">Type Tune-o-matic™</p>
+      <h2 class="titre-moyen" id="fiche-titre-cordier-aeon-x">CORDIER AEON-X</h2>
+      <p class="fiche-resume">Le stopbar éprouvé, affiné autour du passage des cordes.</p>
+      <h3>Caractéristiques</h3>
+      <ul class="fiche-points"><li>Six logements de boules usinés dans le corps</li><li>Passages de cordes arrondis</li><li>Deux vis de blocage latérales, même cordes retirées</li><li>Livré avec douilles et colonnes de fixation</li><li>Taillé dans la masse</li></ul>
+      <h3>Compatibilité</h3>
+      <p>Chevalet AEON-X (vendu à part)</p>
+      <h3>À choisir avec nous</h3>
+      <p class="fiche-doux">Matière et finition de la plaque et des pontets, inserts ou gravure selon le modèle. Les finitions se patinent avec le temps : aucune n’est jamais exactement la même.</p>
+      <p class="fiche-doux">Version gaucher bientôt disponible.</p>
+      <p class="fiche-actions"><button type="button" class="bouton" data-devis-ajouter="cordier-aeon-x" data-devis-nom="CORDIER AEON-X" data-devis-image="p-cordier"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span></button></p>
+      <p class="fiche-mention">Photo non contractuelle : l’aspect varie selon la matière et la finition.</p>
+    </div>
+  </article><article class="fiche" id="fiche-rogue" data-fiche-contenu="rogue" aria-labelledby="fiche-titre-rogue">
+    <figure class="media fiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-rogue-1600.webp" srcset="/assets/images/p-rogue-800.webp 800w, /assets/images/p-rogue-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="ROGUE" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="fiche-texte">
+      <p class="surtitre">Offset, Wraparound</p>
+      <h2 class="titre-moyen" id="fiche-titre-rogue">ROGUE</h2>
+      <p class="fiche-resume">L’Offset à deux ancrages : classique, ou Wraparound avec les boules cachées.</p>
+      <h3>Caractéristiques</h3>
+      <ul class="fiche-points"><li>Entraxe de type Jazzmaster™</li><li>True Load Path Technology™ en Wraparound</li><li>3 pontets True Radius™, pré-radiussés à 9,5″</li><li>Logements de ressorts usinés dans chaque pontet</li><li>Livré avec douilles et colonnes de fixation</li></ul>
+      <h3>Compatibilité</h3>
+      <p>Guitares de type Offset</p>
+      <h3>À choisir avec nous</h3>
+      <p class="fiche-doux">Matière et finition de la plaque et des pontets, inserts ou gravure selon le modèle. Les finitions se patinent avec le temps : aucune n’est jamais exactement la même.</p>
+      <p class="fiche-doux">Version gaucher bientôt disponible.</p>
+      <p class="fiche-actions"><button type="button" class="bouton" data-devis-ajouter="rogue" data-devis-nom="ROGUE" data-devis-image="p-rogue"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span></button></p>
+      <p class="fiche-mention">Photo non contractuelle : l’aspect varie selon la matière et la finition.</p>
+    </div>
+  </article><article class="fiche" id="fiche-orion-top-load" data-fiche-contenu="orion-top-load" aria-labelledby="fiche-titre-orion-top-load">
+    <figure class="media fiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-orion-top-1600.webp" srcset="/assets/images/p-orion-top-800.webp 800w, /assets/images/p-orion-top-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="ORION Top Load" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="fiche-texte">
+      <p class="surtitre">Hardtail</p>
+      <h2 class="titre-moyen" id="fiche-titre-orion-top-load">ORION Top Load</h2>
+      <p class="fiche-resume">Un hardtail compact où cordes, pontets et ressorts forment un seul système.</p>
+      <h3>Caractéristiques</h3>
+      <ul class="fiche-points"><li>6 pontets indépendants, hauteur et intonation</li><li>Boules logées dans des lamages usinés</li><li>Précharge des ressorts constante</li><li>Pontets guidés par rainures</li><li>Taillé dans la masse</li></ul>
+      <h3>Compatibilité</h3>
+      <p>Guitares à chevalet fixe (hardtail)</p>
+      <h3>À choisir avec nous</h3>
+      <p class="fiche-doux">Matière et finition de la plaque et des pontets, inserts ou gravure selon le modèle. Les finitions se patinent avec le temps : aucune n’est jamais exactement la même.</p>
+      <p class="fiche-doux">Version gaucher bientôt disponible.</p>
+      <p class="fiche-actions"><button type="button" class="bouton" data-devis-ajouter="orion-top-load" data-devis-nom="ORION Top Load" data-devis-image="p-orion-top"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span></button></p>
+      <p class="fiche-mention">Photo non contractuelle : l’aspect varie selon la matière et la finition.</p>
+    </div>
+  </article><article class="fiche" id="fiche-orion-through-body" data-fiche-contenu="orion-through-body" aria-labelledby="fiche-titre-orion-through-body">
+    <figure class="media fiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-orion-through-1600.webp" srcset="/assets/images/p-orion-through-800.webp 800w, /assets/images/p-orion-through-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="ORION Through Body" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="fiche-texte">
+      <p class="surtitre">Hardtail</p>
+      <h2 class="titre-moyen" id="fiche-titre-orion-through-body">ORION Through Body</h2>
+      <p class="fiche-resume">L’ORION en version cordes traversantes.</p>
+      <h3>Caractéristiques</h3>
+      <ul class="fiche-points"><li>Cordes traversantes</li><li>6 pontets indépendants</li><li>Logements de ressorts à profondeur réglée par position</li><li>Taillé dans la masse</li></ul>
+      <h3>Compatibilité</h3>
+      <p>Guitares à chevalet fixe (hardtail), cordes traversantes</p>
+      <h3>À choisir avec nous</h3>
+      <p class="fiche-doux">Matière et finition de la plaque et des pontets, inserts ou gravure selon le modèle. Les finitions se patinent avec le temps : aucune n’est jamais exactement la même.</p>
+      <p class="fiche-doux">Version gaucher bientôt disponible.</p>
+      <p class="fiche-actions"><button type="button" class="bouton" data-devis-ajouter="orion-through-body" data-devis-nom="ORION Through Body" data-devis-image="p-orion-through"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span></button></p>
+      <p class="fiche-mention">Photo non contractuelle : l’aspect varie selon la matière et la finition.</p>
+    </div>
+  </article><article class="fiche" id="fiche-sentinel-small" data-fiche-contenu="sentinel-small" aria-labelledby="fiche-titre-sentinel-small">
+    <figure class="media fiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-sentinel-small-1600.webp" srcset="/assets/images/p-sentinel-small-800.webp 800w, /assets/images/p-sentinel-small-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="SENTINEL SMALL" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="fiche-texte">
+      <p class="surtitre">Potentiomètre</p>
+      <h2 class="titre-moyen" id="fiche-titre-sentinel-small">SENTINEL SMALL</h2>
+      <p class="fiche-resume">Le profil SENTINEL en hauteur courte.</p>
+      <h3>Caractéristiques</h3>
+      <ul class="fiche-points"><li>Architecture modulaire : corps et cœur indépendants</li><li>Vis invisible</li><li>Gravure personnalisée sur demande</li></ul>
+      <h3>Compatibilité</h3>
+      <p>Potentiomètres : à préciser à la demande</p>
+      <h3>À choisir avec nous</h3>
+      <p class="fiche-doux">Matière et finition de la plaque et des pontets, inserts ou gravure selon le modèle. Les finitions se patinent avec le temps : aucune n’est jamais exactement la même.</p>
+      <p class="fiche-actions"><button type="button" class="bouton" data-devis-ajouter="sentinel-small" data-devis-nom="SENTINEL SMALL" data-devis-image="p-sentinel-small"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span></button></p>
+      <p class="fiche-mention">Photo non contractuelle : l’aspect varie selon la matière et la finition.</p>
+    </div>
+  </article><article class="fiche" id="fiche-sentinel-tall" data-fiche-contenu="sentinel-tall" aria-labelledby="fiche-titre-sentinel-tall">
+    <figure class="media fiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-sentinel-tall-1600.webp" srcset="/assets/images/p-sentinel-tall-800.webp 800w, /assets/images/p-sentinel-tall-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="SENTINEL TALL" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="fiche-texte">
+      <p class="surtitre">Potentiomètre</p>
+      <h2 class="titre-moyen" id="fiche-titre-sentinel-tall">SENTINEL TALL</h2>
+      <p class="fiche-resume">Le profil SENTINEL en hauteur haute.</p>
+      <h3>Caractéristiques</h3>
+      <ul class="fiche-points"><li>Architecture modulaire : corps et cœur indépendants</li><li>Vis invisible</li><li>Gravure personnalisée sur demande</li></ul>
+      <h3>Compatibilité</h3>
+      <p>Potentiomètres : à préciser à la demande</p>
+      <h3>À choisir avec nous</h3>
+      <p class="fiche-doux">Matière et finition de la plaque et des pontets, inserts ou gravure selon le modèle. Les finitions se patinent avec le temps : aucune n’est jamais exactement la même.</p>
+      <p class="fiche-actions"><button type="button" class="bouton" data-devis-ajouter="sentinel-tall" data-devis-nom="SENTINEL TALL" data-devis-image="p-sentinel-tall"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span></button></p>
+      <p class="fiche-mention">Photo non contractuelle : l’aspect varie selon la matière et la finition.</p>
+    </div>
+  </article><article class="fiche" id="fiche-legacy" data-fiche-contenu="legacy" aria-labelledby="fiche-titre-legacy">
+    <figure class="media fiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-legacy-1600.webp" srcset="/assets/images/p-legacy-800.webp 800w, /assets/images/p-legacy-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="LEGACY" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="fiche-texte">
+      <p class="surtitre">Potentiomètre</p>
+      <h2 class="titre-moyen" id="fiche-titre-legacy">LEGACY</h2>
+      <p class="fiche-resume">Courbes élancées, profil évasé : une prise naturelle et légère.</p>
+      <h3>Caractéristiques</h3>
+      <ul class="fiche-points"><li>Architecture modulaire : corps et cœur indépendants</li><li>Vis invisible</li><li>Gravure personnalisée sur demande</li></ul>
+      <h3>Compatibilité</h3>
+      <p>Potentiomètres au standard métrique</p>
+      <h3>À choisir avec nous</h3>
+      <p class="fiche-doux">Matière et finition de la plaque et des pontets, inserts ou gravure selon le modèle. Les finitions se patinent avec le temps : aucune n’est jamais exactement la même.</p>
+      <p class="fiche-actions"><button type="button" class="bouton" data-devis-ajouter="legacy" data-devis-nom="LEGACY" data-devis-image="p-legacy"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span></button></p>
+      <p class="fiche-mention">Photo non contractuelle : l’aspect varie selon la matière et la finition.</p>
+    </div>
+  </article><article class="fiche" id="fiche-crown" data-fiche-contenu="crown" aria-labelledby="fiche-titre-crown">
+    <figure class="media fiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-crown-1600.webp" srcset="/assets/images/p-crown-800.webp 800w, /assets/images/p-crown-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="CROWN" width="1600" height="1201" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="fiche-texte">
+      <p class="surtitre">Potentiomètre</p>
+      <h2 class="titre-moyen" id="fiche-titre-crown">CROWN</h2>
+      <p class="fiche-resume">Flancs droits striés, accroche franche pour les jeux rapides ou puissants.</p>
+      <h3>Caractéristiques</h3>
+      <ul class="fiche-points"><li>Architecture modulaire : corps et cœur indépendants</li><li>Vis invisible</li><li>Gravure personnalisée sur demande</li></ul>
+      <h3>Compatibilité</h3>
+      <p>Potentiomètres au standard US</p>
+      <h3>À choisir avec nous</h3>
+      <p class="fiche-doux">Matière et finition de la plaque et des pontets, inserts ou gravure selon le modèle. Les finitions se patinent avec le temps : aucune n’est jamais exactement la même.</p>
+      <p class="fiche-actions"><button type="button" class="bouton" data-devis-ajouter="crown" data-devis-nom="CROWN" data-devis-image="p-crown"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span></button></p>
+      <p class="fiche-mention">Photo non contractuelle : l’aspect varie selon la matière et la finition.</p>
+    </div>
+  </article><article class="fiche" id="fiche-classic" data-fiche-contenu="classic" aria-labelledby="fiche-titre-classic">
+    <figure class="media fiche-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/p-classic-1600.webp" srcset="/assets/images/p-classic-800.webp 800w, /assets/images/p-classic-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 46vw" alt="CLASSIC" width="1600" height="1200" loading="lazy" decoding="async">
+  </picture>
+</figure>
+    <div class="fiche-texte">
+      <p class="surtitre">Potentiomètre</p>
+      <h2 class="titre-moyen" id="fiche-titre-classic">CLASSIC</h2>
+      <p class="fiche-resume">Le bouton classique, en version FAUVE.</p>
+      <h3>Caractéristiques</h3>
+      <ul class="fiche-points"><li>Architecture modulaire : corps et cœur indépendants</li><li>Vis invisible</li><li>Gravure personnalisée sur demande</li></ul>
+      <h3>Compatibilité</h3>
+      <p>Potentiomètres : à préciser à la demande</p>
+      <h3>À choisir avec nous</h3>
+      <p class="fiche-doux">Matière et finition de la plaque et des pontets, inserts ou gravure selon le modèle. Les finitions se patinent avec le temps : aucune n’est jamais exactement la même.</p>
+      <p class="fiche-actions"><button type="button" class="bouton" data-devis-ajouter="classic" data-devis-nom="CLASSIC" data-devis-image="p-classic"><span class="ajout-texte">Ajouter au devis</span><span class="ajout-fait">Ajouté au devis</span></button></p>
+      <p class="fiche-mention">Photo non contractuelle : l’aspect varie selon la matière et la finition.</p>
+    </div>
+  </article>
+</section>
+<div class="fenetre-fiche" data-fenetre-fiche data-recouvrement hidden>
+  <div class="fenetre-fond" data-fiche-fermer></div>
+  <div class="fenetre-panneau" role="dialog" aria-modal="true" aria-label="Caractéristiques" tabindex="-1">
+    <div class="fenetre-barre">
+      <button type="button" class="rond" data-fiche-prec aria-label="Pièce précédente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" class="rond" data-fiche-suiv aria-label="Pièce suivante"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      <button type="button" class="rond" data-fiche-fermer aria-label="Fermer la fiche"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <div class="fenetre-contenu" data-fiche-place></div>
+  </div>
+</div>
+<section class="faq conteneur" id="faq">
+  <div class="faq-tete">
+    <h2 class="titre-grand" data-anime="lignes">Questions des professionnels</h2>
+    <figure class="media faq-media" data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/pontets-cordes-1168.webp" srcset="/assets/images/pontets-cordes-1168.webp 1168w" sizes="(max-width: 760px) 100vw, 34vw" alt="Pontets compensés en laiton, gros plan" width="1168" height="876" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  </div>
+  <div class="faq-liste" data-anime="cascade">
+    <details class="faq-item"><summary>Je suis un particulier, comment me procurer des pièces FAUVE ?</summary><p>La boutique en ligne est réservée aux professionnels. Vous pouvez passer par l’un de nos luthiers partenaires, ou nous écrire : nous vous orientons vers un professionnel proche de chez vous.</p></details><details class="faq-item"><summary>Comment obtenir un compte professionnel ?</summary><p>Créez votre compte sur le site. Une fois votre activité professionnelle vérifiée, le compte donne accès aux conditions professionnelles.</p></details><details class="faq-item"><summary>Y a-t-il un minimum de commande pour les professionnels ?</summary><p>Non. Vous pouvez commander une seule pièce comme un accastillage complet.</p></details><details class="faq-item"><summary>Comment savoir si un chevalet est compatible avec ma guitare ?</summary><p>Les dimensions et caractéristiques techniques sont sur chaque fiche. En cas de doute, envoyez-nous les informations ou le plan de votre instrument : nous vérifions la compatibilité.</p></details><details class="faq-item"><summary>Puis-je remplacer mon accastillage par du FAUVE sans modifier ma guitare ?</summary><p>Nos pièces reprennent les cotes standard pour faciliter le remplacement, et chaque fiche a ses plans cotés. La compatibilité peut varier selon la marque et le modèle : vérifions-la ensemble.</p></details><details class="faq-item"><summary>Pouvez-vous réaliser une pièce sur mesure ?</summary><p>Nous étudions les projets spécifiques selon leur faisabilité technique. Écrivez-nous avec vos besoins, vos cotes ou votre plan.</p></details><details class="faq-item"><summary>Puis-je commander une finition vue sur vos réseaux sociaux ?</summary><p>Certaines finitions spéciales ou combinaisons sont possibles sur demande. Contactez-nous avant de commander.</p></details><details class="faq-item"><summary>Quelle matière choisir ?</summary><p>Aucune n’est meilleure dans l’absolu. Le choix dépend du poids, de la rigidité, de la résistance, du toucher, de l’aspect, de la fonction de la pièce et de vos préférences.</p></details><details class="faq-item"><summary>Vos finitions évoluent-elles avec le temps ?</summary><p>Oui. La manipulation, les frottements, la transpiration et le vieillissement font évoluer l’aspect d’une finition, surtout brute ou vieillie. C’est le caractère de chaque pièce.</p></details><details class="faq-item"><summary>Pouvez-vous m’aider à équiper toute ma guitare en FAUVE ?</summary><p>Oui : chevalet, mécaniques, boutons et accessoires. Envoyez-nous les caractéristiques de l’instrument, des photos et vos envies de finition.</p></details>
+  </div>
+</section>
+<section class="fin fin--court" id="fin">
+  <figure class="media fin-media" data-fx="parallaxe" style="--cadrage:50% 50%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/collection-mobile-640.webp 640w, /assets/images/collection-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/collection-1280.webp" srcset="/assets/images/collection-640.webp 640w, /assets/images/collection-1280.webp 1280w, /assets/images/collection-1920.webp 1920w, /assets/images/collection-2560.webp 2560w" sizes="100vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+  <div class="conteneur fin-contenu">
+    <h2 class="titre-geant" data-anime="lignes">Une pièce ou un accastillage complet</h2>
+    <p data-anime>Sans minimum de commande. Ajoutez vos pièces au devis, ou décrivez-nous votre projet.</p>
+    <p class="fin-actions" data-anime>
+      <button type="button" class="bouton" data-devis-ouvrir>Ouvrir ma demande de devis</button>
+      <a href="/showroom-contact?sujet=mesure#contact" class="bouton bouton--contour" data-libelle="Showroom et contact">Décrire mon projet</a>
+    </p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied">
+  <div class="conteneur pied-haut">
+    <img class="pied-logo" src="/assets/images/logo-fauve.png" alt="FAUVE guitar parts" width="913" height="380" loading="lazy">
+    <p class="pied-accroche">L’art et la technologie sans compromis</p>
+  </div>
+  <div class="conteneur pied-grille">
+    <div>
+      <p class="pied-titre">Coordonnées</p>
+      <p>52 rue de la Libération, 38610 Gières<br><a href="tel:+33482866980">04 82 86 69 80</a><br><span class="selectionnable" aria-label="Adresse e-mail à copier">contact@fauveguitarparts.com</span></p>
+      <p class="pied-doux">Showroom du lundi au vendredi, 10 h à 18 h, sur rendez-vous</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/atelier" data-libelle="L’atelier">L’atelier</a></li><li><a href="/notre-histoire" data-libelle="Notre histoire">Notre histoire</a></li><li><a href="/collection" data-libelle="Collection" aria-current="page">Collection</a></li><li><a href="/showroom-contact" data-libelle="Showroom et contact">Showroom et contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Suivre FAUVE</p>
+      <ul>
+        <li><a href="https://www.instagram.com/fauve_guitar_parts/" target="_blank" rel="noopener">Instagram <span class="visuellement-cache">(nouvel onglet)</span></a></li>
+        <li><a href="https://www.facebook.com/people/Fauve-Guitars-Parts/61565967218126/" target="_blank" rel="noopener">Facebook <span class="visuellement-cache">(nouvel onglet)</span></a></li>
+        <li><a href="#haut" data-sans-transition>Retour en haut</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur pied-bas">
+    <p id="confidentialite">Mentions légales · Politique de confidentialité · Conditions générales de vente : à compléter</p>
+    <p>Maquette de présentation : formulaires et demandes simulés, rien n’est envoyé.</p>
+    <p>© FAUVE guitar parts · Conçu et fabriqué à Gières, près de Grenoble</p>
+  </div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="tel:+33482866980">Appeler</a>
+  <a class="bouton" href="/showroom-contact?sujet=devis#contact" data-libelle="Showroom et contact">Devis</a>
+</div>
+<div class="devis" data-devis data-recouvrement hidden>
+  <div class="devis-fond" data-devis-fermer></div>
+  <section class="devis-panneau" role="dialog" aria-modal="true" aria-labelledby="devis-titre" tabindex="-1">
+    <header class="devis-tete">
+      <h2 id="devis-titre">Ma demande de devis</h2>
+      <button type="button" class="devis-x" data-devis-fermer aria-label="Fermer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    </header>
+    <div class="devis-etape" data-devis-etape="liste">
+      <p class="devis-vide" data-devis-vide>Votre demande est vide. Ajoutez des pièces depuis la collection. <a href="/collection#collection" class="lien-fleche" data-libelle="Collection">Parcourir la collection</a></p>
+      <ul class="devis-lignes" data-devis-lignes></ul>
+      <p class="devis-note">Pas de prix affiché : le devis tient compte des matières, des finitions et de votre compte professionnel.</p>
+      <p class="devis-pied"><span data-devis-total aria-live="polite"></span><button type="button" class="bouton" data-devis-suite>Mes coordonnées</button></p>
+    </div>
+    <form class="devis-etape formulaire" data-devis-etape="coordonnees" data-devis-form novalidate hidden>
+      <div class="champ"><label for="d-societe">Atelier ou société</label><input id="d-societe" name="societe" autocomplete="organization"></div>
+      <div class="champ"><label for="d-nom">Nom et prénom</label><input id="d-nom" name="nom" autocomplete="name" required></div>
+      <div class="champ"><label for="d-email">E-mail</label><input id="d-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="champ"><label for="d-tel">Téléphone</label><input id="d-tel" name="tel" type="tel" autocomplete="tel"></div>
+      <div class="champ"><label for="d-profil">Vous êtes</label><select id="d-profil" name="profil"><option>Luthier ou atelier</option><option>Distributeur ou magasin</option><option>Guitariste</option></select></div>
+      <div class="champ"><label for="d-message">Matières, finitions, instrument</label><textarea id="d-message" name="message" rows="3"></textarea></div>
+      <p class="mention-donnees">Vos données servent uniquement à vous répondre. <a href="#confidentialite">Politique de confidentialité</a> : à compléter.</p>
+      <p class="devis-pied"><button type="button" class="bouton bouton--contour" data-devis-retour>Revenir à la sélection</button><button type="submit" class="bouton">Envoyer la demande</button></p>
+    </form>
+    <p class="devis-merci" data-devis-merci role="status" tabindex="-1" hidden></p>
+  </section>
+  <p class="visuellement-cache" data-devis-annonce role="status" aria-live="polite"></p>
+</div>
+<template data-devis-modele><li class="devis-ligne"><span class="devis-vignette"></span><span class="devis-nom"></span><span class="devis-qte"><button type="button" data-moins aria-label="Retirer une unité">−</button><output aria-live="polite"></output><button type="button" data-plus aria-label="Ajouter une unité">+</button></span><button type="button" class="devis-retirer" data-retirer>Retirer</button></li></template>
+<script type="application/json" data-devis-textes>{"retiree":"{nom} retiré de la demande.","ajoute":"{nom} ajouté à la demande de devis.","pieces":"{n} pièces","piece":"1 pièce","annuler":"Annuler","merci":"Demande simulée enregistrée sous la référence {ref}. Dans la maquette, rien n’est envoyé."}</script>
+</body>
+</html>

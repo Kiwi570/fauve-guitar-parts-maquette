@@ -1,0 +1,587 @@
+[
+ {
+  "source": "recu/logo-clair.png",
+  "nom": "logo",
+  "role": "logo",
+  "alt": "FAUVE guitar parts"
+ },
+ {
+  "source": "recu/orba.png",
+  "nom": "ouverture-orba",
+  "role": "section-fond",
+  "mobile": "4:5",
+  "zone_texte": "gauche",
+  "cadrage": [
+   48,
+   40
+  ],
+  "beaute": 5,
+  "alt": "Chevalet ORBA en acier et laiton posé sur une ardoise sombre"
+ },
+ {
+  "source": "recu/esprit-fauve.png",
+  "nom": "esprit",
+  "role": "section-fond",
+  "ratio": "4:3",
+  "cadrage": [
+   48,
+   62
+  ],
+  "beaute": 5,
+  "alt": "Mécanique en laiton, boutons et copeaux sur béton sombre"
+ },
+ {
+  "source": "recu/esprit-fauve.png",
+  "nom": "famille-mecaniques",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "cadrage": [
+   50,
+   65
+  ],
+  "beaute": 5,
+  "alt": "Mécanique FAUVE en laiton"
+ },
+ {
+  "source": "recu/matiere-est-choix.jpg",
+  "nom": "gravure",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": "4:5",
+  "cadrage": [
+   52,
+   55
+  ],
+  "beaute": 5,
+  "alt": "Plaque de chevalet en laiton, gravure FAUVE"
+ },
+ {
+  "source": "recu/matiere-est-choix-2.jpg",
+  "nom": "pontets-cordes",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "cadrage": [
+   62,
+   55
+  ],
+  "beaute": 4,
+  "alt": "Pontets en laiton et cordes, gros plan"
+ },
+ {
+  "source": "recu/true-axis-technology.jpg",
+  "nom": "true-axis",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "cadrage": [
+   45,
+   45
+  ],
+  "beaute": 5,
+  "alt": "Pontets compensés en laiton, gros plan"
+ },
+ {
+  "source": "recu/rogue.jpg",
+  "nom": "rogue",
+  "role": "produit",
+  "ratio": "4:3",
+  "cadrage": [
+   52,
+   52
+  ],
+  "beaute": 4,
+  "alt": "Chevalet ROGUE noir sur bois"
+ },
+ {
+  "source": "recu/rogue-2.jpg",
+  "nom": "rogue-finitions",
+  "role": "carte-service",
+  "ratio": "16:9",
+  "cadrage": [
+   50,
+   55
+  ],
+  "beaute": 4,
+  "alt": "Chevalets ROGUE dans plusieurs finitions"
+ },
+ {
+  "source": "recu/volute.jpg",
+  "nom": "famille-chevalets",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "cadrage": [
+   52,
+   55
+  ],
+  "beaute": 5,
+  "alt": "Chevalets de type Telecaster en plusieurs finitions"
+ },
+ {
+  "source": "recu/boutons.jpg",
+  "nom": "famille-boutons",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "cadrage": [
+   68,
+   60
+  ],
+  "beaute": 4,
+  "alt": "Boutons FAUVE en laiton montés sur une guitare"
+ },
+ {
+  "source": "recu/chevalets-recadre.jpg",
+  "nom": "collection",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": "4:5",
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 5,
+  "alt": "Chevalets, mécanique et boutons FAUVE sur ardoise, copeaux de laiton"
+ },
+ {
+  "source": "recu/ferox.jpg",
+  "nom": "p-ferox",
+  "role": "produit",
+  "ratio": "4:3",
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 5,
+  "alt": "Chevalet FEROX sur une planche de bois brut"
+ },
+ {
+  "source": "recu/astral-2.jpg",
+  "nom": "p-astral",
+  "role": "produit",
+  "ratio": "4:3",
+  "cadrage": [
+   52,
+   50
+  ],
+  "beaute": 5,
+  "alt": "Chevalet ASTRAL en laiton"
+ },
+ {
+  "source": "recu/orba-2.jpg",
+  "nom": "p-orba",
+  "role": "produit",
+  "ratio": "4:3",
+  "cadrage": [
+   52,
+   48
+  ],
+  "beaute": 5,
+  "alt": "Chevalet ORBA en laiton"
+ },
+ {
+  "source": "recu/volute-2.jpg",
+  "nom": "p-volute",
+  "role": "produit",
+  "ratio": "4:3",
+  "cadrage": [
+   48,
+   48
+  ],
+  "beaute": 4,
+  "alt": "Chevalet VOLUTE monté sur une guitare"
+ },
+ {
+  "source": "recu/aeon-x.jpg",
+  "nom": "p-aeon-x",
+  "role": "produit",
+  "ratio": "4:3",
+  "cadrage": [
+   45,
+   52
+  ],
+  "beaute": 5,
+  "alt": "Chevalets AEON-X dans plusieurs finitions"
+ },
+ {
+  "source": "recu/cordier-aeon-x-2.png",
+  "nom": "p-cordier",
+  "role": "produit",
+  "ratio": "4:3",
+  "cadrage": [
+   53,
+   48
+  ],
+  "beaute": 4,
+  "alt": "Cordier AEON-X en laiton"
+ },
+ {
+  "source": "recu/rogue.jpg",
+  "nom": "p-rogue",
+  "role": "produit",
+  "ratio": "4:3",
+  "cadrage": [
+   52,
+   52
+  ],
+  "beaute": 4,
+  "alt": "Chevalet ROGUE noir"
+ },
+ {
+  "source": "recu/orion-top-load-3.jpg",
+  "nom": "p-orion-top",
+  "role": "produit",
+  "ratio": "4:3",
+  "cadrage": [
+   52,
+   50
+  ],
+  "beaute": 5,
+  "alt": "Chevalet ORION Top Load monté"
+ },
+ {
+  "source": "recu/orion-through-body-2.png",
+  "nom": "p-orion-through",
+  "role": "produit",
+  "ratio": "4:3",
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 4,
+  "alt": "Chevalet ORION Through Body"
+ },
+ {
+  "source": "recu/legacy-3.jpg",
+  "nom": "p-legacy",
+  "role": "produit",
+  "ratio": "4:3",
+  "cadrage": [
+   52,
+   50
+  ],
+  "beaute": 4,
+  "alt": "Boutons LEGACY"
+ },
+ {
+  "source": "recu/crown.jpg",
+  "nom": "p-crown",
+  "role": "produit",
+  "ratio": "4:3",
+  "cadrage": [
+   40,
+   62
+  ],
+  "beaute": 4,
+  "alt": "Boutons CROWN sur une guitare rouge"
+ },
+ {
+  "source": "recu/classic-2.jpg",
+  "nom": "p-classic",
+  "role": "produit",
+  "ratio": "4:3",
+  "cadrage": [
+   45,
+   50
+  ],
+  "beaute": 4,
+  "alt": "Boutons CLASSIC en trois finitions"
+ },
+ {
+  "source": "recu/sentinel-small-2.png",
+  "nom": "p-sentinel-small",
+  "role": "produit",
+  "ratio": "4:3",
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 4,
+  "alt": "Bouton SENTINEL SMALL"
+ },
+ {
+  "source": "recu/sentinel-tall.png",
+  "nom": "p-sentinel-tall",
+  "role": "produit",
+  "ratio": "4:3",
+  "cadrage": [
+   50,
+   52
+  ],
+  "beaute": 4,
+  "alt": "Bouton SENTINEL TALL"
+ },
+ {
+  "source": "recu/details-faconnent-caractere.jpg",
+  "nom": "details",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "cadrage": [
+   50,
+   50
+  ],
+  "beaute": 5,
+  "alt": "Chevalet de type Tune-o-matic en aluminium sur bois sombre"
+ },
+ {
+  "source": "recu/astral-3.jpg",
+  "nom": "astral-cuivre",
+  "role": "carte-service",
+  "ratio": "4:3",
+  "cadrage": [
+   55,
+   50
+  ],
+  "beaute": 4,
+  "alt": "Chevalet ASTRAL monté, pontets et ressorts"
+ },
+ {
+  "source": "recu/decennies-savoir-faire-eternite.jpg",
+  "nom": "equipe",
+  "role": "section-fond",
+  "ratio": "3:2",
+  "mobile": "4:5",
+  "cadrage": [
+   55,
+   45
+  ],
+  "beaute": 4,
+  "alt": "L’équipe FAUVE autour d’une guitare au showroom"
+ },
+ {
+  "source": "recu/sous-griffe-fauve.jpg",
+  "nom": "griffe",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "mobile": "4:5",
+  "cadrage": [
+   42,
+   50
+  ],
+  "beaute": 4,
+  "alt": "Guitare de type Telecaster équipée FAUVE"
+ },
+ {
+  "source": "recu/histoire-jeune-entreprise-experience.jpg",
+  "nom": "reglage",
+  "role": "vignette",
+  "ratio": "4:5",
+  "cadrage": [
+   50,
+   40
+  ],
+  "beaute": 3,
+  "alt": "Réglage d’un chevalet sur une guitare"
+ },
+ {
+  "source": "recu/showroom-fauve-guitar-parts.jpg",
+  "nom": "showroom",
+  "role": "section-fond",
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "cadrage": [
+   48,
+   62
+  ],
+  "beaute": 4,
+  "alt": "Le showroom FAUVE à Gières, meuble de finitions et guitares"
+ },
+ {
+  "source": "recu/contact-fauve-guitar-parts.jpg",
+  "nom": "tiroir",
+  "role": "section-fond",
+  "ratio": "3:2",
+  "mobile": "4:5",
+  "cadrage": [
+   55,
+   55
+  ],
+  "beaute": 5,
+  "alt": "Tiroir du showroom rempli de chevalets dans toutes les finitions"
+ },
+ {
+  "source": "recu/ferox-3.jpg",
+  "nom": "plan-ferox",
+  "role": "vignette",
+  "ratio": "1.42",
+  "beaute": 3,
+  "alt": "Plan coté du chevalet FEROX"
+ },
+ {
+  "source": "recu/astral-4.png",
+  "nom": "plan-astral",
+  "role": "vignette",
+  "ratio": "1.5",
+  "beaute": 3,
+  "alt": "Plan coté du chevalet ASTRAL"
+ },
+ {
+  "source": "recu/orba-3.jpg",
+  "nom": "plan-orba",
+  "role": "vignette",
+  "ratio": "1.4",
+  "beaute": 3,
+  "alt": "Plan coté du chevalet ORBA"
+ },
+ {
+  "source": "recu/logo-sombre.jpg",
+  "nom": "partenaire-letourneau",
+  "role": "logo",
+  "alt": "Lutherie Letourneau"
+ },
+ {
+  "source": "recu/partenaires.png",
+  "nom": "partenaire-val-martins",
+  "role": "logo",
+  "alt": "Val Martins"
+ },
+ {
+  "source": "recu/partenaires-2.png",
+  "nom": "partenaire-jbro",
+  "role": "logo",
+  "alt": "J.Bro custom guitars"
+ },
+ {
+  "source": "recu/partenaires-3.png",
+  "nom": "partenaire-muller",
+  "role": "logo",
+  "alt": "Müller guitare"
+ },
+ {
+  "source": "recu/partenaires-4.png",
+  "nom": "partenaire-mantello",
+  "role": "logo",
+  "alt": "Lutherie Mantello"
+ },
+ {
+  "source": "recu/partenaires-5.png",
+  "nom": "partenaire-altis",
+  "role": "logo",
+  "alt": "Altis"
+ },
+ {
+  "source": "recu/partenaires-7.png",
+  "nom": "partenaire-boxis",
+  "role": "logo",
+  "alt": "Boxis Guitars"
+ },
+ {
+  "source": "recu/grok/usinage.jpg",
+  "nom": "grok/usinage",
+  "role": "section-fond",
+  "page": "Accueil et L'Atelier",
+  "emplacement": "Depuis 1956 (accueil) et « Taillé dans la masse » (atelier)",
+  "priorite": "Indispensable",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "gabarit": "scene-metier",
+  "consigne_scene": "Close-up of a CNC milling cutter carving a solid block of brass held in a steel vise, bright curled brass chips flying off, a fine mist of coolant caught in the light, no hands, no operator, no screen, no control panel, the machined shape is an abstract pocket with no recognisable product",
+  "alt": "Fraise en action dans un bloc de laiton, copeaux en vol",
+  "beaute": null
+ },
+ {
+  "source": "recu/grok/matiere-laiton.jpg",
+  "nom": "grok/matiere-laiton",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "page": "L'Atelier",
+  "emplacement": "Ouverture : échantillon laiton",
+  "priorite": "Indispensable",
+  "gabarit": "texture",
+  "consigne_scene": "Extreme close-up, seen straight on, of a flat bar of solid brass with fine parallel machining marks and a softly bevelled edge, warm raking light across the surface, the background falling into deep shadow, no text, no engraving",
+  "alt": "Laiton usiné, gros plan",
+  "beaute": null
+ },
+ {
+  "source": "recu/grok/matiere-acier.jpg",
+  "nom": "grok/matiere-acier",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "page": "L'Atelier",
+  "emplacement": "Ouverture : échantillon acier",
+  "priorite": "Indispensable",
+  "gabarit": "texture",
+  "consigne_scene": "Extreme close-up, seen straight on, of a flat bar of solid steel with fine circular fly-cut machining marks and a softly bevelled edge, cool raking light across the surface, the background falling into deep shadow, no text, no engraving",
+  "alt": "Acier usiné, gros plan",
+  "beaute": null
+ },
+ {
+  "source": "recu/grok/matiere-aluminium.jpg",
+  "nom": "grok/matiere-aluminium",
+  "role": "carte-service",
+  "ratio": "4:5",
+  "page": "L'Atelier",
+  "emplacement": "Ouverture : échantillon aluminium",
+  "priorite": "Indispensable",
+  "gabarit": "texture",
+  "consigne_scene": "Extreme close-up, seen straight on, of a flat bar of bead-blasted aluminium with a satin matte surface and one crisp polished chamfer, soft raking light across the surface, the background falling into deep shadow, no text, no engraving",
+  "alt": "Aluminium microbillé, gros plan",
+  "beaute": null
+ },
+ {
+  "source": "recu/grok/tour-ancien.jpg",
+  "nom": "grok/tour-ancien",
+  "role": "section-fond",
+  "page": "Notre histoire",
+  "emplacement": "Ouverture « 1956 »",
+  "priorite": "Indispensable",
+  "mobile": true,
+  "zone_texte": "droite",
+  "gabarit": "lieu",
+  "consigne_scene": "An old 1950s metal lathe painted in faded machine green standing in a quiet machine shop at dusk, worn wooden floor, a single warm work lamp above the lathe, a few spanners and files neatly laid on a shelf, empty, no people, no posters, no labels, no calendars, no readable text",
+  "alt": "Tour d'usinage des années 1950 sous une lampe d'atelier",
+  "beaute": null
+ },
+ {
+  "source": "recu/grok/etabli-luthier.jpg",
+  "nom": "grok/etabli-luthier",
+  "role": "section-fond",
+  "page": "Accueil",
+  "emplacement": "Luthiers partenaires",
+  "priorite": "Conseillée",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "gabarit": "lieu",
+  "consigne_scene": "A luthier's wooden workbench in warm evening light, an unfinished solid-body electric guitar body in natural ash lying on a cork mat, its bridge and control cavities routed and empty, no hardware installed, no neck, a few chisels and a soft brush beside it, wood shavings, empty, no people, no hands, no brand, no headstock",
+  "alt": "Corps de guitare brut sur l'établi d'un luthier",
+  "beaute": null
+ },
+ {
+  "source": "recu/grok/alpes-soir.jpg",
+  "nom": "grok/alpes-soir",
+  "role": "section-fond",
+  "page": "Notre histoire",
+  "emplacement": "Fabriquer français",
+  "priorite": "Conseillée",
+  "mobile": true,
+  "zone_texte": "bas",
+  "gabarit": "section-fond",
+  "consigne_scene": "A wide alpine valley at blue hour in winter, snowy mountain ridges glowing faintly above, small town lights scattered along the valley floor, a few thin clouds, calm and quiet, no recognisable landmark, no city skyline, no road signs",
+  "alt": "Vallée alpine au crépuscule",
+  "beaute": null
+ },
+ {
+  "source": "recu/grok/copeaux.jpg",
+  "nom": "grok/copeaux",
+  "role": "section-fond",
+  "page": "Accueil",
+  "emplacement": "Appel final (fond)",
+  "priorite": "Facultative",
+  "zone_texte": "haut",
+  "gabarit": "section-fond",
+  "consigne_scene": "Macro photograph from above of curled brass and steel machining chips scattered along the edges of a dark polished concrete surface, the centre left empty and dark, warm light catching the spirals, perfectly sharp across the frame",
+  "alt": "Copeaux de laiton et d'acier sur béton sombre",
+  "beaute": null
+ },
+ {
+  "source": "recu/grok/404.jpg",
+  "nom": "grok/page-404",
+  "role": "section-fond",
+  "page": "404",
+  "emplacement": "En tête de page",
+  "priorite": "Indispensable",
+  "mobile": true,
+  "zone_texte": "gauche",
+  "gabarit": "404",
+  "consigne_scene": "A single small machined brass screw lying slightly rotated next to its own thin pencil outline on blank tracing paper over a dark concrete table, as if it does not fit its drawing, one small pencil mark circling the gap, warm spotlight",
+  "alt": "Une vis de laiton à côté de son tracé au crayon",
+  "beaute": null
+ }
+]

@@ -1,0 +1,17 @@
+{
+ "id": "20261126-111313-standard-cible-partiel",
+ "date": "2026-11-26T11:14:20.441Z",
+ "niveau": "standard",
+ "pages": "/",
+ "etapes": [
+  "fichiers",
+  "mesures",
+  "films"
+ ],
+ "version": "1",
+ "echecs": 0,
+ "aRegarder": 6,
+ "nonLances": 0,
+ "manquants": 0,
+ "statut": "complet"
+}

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAUVE · trois directions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112..125,500..800&family=Instrument+Serif:ital@1&family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;600&family=Syne:wght@700;800&family=Fraunces:ital,opsz,wght@1,9..144,500&family=Instrument+Sans:wght@400;600&family=IBM+Plex+Sans+Condensed:wght@500;700&family=IBM+Plex+Serif:ital,wght@1,500&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  : planche de travail pour choisir une direction, sobre et nette
+   IDEA   : trois planches d'échantillons, comme des plaques de finition posées côte à côte
+   PICTURE: une esquisse d'ouverture par direction
+   COLOUR : chaque carte porte la palette de sa direction ; page neutre
+   TYPE   : chaque carte dans ses polices ; page en Inter */
+:root{color-scheme:light dark;--bg:light-dark(#ecebe8,#151515);--ink:light-dark(#1b1b1b,#ecebe8);--mut:light-dark(#555,#aaa)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+header{padding:28px max(4vw,16px) 8px;max-width:1500px;margin:auto}
+header h1{font-size:clamp(26px,3vw,38px);line-height:1.1;margin:0 0 6px}
+header p{margin:0;color:var(--mut);max-width:70ch}
+.grille{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;padding:20px max(4vw,16px) 40px;max-width:1500px;margin:auto}
+@media(max-width:1100px){.grille{grid-template-columns:minmax(0,1fr)}}
+.d{border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.esq{height:250px;position:relative;overflow:hidden}
+.esq svg{position:absolute;inset:0;width:100%;height:100%}
+.corps{padding:22px 22px 24px;display:flex;flex-direction:column;gap:14px;flex:1}
+.lettre{font:600 13px/1 Inter,sans-serif;opacity:.75}
+.nom{margin:0;line-height:1.02}
+.pal{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.pal div{border-radius:8px;height:58px;padding:6px;font:600 10.5px/1.25 Inter,sans-serif;display:flex;align-items:flex-end;border:1px solid rgba(127,127,127,.25)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:12px 20px;border-radius:999px;font-weight:600;font-size:15px;width:max-content}
+.c{font-size:13px;opacity:.85}
+ul{margin:0;padding-left:18px;font-size:14.5px}
+li{margin:3px 0}
+.reco{display:inline-block;font:600 12px/1 Inter;padding:6px 10px;border-radius:999px;margin-left:8px;vertical-align:middle}
+/* A */
+.A{background:#141311;color:#F1EDE6}
+.A .nom{font:800 clamp(30px,3.2vw,44px)/1 Archivo,sans-serif;font-stretch:125%;text-transform:uppercase;letter-spacing:-.01em}
+.A em{font:400 1.12em/1 'Instrument Serif',serif;font-style:italic;color:#C9A45C;text-transform:none;letter-spacing:0}
+.A .txt{font-family:Inter;color:#cfc9bf}
+.A .mono{font:400 12.5px/1.4 'JetBrains Mono',monospace;color:#C9A45C}
+.A .btn{background:#C9A45C;color:#141311}
+.A .reco{background:#C9A45C;color:#141311}
+/* B */
+.B{background:#F3EEE6;color:#161412}
+.B .nom{font:800 clamp(34px,3.6vw,50px)/.95 Syne,sans-serif;letter-spacing:-.02em}
+.B em{font:500 1em/1 Fraunces,serif;font-style:italic;color:#B8400F}
+.B .txt{font-family:'Instrument Sans';color:#3a342e}
+.B .mono{font:600 12.5px/1.4 'Instrument Sans';letter-spacing:.06em;text-transform:uppercase;color:#B8400F}
+.B .btn{background:#B8400F;color:#fff}
+/* C */
+.C{background:#E6E6E2;color:#1B1C1E}
+.C .nom{font:700 clamp(32px,3.4vw,48px)/1 'IBM Plex Sans Condensed',sans-serif;text-transform:uppercase}
+.C em{font:500 1em/1 'IBM Plex Serif',serif;font-style:italic;color:#B3261E;text-transform:none}
+.C .txt{font-family:'IBM Plex Sans Condensed';font-weight:500;color:#333}
+.C .mono{font:400 12.5px/1.4 'IBM Plex Mono',monospace;color:#5A6470}
+.C .btn{background:#B3261E;color:#fff}
+footer{padding:0 max(4vw,16px) 40px;max-width:1500px;margin:auto;color:var(--mut);font-size:14px}
+</style>
+</head>
+<body>
+<header>
+<h1>FAUVE guitar parts · trois directions</h1>
+<p>Palettes avec contraste mesuré du texte des boutons, typographies, esquisse de l'ouverture. Les photos réelles du client (séance Franck Ardito) remplaceront les silhouettes.</p>
+</header>
+<main class="grille">
+
+<article class="d A">
+<div class="esq">
+<svg viewBox="0 0 600 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs><radialGradient id="ga" cx="62%" cy="45%" r="55%"><stop offset="0" stop-color="#3a3225"/><stop offset="1" stop-color="#141311"/></radialGradient>
+<linearGradient id="lt" x1="0" x2="1"><stop offset="0" stop-color="#7d6232"/><stop offset=".5" stop-color="#e9cf8f"/><stop offset="1" stop-color="#8a6c36"/></linearGradient></defs>
+<rect width="600" height="250" fill="url(#ga)"/>
+<rect x="300" y="70" width="230" height="110" rx="10" fill="none" stroke="#C9A45C" stroke-opacity=".35" stroke-dasharray="4 6"/>
+<path d="M318 160 h190 a10 10 0 0 0 10-10 v-36 h-40 v-18 h-120 v18 h-40 v36 a10 10 0 0 0 0 10z" fill="url(#lt)"/>
+<g fill="#2a241b"><rect x="372" y="104" width="34" height="14" rx="4"/><rect x="414" y="104" width="34" height="14" rx="4"/><rect x="456" y="104" width="34" height="14" rx="4"/></g>
+<path d="M300 60 C 360 40, 470 40, 540 70" fill="none" stroke="#F1EDE6" stroke-width="1.2" stroke-opacity=".6"/>
+<circle cx="540" cy="70" r="4" fill="#F1EDE6"/>
+<text x="318" y="200" fill="#C9A45C" font-family="JetBrains Mono" font-size="11">R 9,5″ · E/A · D/G · B/E</text>
+<text x="34" y="105" fill="#F1EDE6" font-family="Archivo" font-weight="800" font-size="30" style="font-stretch:125%">TAILLÉ</text>
+<text x="34" y="140" fill="#F1EDE6" font-family="Archivo" font-weight="800" font-size="30" style="font-stretch:125%">DANS LA</text>
+<text x="34" y="178" fill="#C9A45C" font-family="Instrument Serif" font-style="italic" font-size="40">masse</text>
+</svg>
+</div>
+<div class="corps">
+<div class="lettre">A · Taillé dans la masse <span class="reco">Recommandée</span></div>
+<h2 class="nom">L'art <em>sans</em> compromis</h2>
+<div class="pal">
+<div style="background:#141311;color:#F1EDE6">#141311<br>fond</div>
+<div style="background:#1F1D1A;color:#F1EDE6">#1F1D1A<br>béton</div>
+<div style="background:#ECE8E1;color:#141311">#ECE8E1<br>calque</div>
+<div style="background:#C9A45C;color:#141311">#C9A45C<br>laiton</div>
+<div style="background:#F1EDE6;color:#141311">#F1EDE6<br>texte</div>
+</div>
+<p class="c">Bouton laiton, texte graphite : 7,9:1. Texte clair sur fond : 15,9:1. Fond clair pour le catalogue, les chiffres et le contact.</p>
+<p class="txt">Atelier de nuit : chaque pièce éclairée comme un bijou sur béton sombre, un reflet qui suit la main. Archivo Expanded en capitales, un mot en Instrument Serif italique laiton, JetBrains Mono pour les cotes.</p>
+<p class="mono">FEROX · TYPE TELECASTER® · 3 PONTETS · R 9,5″</p>
+<a class="btn">Demander un devis →</a>
+<ul class="txt">
+<li><b>Ouverture</b> : un bloc de laiton qu'une trajectoire d'outil « usine », le chevalet apparaît, reflet au pointeur.</li>
+<li>Vue éclatée épinglée d'un chevalet, légendes qui se tracent ; le radius 9,5″ qui se dessine sur la touche.</li>
+<li>Collection en fond clair, bouton modulable à composer (corps et cœur), 1956 en chiffres, luthiers partenaires, showroom.</li>
+<li>Niveau visé : Pierre Becq (sombre et or, objets mis en scène).</li>
+</ul>
+</div>
+</article>
+
+<article class="d B">
+<div class="esq">
+<svg viewBox="0 0 600 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<rect width="600" height="250" fill="#F3EEE6"/>
+<rect x="320" y="0" width="280" height="250" fill="#111"/>
+<g fill="#F3EEE6"><path d="M370 20 l30 0 l-50 220 l-30 0z"/><path d="M440 10 l30 0 l-50 230 l-30 0z"/><path d="M510 20 l30 0 l-50 220 l-30 0z"/></g>
+<g fill="#B8400F" opacity=".9"><path d="M378 70 h170 v40 h-170z" opacity=".0"/></g>
+<text x="30" y="120" fill="#161412" font-family="Syne" font-weight="800" font-size="64">FAUVE</text>
+<text x="32" y="165" fill="#B8400F" font-family="Fraunces" font-style="italic" font-size="34">sous la griffe</text>
+<text x="32" y="205" fill="#161412" font-family="Instrument Sans" font-weight="600" font-size="11" letter-spacing="1.5">ACCASTILLAGE · GIÈRES · DEPUIS 1956</text>
+</svg>
+</div>
+<div class="corps">
+<div class="lettre">B · Sous la griffe</div>
+<h2 class="nom">Des pièces <em>comme</em> des œuvres</h2>
+<div class="pal">
+<div style="background:#F3EEE6;color:#161412">#F3EEE6<br>fond</div>
+<div style="background:#E6DED1;color:#161412">#E6DED1<br>second</div>
+<div style="background:#111111;color:#F3EEE6">#111111<br>noir</div>
+<div style="background:#B8400F;color:#fff">#B8400F<br>fauve</div>
+<div style="background:#161412;color:#F3EEE6">#161412<br>texte</div>
+</div>
+<p class="c">Bouton orange fauve, texte blanc : 5,6:1. Texte sur crème : 15,9:1.</p>
+<p class="txt">Plus graphique et audacieux, l'esprit d'une galerie : les pièces présentées avec des cartels, de grands à-plats noirs. Syne très grasse pour les titres, Fraunces italique pour un mot, Instrument Sans pour le texte.</p>
+<p class="mono">Ferox · type Telecaster® · acier</p>
+<a class="btn">Demander un devis →</a>
+<ul class="txt">
+<li><b>Ouverture</b> : FAUVE en très grand, trois griffures découpent la photo du chevalet et s'élargissent au défilement.</li>
+<li>Pièces en cartels, salle d'exposition qui défile ; technologies en doubles pages ; images révélées en griffures.</li>
+<li>Niveau visé : Nolanis (clair, cartes nettes, couleur franche).</li>
+</ul>
+</div>
+</article>
+
+<article class="d C">
+<div class="esq">
+<svg viewBox="0 0 600 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<rect width="600" height="250" fill="#E6E6E2"/>
+<g stroke="#5A6470" stroke-opacity=".25"><path d="M0 50h600M0 100h600M0 150h600M0 200h600M100 0v250M200 0v250M300 0v250M400 0v250M500 0v250"/></g>
+<path d="M330 150 h200 v-40 h-40 v-20 h-120 v20 h-40z" fill="none" stroke="#1B1C1E" stroke-width="2"/>
+<g stroke="#B3261E" stroke-width="1.2"><path d="M330 175 h200"/><path d="M330 170 v10M530 170 v10"/></g>
+<text x="400" y="195" fill="#B3261E" font-family="IBM Plex Mono" font-size="11">86,5 mm</text>
+<path d="M340 70 Q 430 40 520 70" fill="none" stroke="#B3261E" stroke-dasharray="3 4"/>
+<text x="400" y="45" fill="#5A6470" font-family="IBM Plex Mono" font-size="11">R 9,5″</text>
+<text x="30" y="110" fill="#1B1C1E" font-family="IBM Plex Sans Condensed" font-weight="700" font-size="40">LE DESSIN</text>
+<text x="30" y="155" fill="#B3261E" font-family="IBM Plex Serif" font-style="italic" font-size="40">coté</text>
+</svg>
+</div>
+<div class="corps">
+<div class="lettre">C · Le dessin coté</div>
+<h2 class="nom">Chaque pièce <em>a</em> sa fonction</h2>
+<div class="pal">
+<div style="background:#E6E6E2;color:#1B1C1E">#E6E6E2<br>alu</div>
+<div style="background:#D6D7D3;color:#1B1C1E">#D6D7D3<br>second</div>
+<div style="background:#1B1C1E;color:#E6E6E2">#1B1C1E<br>graphite</div>
+<div style="background:#B3261E;color:#fff">#B3261E<br>signal</div>
+<div style="background:#5A6470;color:#fff">#5A6470<br>cotes</div>
+</div>
+<p class="c">Bouton rouge, texte blanc : 6,5:1. Graphite sur alu : 13,6:1.</p>
+<p class="txt">Bureau d'études lumineux : plans cotés, grille fine, chiffres précis. IBM Plex Sans Condensed en capitales, Plex Serif italique, Plex Mono pour les cotes. L'outil d'abord.</p>
+<p class="mono">FEROX / TELE / 3 PONTETS / R 9,5″</p>
+<a class="btn">Demander un devis →</a>
+<ul class="txt">
+<li><b>Ouverture</b> : « Quelle guitare équipez-vous ? » Telecaster®, Tune-o-matic™, Hardtail, Offset : le plan coté se dessine, la photo du chevalet le rejoint.</li>
+<li>Comparateur pontets classiques et True Radius au curseur ; catalogue par type ; histoire en frise.</li>
+<li>Niveau visé : Agence AE (sobriété, une mécanique claire).</li>
+</ul>
+</div>
+</article>
+</main>
+<footer>Silhouettes provisoires dessinées en code : aucune n'est un produit FAUVE.</footer>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "siteActuel": "www.fauveguitarparts.com",
+  "pagesTypes": [
+    "/",
+    "/atelier",
+    "/notre-histoire",
+    "/collection",
+    "/showroom-contact"
+  ],
+  "effets": [
+    "usinage",
+    "reflet",
+    "eclatee",
+    "radius",
+    "bouton",
+    "echantillons",
+    "axe",
+    "radius-comparateur",
+    "trajet",
+    "millesime",
+    "tiroirs",
+    "rendez-vous"
+  ],
+  "grille": {
+    "dispenses": {}
+  }
+}
